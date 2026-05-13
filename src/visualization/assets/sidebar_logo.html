@@ -1,0 +1,31 @@
+<div style="padding: 40px 24px 20px 24px; background: var(--bg-sidebar);">
+    <div style="display: flex; align-items: center; gap: 10px;">
+        <div style="position: relative; width: 36px; height: 36px;">
+            <svg viewBox="0 0 36 36" width="36" height="36" style="animation: pulseGlow 3s ease-in-out infinite;">
+                <circle cx="18" cy="18" r="16" fill="none" stroke="#8D7A5E" stroke-width="1.5" opacity="0.3"/>
+                <circle cx="18" cy="18" r="10" fill="none" stroke="#8D7A5E" stroke-width="1" opacity="0.5">
+                    <animate attributeName="r" values="10;12;10" dur="3s" repeatCount="indefinite"/>
+                    <animate attributeName="opacity" values="0.5;0.2;0.5" dur="3s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="18" cy="18" r="3" fill="#AF4B3A">
+                    <animate attributeName="r" values="3;4;3" dur="2s" repeatCount="indefinite"/>
+                </circle>
+            </svg>
+        </div>
+        <div>
+            <div style="font-family: 'Fraunces', serif; font-size: 2rem; font-weight: 500; letter-spacing: -0.03em; color: var(--text-main); line-height: 1;">
+                EpiCast
+            </div>
+        </div>
+    </div>
+    <div style="font-family: 'Inter', sans-serif; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--text-label); margin-top: 10px; font-weight: 500;">
+        Outbreak Intelligence Platform
+    </div>
+    <div style="display: flex; align-items: center; gap: 6px; margin-top: 20px;">
+        <div style="width: 6px; height: 6px; border-radius: 50%; background: #6C7A5D; animation: blink 2s ease-in-out infinite;"></div>
+        <span style="font-family: 'Inter', sans-serif; font-size: 0.72rem; color: var(--text-label); font-weight: 500;">LSTM + Transformer Active</span>
+    </div>
+    <style>
+        @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+    </style>
+</div>

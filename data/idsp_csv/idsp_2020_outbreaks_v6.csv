@@ -1,0 +1,540 @@
+year,week,state,district,disease,cases,deaths,start_date,report_date,status,comments
+2020,22,Gujarat,Vaddodara,Viral Hepatitis,09,00,,2020-05-30,Under Control,"Cases reported from Village Manjusar, PHC"
+2020,22,Maharashtra,Chandrapur,Dengue,05,00,,2020-05-30,Under Control,"Cases reported from Village Kolari, PHC"
+2020,22,Maharashtra,Washim,Dengue,06,00,,2020-05-28,Under Control,"Cases reported from Village Chichamabhar,"
+2020,22,Telangana,Adilabad,Food Poisoning,22,00,,2020-05-27,Under Control,"Cases reported from Shyamnaik Tanda, Mdl"
+2020,22,Kerala,Ernakulam,Viral Hepatitis-A,16,00,2020-04-07,,Under Control,"Cases reported from Village Purayar, PHC Chengamanad,"
+2020,22,Maharashtra,Bhandara,Viral Fever,24,00,2020-05-18,,Under Control,"Cases reported from Village Rajani, SC/PHC Sarandi, Block"
+2020,48,Karnataka,Tumkur,Chikungunya,30,00,,2020-11-26,Under Control,"Cases reported from Village H Kaval, PHC/CHC"
+2020,48,Madhya Pradesh,Mandsaur,Food Poisoning,108,00,,2020-11-28,Under Control,"Cases reported from Village Dodiya Meena, SHC-"
+2020,48,Madhya Pradesh,Seoni,Acute Diarrhoeal Disease,120,00,,2020-11-25,Under Control,"Cases reported from Village Jhagra, PHC Dhutera,"
+2020,48,Maharashtra,Ratnagiri,Cholera,65,00,,2020-11-24,Under Control,"Cases reported from Village Pacheri Agar, SC"
+2020,48,Odisha,Subarnapur,Chickenpox,11,00,,2020-11-29,Under Control,"Cases reported from Gobindpur, SC Subalara,"
+2020,48,Maharashtra,Nashik,Chikungunya,32,00,,,Under Surveillance,"Cases reported from several blocks namely Yeola, Nashik, Sinnar and Niphad. District RRT investigated the outbreak. District NVBDCP officials were informed. House to house fever survey done. Out of 32 blood samples collected and tested at DPHL Nashik; 14 samples were found positive for Chikungunya (IgM ELISA). Entomological survey done. Source reduction and fogging undertaken in the affected area. Health education given."
+2020,48,Maharashtra,Osmanabad,Dengue,09,00,,,Under Surveillance,"Cases reported from Village Nagur, SC Kanegaon, PHC Bhatagali, Block Lohara. District RRT investigated the outbreak. District NVBDCP officials were informed. House to house fever survey done. Out of 09 blood samples collected and tested at DPHL Beed; 03 samples were found positive for Dengue (IgM ELISA). Entomological survey done. Source reduction and fogging undertaken in the affected area. Health education given."
+2020,48,Maharashtra,Osmanabad,Dengue/Chikungunya,07,00,,,Under Control,"Cases reported from Village Lohara Sc Kanegaon, PHC Hipparga Rao, Block Lohara. District RRT investigated the outbreak. District NVBDCP officials were informed. House to house fever survey done. Out of 07 blood samples collected and tested at DPHL Beed; 02 samples were found positive for Dengue (IgM ELISA) and 01 sample was positive for Chikungunya (IgM ELISA). Entomological survey done. Source reduction and fogging undertaken in the affected area. Health education given."
+2020,48,Maharashtra,Pune,Dengue,16,01,,,Under Surveillance,"Cases reported from several PHC Mandavgan, Palasdev, Rajgurunagar, Karanjawane. District RRT investigated the outbreak. District NVBDCP officials were informed. House to house fever survey done. Out of 16 blood samples collected and tested at NIV Pune; 14 samples were found positive for Dengue (IgM ELISA). Entomological survey done. Source reduction and fogging undertaken in the affected area. Health education given."
+2020,48,Maharashtra,Pune,Chikungunya,07,00,2020-10-27,,"Cases reported from Village Dhumewadi, SC Dive, PHC Malshiras, Block Purandar and Village Indapur, PHC Bijawdi, block Yadavvadi. District RRT investigated the outbreak. District NVBDCP officials were informed. House to house fever survey done. All 12 blood samples collected and tested at NIV Pune; were found positive for Chikungunya (IgM ELISA). Entomological survey done. Source reduction and fogging undertaken in the affected area. Health education given.",Under Control
+2020,48,Maharashtra,Sindhudurg (Kudal),Leptospirosis,01,01,2020-11-12,,"Cases reported from Village Vaibhavwadi Gopalnagar, SC Kokisare, Taluk Vaibhavwadi. District RRT investigated the outbreak. House to house survey done. Blood sample collected and sent to DH Sindhudurg was positive for Leptospirosis (IgM ELISA). One death occurred in 38yr old male. Health education given.",Under Surveillance
+2020,48,Maharashtra,Satara,Dengue,30,00,2020-11-04,,"Cases reported from several Blocks Karad, Khatav. District RRT investigated the outbreak. District NVBDCP officials were informed. House to house fever survey done. Out of 30 blood samples collected and tested at Sentinel Lab; 09 samples were found positive for Dengue (IgM ELISA). Entomological survey done. Source reduction and fogging undertaken in the affected area. Health education given.",Under Surveillance
+2020,48,Maharashtra,Satara,Chikungunya,05,00,2020-11-09,,"Cases reported from Village Masur, SC Nigadi, PHC Masur, Block Karad. District RRT investigated the outbreak. District NVBDCP officials were informed. House to house fever survey done. Out of 05 blood samples collected and tested at Sentinel Lab; 4 samples were found positive for Chikungunya (IgM ELISA). Entomological survey done. Source reduction and fogging undertaken in the affected area. Health education given.",Under Control
+2020,48,Maharashtra,Wardha,Dengue,04,00,2020-10-22,,"Cases reported from Village Kalamna, SC Bhosa, PHC Mandgaon, Block Samudrapur. District RRT investigated the outbreak. District NVBDCP officials were informed. House to house fever survey done. Out of 04 blood samples collected and tested at Sentinel Lab; 3 samples were found positive for Dengue (IgM ELISA). Entomological survey done (HI-7.36, BI-11.57 CI- 4.6). Source reduction and fogging undertaken in the affected area. Health education given.",Under Control
+2020,35,Jammu & Kashmir,Shopian,Viral Hepatitis-A,08,00,,2020-08-26,Under Control,Cases reported from Village/SC Chotipora. Block
+2020,35,Punjab,Faridkot,Chickenpox,03,00,,2020-08-28,Under Control,Cases reported from Modern Jail Faridkot.
+2020,35,Puducherry,Puducherry,Rickettsial Scrub Typhus,01,00,,2020-08-29,Under Control,"Case reported from Village Muthupillaipalayan,"
+2020,35,Assam,Kokrajhar,Japanese Encephalitis,04,00,,,Under Surveillance,Under Surveillance
+2020,35,Assam,Kokrajhar,Acute Encephalitis Syndrome,02,00,,,Under Surveillance,Under Surveillance
+2020,35,Uttar Pradesh,Fatehpur,Dengue,07,00,,,Under Surveillance,Under Surveillance
+2020,35,Uttar Pradesh,Fatehpur,Dengue,18,01,,,Under Control,"Cases reported from Village Bahrauli, PHC Gopalganj,"
+2020,52,Jharkhand,Hazaribagh,Chickenpox,06,00,,2020-12-21,Under Control,"Cases reported from Village Barwa, SC Allunja,"
+2020,52,Maharashtra,Ahmednagar,Chikungunya,14,00,,2020-12-21,Under Control,"Cases reported from Village/SC Golegaon, Taluk"
+2020,52,Maharashtra,Nashik,Chikungunya,09,00,,2020-12-21,Under Control,"Cases reported from Village/SC Rue, PHC"
+2020,52,Mizoram,Lunglei,Food Poisoning,34,00,,2020-12-26,Under Control,"Cases reported from Village Ramlaitui, PHC"
+2020,52,Tamil Nadu,Kallakuirichi,Acute Diarrhoeal Disease,21,00,,2020-12-23,Under Control,"Cases reported from Village Thimmalai-Colony,"
+2020,52,Tamil Nadu,Virudhunagar- Sivakasi,Dengue,08,00,2020-12-23,2020-12-23,Under Control,"Cases reported from Village Devathanam, SC"
+2020,52,Jharkhand,Pakur,Measles,05,00,,,Under Control,"Cases reported from Ballabhpur (Ward 21 Maulana Chauk) Urban Area, CHC Pakur. District RRT investigated the outbreak. House to house survey done. 4 Blood sample collected and sent to Institute of Serology, Kolkata. All cases treated symptomatically. Vitamin A supplementation provided. Health education given regarding isolation of cases."
+2020,52,Kerala,Kannur,Acute Diarrhoeal Disease,16,00,,,Under Control,"Cases reported from Villages Kunnothuparamba and Thripangottur, SC Kallikandy and Cheruparamba, PHC Thripangottur and PHC Kunnothuparamba. District RRT investigated the outbreak. House to house survey done. Stool samples collected and sent to GMC Calicut. All cases treated symptomatically. Super chlorination of water sources done. ORS packets were distributed in the community. IEC done regarding safe drinking water and personal hygiene."
+2020,52,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,72,00,,,Under Control,"Cases reported from Boriwade, SC Boriwade, PHC Borpadale, Block Panhala. District RRT investigated the outbreak. House to house survey done. Out of 18 water sample collected; 5 samples were not potable. Stool sample collected was negative for cholera culture. All cases treated symptomatically. Health education given."
+2020,52,Maharashtra,Satara,Acute Diarrhoeal Disease,116,00,,,Under Control,"Cases reported from Village/SC Vihe, PHC Malharpeth, Block Patan. District RRT investigated the outbreak. House to house survey done. 5 stool sample collected sent to Civil Lab (sentinel) was negative for cholera culture. All cases treated symptomatically. Health education given."
+2020,21,Assam,Lakhimpur,Food Poisoning,05,00,,2020-05-23,Under Control,"Cases reported from Village Dirgha Pathar, SC"
+2020,21,Dadra and Nagar Haveli,Dadra and Nagar Haveli,Typhoid,174,00,,2020-05-18,Under Control,Cases reported from Village Surangi Parsipada
+2020,21,Himachal Pradesh,Kangra,Acute Diarrhoeal Disease,319,00,2020-05-18,2020-05-19,Under Control,Cases reported cases from Panchayat Nanahar
+2020,21,Kerala,Wayanad,Acute Diarrhoeal Disease,22,00,2020-05-22,2020-05-25,Under Control,"Cases reported from Village Bathery, HSC/PHC"
+2020,21,Maharashtra,Amravati,Dengue,10,00,2020-05-17,2020-05-20,Under Control,"Cases reported from Village Shirajgaon Mozri,"
+2020,21,Chhattisgarh,Rajnadgaon,Malaria,05,00,2020-05-09,,Under Control,"Cases reported from Village Arsitola, SC Kokpur, PHC"
+2020,21,Kerala,Ernakulam,Dengue,43,00,2020-05-11,,Under Control,Cases reported from Pandapilly Paipra. District RRT
+2020,21,Kerala,Malappuram,Dengue,20,00,2020-04-28,,Under Control,"Cases reported from Village/HSC/PHC Vattamkulam, Block"
+2020,21,Maharashtra,Chandrapur,Dengue/Chikungunya,42,00,2020-05-14,,Under Control,"Cases reported from Village Kudesawali, PHC Tohogaon,"
+2020,21,Maharashtra,Chandrapur,Chikungunya,54,00,2020-05-14,,Under Control,"Cases reported from Village Naiknagar, PHC Patan, Taluk"
+2020,19,Kerala,Kasaragod,Dengue,44,00,,2020-05-11,Under Surveillance,Under Surveillance
+2020,19,Kerala,Kollam,Dengue,13,01,,2020-05-11,Under Surveillance,Under Surveillance
+2020,19,Assam,Nalbari,Chickenpox,04,00,,,Under Control,"Cases reported from Village/SC Balikaria, PHC Kamarkuchi,"
+2020,19,Chhattisgarh,Raipur,Viral Hepatitis-E,65,00,,,Under Control,"Cases reported from Mangal Bazar, Eidgahbhat & Sweeper"
+2020,19,Gujarat,Surat,Chickenpox,14,00,,,Under Control,"Cases reported from B.O Export Company, Village Karanj,"
+2020,19,Kerala,Pathanamthitta,Dengue,18,00,,,Under Control,"Cases reported from Village Vechoochira and Naranamoozhy,"
+2020,19,Kerala,Ernakulam,Dengue,43,00,2020-04-13,,Under Surveillance,"Cases reported from Village Payipra, PHC Payipra, Block"
+2020,19,Kerala,Kottayam,Viral Hepatitis-A,13,00,2020-02-20,,Under Surveillance,"Cases reported from Village Puthusserim HSC Ward-VII, PHC"
+2020,19,Telangana,Wanaparthy,Dengue,73,00,2020-04-06,,Under Surveillance,"Cases reported from Village/SC Amarachintha, PHC"
+2020,23,Andhra Pradesh,Visakhapatnam,Food Poisoning,44,01,,2020-06-05,Under Control,"Cases reported from Village Donkivalasa, PHC"
+2020,23,Maharashtra,Kolhapur,Cholera,199,00,,2020-06-03,Under Control,"Cases reported from SC Amroli, PHC Adkur,"
+2020,23,Punjab,Nawanshahr,Acute Diarrhoeal Disease,37,00,,2020-06-05,Under Control,"Cases reported from Village Begampur, CHC"
+2020,23,Tamil Nadu,Tenkasi (Tirunelveli),Chikungunya,25,00,2020-06-05,2020-06-09,Under Control,"Cases reported from Village/HSC Periyoor, PHC Karivalamvanthanallur, Block Sankarankoil. State and District NVBDCP officials were informed. District RRT investigated the outbreak. House to house survey conducted. High house index for Aedes larval breeding found in the village. Rain water stagnation in construction sites observed. A total of 11 serum samples collected and sent to Tirunelveli Medical College/DPHL Tenkasi, 03 samples positive were found positive for Chikungunya and 01 positive Chikungunya & Leptospirosis. All cases treated. Fever camps conducted in the affected area. Fogging done in the affected area. Health education given"
+2020,23,Tamil Nadu,Dindigul-Palani,Dengue,57,00,2020-06-07,2020-07-09,Under Control,"Cases reported from Village Aladipatti, HSC Pannaikadu I & II PHC Poolathur, Block Mannavanur. District RRT investigated the outbreak. House to house survey conducted. Mosquito breeding and pipe-line leakage and sewage contamination observed. A total of 06 serum samples collected and sent to DPHL Dindigul, of these 03 samples were found positive for Dengue by IgM ELISA. All cases treated. Fogging done. Source reduction activities undertaken. Health education given"
+2020,23,Maharashtra,Chandrapur,Food Poisoning,05,00,2020-05-27,,Under Control,"Cases reported from Village Ghodaanturni, PHC Jiwati, Taluk"
+2020,2,Bihar,Jahanabad,Kala-Azar,02,00,,2020-01-07,Under Control,"Cases reported from Village Pinjaur, PHC"
+2020,2,Jharkhand,Dhanbad,Chickenpox,10,00,,2020-01-08,Under Control,"Cases reported from Kharkabad, Gvindpur,"
+2020,2,Jharkhand,East Singhbhum,Chickenpox,32,00,,2020-01-07,Under Control,"Cases reported from Village Bagula, HSC"
+2020,2,Karnataka,Bagalkote,Chikungunya,33,00,,2020-01-28,Under Control,"Cases reported from Village Padankatti, PHC"
+2020,2,Karnataka,Belagavi,Food Poisoning,36,00,2020-01-08,2020-01-08,Under Control,"Cases reported from Village Sadashiv Nagar,"
+2020,2,Karnataka,Chikkamagaluru,Viral Hepatitis-A,22,00,2020-01-07,2020-01-10,Under Control,"Cases reported from Village G Hanumanahalli,"
+2020,2,Karnataka,Mysuru,Food Poisoning,20,00,2020-01-06,2020-01-07,Under Control,Cases reported from Village Adarsh Residential
+2020,2,Kerala,Wayanad,Food Poisoning,152,00,2020-01-02,2020-01-10,Under Surveillance,"Cases reported from Village Thazhe aramapatta,"
+2020,2,Kerala,,Mumps,09,,,,01-01-20,Cases reported from Village/PHC
+2020,2,Odisha,,Chickenpox,13,,,,03-01-20,"Cases reported from Village Karlakot, SC"
+2020,2,Odisha,,Food Poisoning,33,,,,09-01-20,Cases reported from Sandhapur UP School Ward
+2020,2,Punjab,,Mumps,16,,,,09-01-20,"Cases reported from Govt High School, Village"
+2020,2,Kerala,Pathnamathitta,Viral Hepatitis-A,54,00,,,Under Surveillance,Under Surveillance
+2020,2,Kerala,Pathnamathitta,Chickenpox,08,00,,,Under Control,"Cases reported from Village Sabarimala, HSC Sabarimala"
+2020,10,Assam,Karimganj,Measles,05,,2020-03-05,,Under Surveillance,"Cases reported from SC Lamar Bahadupur Medha, BPHC Girishganj. District RRT investigated the outbreak. House to house survey conducted. Throat swab and serum samples collected and result awaited. All cases treated. Health education given."
+2020,10,Bihar,Buxar,Acute Diarrhoeal Disease,50,,2020-03-03,,Under Surveillance,Under Surveillance
+2020,10,Bihar,West Champaran (Bettiah),Measles,23,,2020-02-06,,Under Surveillance,Under Surveillance
+2020,10,Chhattisgarh,Raigarh,Chickenpox,11,,2020-03-01,,Under Surveillance,"Cases reported from Village Bade Dumarpali, SHC Pamgarh, CHC Chaple. District RRT investigated the outbreak. Active case search conducted. All cases treated. Health camp organized in the affected area. Health education given."
+2020,10,Daman & Diu,Daman,Acute Diarrhoeal Disease,14,00,2020-03-04,2020-03-04,Under Control,"Cases reported from Aashramshala, Bhimpore."
+2020,10,Haryana,Nuh,Pertussis,12,00,2020-03-04,2020-03-11,Under Surveillance,"Cases reported from Village Bond and Sirdhrawat,"
+2020,10,Haryana,Nuh,Chickenpox,05,00,2020-03-03,2020-03-09,Under Surveillance,"Cases reported from Village/SC Nahida, PHC Punhana. District RRT investigated the outbreak. Active case search conducted. Cases presented with fever with rash. All cases treated. Health education given."
+2020,10,Jharkhand,Deoghar,Measles,01,00,2020-03-02,2020-03-04,Under Surveillance,Case reported from Kasturba Balika Vidyalaya
+2020,10,Karnataka,Dharwad,Measles,04,00,2020-03-06,2020-03-06,Under Surveillance,"Cases reported from Village Kumreshwara Nagar, UPHC Dharwad, Taluk Dharwad. District RRT investigated the outbreak. Active case search conducted. Cases presented with fever with rash. All cases treated. Vitamin A given in the affected area. Health education given."
+2020,10,Karnataka,Dharwad,Chickenpox,05,00,2020-03-04,2020-03-04,Under Control,"Cases reported from Village Lakmapur, PHC-U Betageri, Taluk Dharwad. District RRT investigated the outbreak. Active case search conducted. Cases presented with fever with rashes on the face, trunk and extremities. All cases treated. Health education given."
+2020,10,Karnataka,Raichur,Chikungunya,08,00,2020-03-02,2020-03-02,Under Control,"Cases reported from Village Hire Bergi, SC/PHC"
+2020,10,Kerala,Pathanamti tta,COVID-19,05,00,2020-03-08,2020-03-08,Under Surveillance,"Cases reported from Village Ranni Pazhavangadi,"
+2020,10,Odisha,Jajpur,Chickenpox,12,00,2020-03-01,2020-03-04,Under Control,"Cases reported from Village Jenapur, SC Jenapur, PHC N- Jenapur, Block Dharmasala. District RRT investigated the outbreak. Active case search done. The index case had attended school after onset of illness which may have led to the spread of infection. All cases treated. Health education given."
+2020,10,Odisha,Koraput,Anthrax,02,00,2020-03-03,2020-03-04,Under Control,"Cases reported from Village Rupuguda, GP/SC"
+2020,10,Odisha,Cuttak,Jaundice,08,00,2020-03-02,2020-03-03,Under Control,"Cases rported from Sikharpur Tala Sahi, Block"
+2020,10,Odisha,Mayurbhan j,Food Poisoning,11,00,2020-03-01,2020-03-02,Under Control,"Cases reported from Village/SC Digal Astia, CHC"
+2020,10,Odisha,Koraput,Food Poisoning,07,00,2020-03-11,2020-03-12,Under Control,"Cases reported from Village Dumdumiguda, GP"
+2020,10,Punjab,SAS Nagar,Chickenpox,13,00,2020-03-11,2020-03-12,Under Surveillance,"Cases reported from Slum area Baironpur, SHC"
+2020,10,Delhi,Delhi,COVID-19,03,00,2020-03-08,2020-03-08,Under Surveillance,Cases reported from Delhi. District RRT and
+2020,10,Haryana,Haryana,COVID-19,14,00,2020-03-08,2020-03-08,Under Surveillance,Cases reported from Harayana. District RRT and
+2020,10,Ladakh,Ladakh,COVID-19,02,00,2020-03-08,2020-03-08,Under Surveillance,Cases reported from Ladakh. District RRT and
+2020,10,Rajasthan,Rajasthan,COVID-19,02,00,2020-03-08,2020-03-08,Under Surveillance,Cases reported from Rajasthan. District RRT and
+2020,10,Tamil Nadu,Tamil Nadu,COVID-19,01,00,2020-03-08,2020-03-08,Under Surveillance,Cases reported from Tamil Nadu. District RRT and
+2020,10,Telangana,Telangana,COVID-19,01,00,2020-03-08,2020-03-08,Under Surveillance,Cases reported from Telanga. District RRT and
+2020,10,Uttar Pradesh,Uttar Pradesh,COVID-19,08,00,2020-03-08,2020-03-08,Under Surveillance,Cases reported from Uttar Pradesh. District RRT
+2020,10,Assam,Darrang (Mangaldoi),Chickenpox,04,00,,,Under Surveillance,Under Surveillance
+2020,10,Bihar,Madhubani,Chickenpox,20,,,,03-01-20,"Cases reported from Village Andheri, HSC Damodarpur,"
+2020,10,Bihar,Madhubani,Chickenpox,20,,,,26-01-20,"Cases reported from Village/HSC Pirokhar, PHC Madhwapur."
+2020,10,Jammu & Kashmir,Kupwara,Acute Diarrhoeal Disease,41,,,,28-02-20,"Cases reported from Shartgund Bala, Langate. District RRT"
+2020,10,Kerala,Ernakulam,Cholera,01,,,,21-02-20,"Case reported from Village/PHC Valakam, Block Pandapilly."
+2020,10,Maharashtra,Aurangabad,Leptospirosis,01,,,,19-02-20,"Case reported from Village Tidka, SC Nandgaon, PHC"
+2020,10,Maharashtra,Bhandara,Food Poisoning,95,00,2020-02-26,,Under Surveillance,"Cases reported from Village Zarap, SC Murmadi, PHC"
+2020,10,Maharashtra,Yavatmal,Mumps,28,00,2020-02-27,,Under Surveillance,Cases reported from Ralegaon. District RRT investigated the
+2020,10,Odisha,Mayurbhanj,Jaundice,09,00,2020-02-20,,Under Control,"Cases reported from Village Nuasahi, SC Nagapal, CHC Pur."
+2020,10,Odisha,Ganjam,Chickenpox,18,00,2020-02-15,,Under Surveillance,"Cases reported from Village Nerkaguda, GP Lulla, SC Lulla,"
+2020,10,Kerala,Thrissur,COVID-19,01,00,,,Under Surveillance,"Case reported from Village Mathilakom, HSC Perijanam, PHC/Block Mathilakam. District RRT investigated the outbreak. Case gave history of travel from Wuhan, China. She left from the affected country 23-1-20 and reached Cochin, Kerala 25-01-20. A total of 95 contacts were traced all are asymptomatic and negative for COVID 19. Case treated. Health education given."
+2020,10,Kerala,Kasaragod,COVID-19,01,,,2020-02-03,Under Surveillance,"Case reported from Village Ajanur, HSC FWC Madiyan, PHC Ajanur, BlockPeriya. District RRT investigated the outbreak. Case was a 23 year old male who had travelled from Wuhan, China. A total of 162 contacts traced, all are negative for COVID-19. Health education given on personal hygiene. Awareness created using mass media and social media networks. Cases treated. Awareness sessions arranged in schools."
+2020,10,Kerala,Alappuzha,COVID-19,01,,,2020-01-24,Under Surveillance,"Cases reported from Village Thamarakulam, HSC FWC Pachakkadu, PHC Thamarakulam, BlockChunakara. District RRT investigated the outbreak. Fever surveillance done. The case traveled along with a friend on 23-01-20 took a taxi from college to Wuhan Airport. A total of 67 contacts were traced. Primary contacts isolated and their samples sent to NIV, Pune were reported as negative for COVID-19. Cases treated. Health education given."
+2020,16,Assam,Kamrup,Chickenpox,07,00,,2020-04-19,Under control,Cases reported from Village Baidyapara & Na-
+2020,16,Assam,Lakhimpur,Chickenpox,04,00,,2020-04-19,Under control,"Cases reported from Village Dhalbasti,"
+2020,16,Karnataka,Uttara Kannada,Kyasanur Forest Disease,01,01,,2020-04-16,Under Control,"Cases reported from PHC/CHC Kumbarwada,"
+2020,16,Maharashtra,Chandrapur,Food Poisoning,40,00,,2020-04-14,Under control,"Cases reported from Village Ajaypur, PHC"
+2020,16,Tamil Nadu,Nagapatinam,Acute Diarrhoeal Disease,11,00,,2020-04-19,Under control,"Cases reported from Village Nathapallam, SC"
+2020,16,Maharashtra,Gadchiroli,Malaria,14,01,,,Under control,"Cases reported from Village Bangali, SC Laheri, PHC Laheri,"
+2020,16,Puducherry,Puducherry,Cholera,02,00,,,Under control,"Cases reported from 44 Maiammankoil street, pet"
+2020,40,Assam,Barpeta,Food Poisoning,106,00,,2020-10-03,Under Control,"Cases reported from Village Kardoiguri, Bijni"
+2020,40,Maharashtra,Amravati,Dengue,05,00,,2020-09-29,Under Control,"Cases reported from Jalgaon Arvi, PHC Talegaon"
+2020,40,Assam,Darrang (Mangaldoi),Japanese Encephalitis,13,04,,,Under Control,"Cases reported from several SC Hazarika Para, Mathanga,"
+2020,40,Uttar Pradesh,Bareilly,Diphtheria,10,03,,,Under Control,Cases of fever with throat pain reported from Village
+2020,33,Assam,Sonitpur (Tezpur),Epidemic Dropsy,26,03,,2020-08-13,Under Surveillance,Under Surveillance
+2020,33,Kerala,Wayanad,Acute Diarrhoeal Disease,31,00,,2020-08-13,Under Control,Cases reported from Ukkalikaval colony
+2020,33,Odisha,Balasore,Food Poisoning,24,00,,2020-08-16,Under Control,Cases reported from Village Laikhyanapur and
+2020,33,Assam,Kokrajhar,Japanese Encephalitis,01,00,,,Under Surveillance,Under Surveillance
+2020,3,Haryana,Jhajjar,Chickenpox,11,00,,2020-01-21,Under Control,Cases reported from Village Ramgarh Dhani &
+2020,3,Haryana,Kurukshetra,Viral Hepatitis,99,00,,2020-01-20,Under Surveillance,Under Surveillance
+2020,3,Maharashtra,Kolhapur,Chikungunya,11,00,,2020-01-17,Under Control,"Cases reported from Tygar Galli Kaneri, SC/PHC"
+2020,3,Punjab,Jalandhar,Acute Diarrhoeal Disease,57,00,2020-01-17,2020-01-18,Under Control,Cases reported from Area Guru Ravidass
+2020,3,Punjab,Amritsar,Viral Hepatitis-E,31,00,2020-01-16,2020-01-16,Under Surveillance,"Cases reported from Village Naushhera Colony,"
+2020,3,Tamil Nadu,Virudhunagar,Typhoid,30,00,2020-01-14,2020-01-14,Under Control,Cases reported from Village/HSC/PHC
+2020,3,Assam,Sonitpur (Tezpur),Food Poisoning,11,00,,,Under Control,"Cases reported from Village/SC Morol Gaon, BPHC/Block"
+2020,3,Bihar,West Champaran (Bettiah),Measles,09,00,,,Under Control,"Cases reported from Gaunaha, PHC Gaunaha, Sekh Majidwa,"
+2020,3,Jharkhand,West Singhbhum,Chickenpox,24,00,,,Under Control,"Cases reported from Village Hatgamhariya, Tola Hatsai,"
+2020,3,Karnataka,Vijayapur,Dengue,48,00,2020-01-03,,Under Surveillance,Cases reported from Village Naltwad Nagbenal LT SC
+2020,3,Kerala,Thrissur,Chickenpox,27,00,2019-12-25,,Under Control,"Cases reported from Village/HSC/PHC Varavoor, Block"
+2020,3,Odisha,Jajpur,Chickenpox,07,00,2020-01-08,,Under Control,"Cases reported from Village/SC Salapada, PHC Baunsamuli,"
+2020,3,Punjab,Pathnkot,Chickenpox,07,00,2020-01-01,,Under Control,"Cases reported from Village Flora, SHC Sherpur, PHC Bhoa,"
+2020,3,Karnataka,Belagavi,Food Poisoning,36,00,,,Under Control,"Cases reported from Village Sadashiv Nagar Belagavi Urban, UPHC Vinayak Nagar, Block Belagavi. District RRT investigated the outbreak. Cases presented with vomiting, fever and pain abdomen after consuming food in the hostel. A single water sample tested and was found to be fit. A total of 05 serum samples and 01 throat swab collected and tested, all serum samples were found to be negative for Lepto, Hepatitis A & E and Dengue. The throat swab was found negative for H1N1. A total of 05 samples were collected for bloodculture no growth seen. All cases treated. Health education given on food, water and hand hygiene."
+2020,3,Kerala,Ernakulam,Mumps,09,00,,,Under Surveillance,"Cases reported from Pallarimangalam Neriyamangalam Girls Hostel Pre metric school Neryamangalam. District RRT investigated the outbreak. Cases belonged to the age group 11-15 years and presented with mild fever, swelling and myalgia. All cases were treated. Health education given."
+2020,3,Kerala,Pathanamthitta,Viral Hepatitis-A,54,00,,,Under Control,"Cases reported from Chathenkey, SC Thirumoolapuram ward, Block Thiruvalla Municipality Thiruvalla PP Unit. District RRT investigated the outbreak. The area has a history of hepatitis A outbreak in the past. The children stay on a residential hostel and have food sharing practice; this may have led to transmission of infection among them. A total of 02 water samples collected and found to be negative. A total of 04 blood samples were found to be positive for Hepatitis A by IgM ELISA. All cases treated. Health education given"
+2020,3,Kerala,Wayanad,Kyasanur Forest Disease,03,0,,,Under Surveillance,"Cases reported from Manathavady, Thrisseri Bavali, Appapara. District RRT investigated the outbreak. All cases are from the same location. The area is surrounded by coffee estate and monkey deaths were reported from the area. A total of 03 blood samples collected and sent to MCVR Manipal were found to be positive for Kyassnur Forest Disease by RT PCR. Ticks from the affected area were collected and sent to NIV pune were found negative for KFD virus. All cases treated. Health education given."
+2020,24,Gujarat,Botad,Crimean-Congo Hemorrhagic Fever,01,00,,2020-06-09,Under Control,Case reported from Haripar Road Kothiwadi
+2020,24,Himachal Pradesh,Kangra,Acute Diarrhoeal Disease,28,00,,2020-06-13,Under Control,"Cases reported from CHC Khaira, Gadiara"
+2020,24,Maharashtra,Bhandra,Fever,03,01,,2020-06-13,Under Control,"Cases reported from Village Dholsar, SC/PHC"
+2020,24,Madhya Pradesh,Khargon,Food Poisoning,49,00,,2020-06-11,Under Control,Cases reported from Village Nagjhiri Moghan
+2020,24,Rajasthan,Bikaner,Food Poisoning,06,00,2020-06-12,2020-06-12,Under Control,"Cases reported from Village Karmisar, PHC Palan, Block Bikaner Rural. District RRT investigated the outbreak. Cases consumed food in social ceremony and presented with symptoms of vomiting and loose motion. 02 water samples collected and sent to PHED Lab Bikaner. Cases treated symptomatically. Health education given regarding food hygiene and sanitation."
+2020,24,Tamil Nadu,Tirunelveli,Chikungunya,04,00,2020-06-08,2020-06-09,Under Control,"Cases reported from Village/HSC Periyoor, PHC Karivalamvanthanallur, Block Sankarankoil. State and District NVBDCP officials were informed. House to house fever survey done. 4 blood sample collected were positive for Chikungunya (IgM ELISA). All cases treated symptomatically. Source reduction activities undertaken. Health education given."
+2020,24,Telangana,Adilabad,Acute Diarrhoeal Disease,40,00,2020-06-11,2020-06-11,Under Control,"Cases reported from Jawaharnagar, Muthyampat, Mdl. Bazarhathnoor. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. IEC done regarding safe drinking water and personal hygiene."
+2020,24,Kerala,Ernakulam,Dengue,20,00,2020-05-27,,Under Control,"Cases reported from Village Kakkattur, PHC Nellikuzhy,"
+2020,24,Maharashtra,Gadchiroli,Japanese Encephalitis,01,01,2020-05-31,,Under Control,"A case reported from Village/SC Kothari, PHC Lagam, Block"
+2020,37,Haryana,Palwal,Diphtheria,03,03,,2020-09-08,Under Control,2 Cases of fever with throat pain were reported
+2020,37,Jharkhand,Godda,Japanese Encephalitis,10,00,,2020-09-12,Under Control,"Cases reported from Godda Urban, St. Lukes"
+2020,37,Karnataka,Hassan,Food Poisoning,13,00,,2020-09-13,Under Control,"Cases reported from Village Bandiganalu,"
+2020,37,Odisha,Balasore,Acute Diarrhoeal Disease,06,00,,2020-09-13,Under Control,"Cases reported from Village Nalkuli, SC"
+2020,37,Assam,Lakhimpur,Fever,43,00,,,,"Cases reported from Village Joyhing TE, BPHC Boginodi,"
+2020,1,Andhra Pradesh,Kadapa,Food Poisoning,26,00,,2020-01-03,Under Control,Cases reported from Balayogi Prathiba
+2020,1,Andhra Pradesh,Prakasam,Food Poisoning,21,00,,2020-01-03,Under Control,"Cases reported from Village Lakshmakkapalli,"
+2020,1,Assam,Kamrup,Acute Diarrhoeal Disease,58,00,,2019-01-03,Under Control,Cases reported from Village Rawanboi. SC
+2020,1,Dadra and Nagar Haveli,Dadra & Nagar Haveli,Chickenpox,07,00,,2019-12-30,Under Surveillance,Under Surveillance
+2020,1,Dadra and Nagar Haveli,Dadra & Nagar Haveli,Chickenpox,04,00,2020-01-03,2020-01-03,Under Surveillance,Cases reported from Village/SC Mota Randha
+2020,1,Karnataka,Dakshina Kannada,Viral Fever,14,00,2020-01-01,2020-01-03,Under Surveillance,"Cases reported from Village/PHC/CHC Venoor,"
+2020,1,Karnataka,Uttara Kannada,Chikungunya,14,00,2019-12-30,2020-01-03,Under Surveillance,"Cases reported from Village Malavalli,"
+2020,1,Karnataka,Vijayapur,Dengue,48,00,2020-01-03,2020-01-03,Under Surveillance,"Cases reported from Village Nagabenal LT,"
+2020,1,Kerala,Kasaragod,Food Poisoning,1367,00,2019-12-30,2019-12-31,Under Control,"Cases reported from Village/HSC Kalliyot, CHC"
+2020,1,Kerala,Kannur,Food Poisoning,36,01,2019-12-30,2019-12-31,Under Control,"Cases reported from Village Kooveri & Naduvil,"
+2020,1,Kerala,Wayanad,Kyasanur Forest Disease,01,00,2020-01-01,2020-01-01,Under Surveillance,"Case reported from Village Thrisseleri, HSC"
+2020,1,Punjab,Amritsar,Chickenpox,15,00,2020-01-04,2020-01-04,Under Surveillance,"Cases reported from Barrack no 5, Cell no 6,"
+2020,1,Assam,Kamrup,Chickenpox,08,00,2019-12-10,,Under Control,"Cases reported from Village Jobegaon, SC Sajanpara, CHC"
+2020,1,Jharkhand,East Singhbhum,Japanese Encephalitis,09,01,2019-04-20,,Under Control,Cases reported from Block Jugsalai cum Golmuri. District
+2020,1,Jharkhand,East Singhbhum,Japanese Encephalitis,03,01,2019-08-24,,Under Control,Cases reported from Block Musabani. District RRT
+2020,1,Karnataka,Kolar,Japanese Encephalitis,03,00,2019-12-23,,Under Control,"Cases reported from Village Milathnagar, PHC/CHC"
+2020,1,Kerala,Kozhikode,Viral Hepatitis-A,47,00,2019-08-12,,Under Surveillance,"Cases reported from Village Thinoor, HSC Kaiveli, PHC"
+2020,1,Uttar Pradesh,Muzaffarnagar,Food Poisoning,10,00,2019-12-03,,Under Control,"Cases reported from Sadar, Meghakheri, Mustafabad. District"
+2020,17,Assam,Kamrup,Typhoid,45,00,,2020-04-21,Under Control,"Cases reported from Village Amingaon Area, SC"
+2020,17,Assam,Nagaon,Leptospirosis,02,01,,2020-04-22,Under Control,Cases reported from Village Gendhuwa Pathar
+2020,17,Assam,Darrang,Dysentery,26,00,,2020-04-29,Under Control,"Cases reported from Village Senpatipara, SC"
+2020,17,Bihar,Madhubani,Chickenpox,83,00,,2020-04-25,Under Surveillance,Under Surveillance
+2020,17,Haryana,Kurukshetra,Viral Hepatitis-E,08,00,2020-04-27,2020-04-27,Under Surveillance,"Cases reported from PHC Pipli, Kurukshetra."
+2020,17,Maharashtra,Kolhapur,Dengue,04,00,2020-04-21,2020-04-22,Under Surveillance,"Cases reported from AP Sangwadewadi, SC"
+2020,17,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,607,00,2020-04-21,2020-04-22,Under Control,Cases reported from Village Doulatwadi
+2020,17,Assam,Sonitpur (Tezpur),Rickettsial Scrub Typhus,02,00,,,Under Control,"Cases reported from Village Dhekiajuli, BPHC Garubandha"
+2020,17,Assam,Sonitpur (Tezpur),Food Poisoning,06,00,,,Under Control,"Cases reported from Village Bordekorai No-1, SC Bordekorai"
+2020,17,Kerala,Ernakulam,Dengue,17,00,,,Under Surveillance,Under Surveillance
+2020,8,Assam,Tinsukia,Chickenpox,16,00,,2020-02-21,Under Surveillance,Under Surveillance
+2020,8,Gujarat,Mahisagar,Food Poisoning,48,00,,2020-02-23,Under Surveillance,Under Surveillance
+2020,8,Gujarat,Patan,Viral Hepatitis-E,12,00,,2020-02-21,Under Surveillance,Under Surveillance
+2020,8,Jharkhand,Godda,Measles,09,00,,2020-02-20,Under Surveillance,Under Surveillance
+2020,8,Jharkhand,Saraikela Kharsawan,Chickenpox,11,,,,20-02-20,"Cases reported from Village Shantinagar, UPHC"
+2020,8,Jammu & Kashmir,Kulgam,Acute Diarrhoeal Disease,17,,,,16-02-20,Cases reported from Darul Aloom Simmaniya
+2020,8,Jammu & Kashmir,Srinagar,Viral Hepatitis-A,20,,,,16-02-20,"Cases reported from Gasoo Burzahama, Zadibal."
+2020,8,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,35,,,,18-02-20,"Cases reported from Village Allur B, PHC/CHC"
+2020,8,Karnataka,Yadgiri,Acute Diarrhoeal Disease,13,,,,18-02-20,"Cases reported from Village Gaundalli,"
+2020,8,Maharashtra,Jalgaon,Acute Diarrhoeal Disease,20,00,2020-02-19,2020-02-21,Under Control,"Cases reported from Village Vadave, SC Hartala,"
+2020,8,Odisha,Angul,Food Poisoning,15,00,2020-02-24,2020-02-25,Under Control,"Cases reported from Champatimunda, SC Tumuni"
+2020,8,Punjab,Barnala,Viral Hepatitis-E,45,00,2020-02-22,2020-02-22,Under Surveillance,"Cases reported from Shahid Bhagat Singh Nagar,"
+2020,8,Punjab,Fatehgarh Sahib,Viral Hepatitis-E,10,00,2020-02-19,2020-02-19,Under Surveillance,"Cases reported from Village Kotla Dadheri, SC"
+2020,8,Rajasthan,Ajmer,Food Poisoning,32,00,2020-02-22,2020-02-23,Under Control,"Cases reported from Village Arjunpura Khalsa,"
+2020,8,Tamil Nadu,Sivaganga,Acute Diarrhoeal Disease,13,00,2020-02-17,2020-02-17,Under Surveillance,"Cases reported from Village Vettivayal, HSC"
+2020,8,Tamil Nadu,Tiruvannamalai,Food Poisoning,09,00,2020-02-20,2020-02-24,Under Surveillance,Cases reported from a school in Village
+2020,8,Tamil Nadu,Thanjavur,Acute Diarrhoeal Disease,61,00,2020-02-17,2020-02-20,Under Surveillance,"Cases reported from Village Ward 44, 45, &"
+2020,8,Tamil Nadu,Villupuram,Acute Diarrhoeal Disease,05,00,2020-02-20,2020-02-20,Under Surveillance,Cases reported from Village Navamalmarudhur
+2020,8,Telangana,Warangal Urban,Acute Diarrhoeal Disease,55,00,2020-02-21,2020-02-23,Under Control,Cases reported from Kasturiba Gandi Balika
+2020,8,Uttarakhand,Dehradun,Mumps,05,00,2020-02-22,2020-02-22,Under Surveillance,"Cases reported from Khurbura, Block Raipur."
+2020,8,West Bengal,Medinapur West,Food Poisoning,425,00,2020-02-19,2020-02-20,Under Surveillance,"Cases reported from Village Kundalpal, GP"
+2020,8,Bihar,Madhubani,Chickenpox,07,00,2020-02-08,,Under Surveillance,Under Surveillance
+2020,8,Jammu & Kashmir,Sriagar,Chickenpox,40,00,2019-11-04,,Under Control,"Cases reported from Moti Mohalla, Hazratbal. District RRT"
+2020,8,Jammu & Kashmir,Reasi,Food Poisoning,171,00,2020-02-13,,Under Surveillance,Under Surveillance
+2020,8,Karnataka,Dakshin Kannada,Food Poisoning,14,00,2020-01-03,,Under Control,"Cases reported from School, Hostel in Venoor. District RRT"
+2020,8,Kerala,Thrissur,COVID-19,01,00,,,Under Surveillance,"Case reported from Village Mathilakom, HSC Perijanam, PHC/Block Mathilakam. District RRT investigated the outbreak. Case gave history of travel from Wuhan, China. She left from the affected country 23-1-20 and reached Cochin, Kerala 25-01-20. A total of 95 contacts were traced all are asymptomatic and negative for COVID 19. Case treated. Health education given."
+2020,8,Kerala,Kasaragod,COVID-19,01,00,,,Under Surveillance,"Case reported from Village Ajanur, HSC FWC Madiyan, PHC Ajanur, Block Periya. District RRT investigated the outbreak. Case was a 23 year old male who had travelled from Wuhan, China. A total of 162 contacts traced, all are negative for COVID-19. Health education given on personal hygiene. Awareness created using mass media and social media networks. Cases treated. Awareness sessions arranged in schools."
+2020,8,Kerala,Alappuzha,COVID-19,01,00,,,Under Surveillance,"Cases reported from Village Thamarakulam, HSC FWC Pachakkadu, PHC Thamarakulam, Block Chunakara. District RRT investigated the outbreak. Fever surveillance done. The case traveled along with a friend on 23-01-20 took a taxi from college to Wuhan Airport. A total of 67 contacts were traced. Primary contacts isolated and their samples sent to NIV, Pune were reported as negative for COVID-19. Cases treated. Health education given."
+2020,7,Assam,Karimganj,Acute Respiratory Infection,08,06,,2020-02-12,Under Control,"Cases reported from Nilambazar, SC Bazarghat,"
+2020,7,Gujarat,Banaskantha,Measles,09,00,,2020-02-14,Under Surveillance,Under Surveillance
+2020,7,Gujarat,Mahesana,Measles,05,00,,2020-02-15,Under Surveillance,Under Surveillance
+2020,7,Gujarat,Mahesana,Measles,10,00,,2020-02-13,Under Surveillance,Under Surveillance
+2020,7,Gujarat,Patan,Measles,05,00,2020-02-12,2020-02-13,Under Control,"Cases reported from PHC Sidhapur, Sidhapur"
+2020,7,Gujarat,Jamnagar,Acute Diarrhoeal Disease,37,00,2020-02-13,2020-02-17,Under Control,"Cases reported from Sanosara, SC Sanosara, PHC"
+2020,7,Haryana,Nuh,Chickenpox,10,00,2020-02-12,2020-02-18,Under Surveillance,"Cases reported from Village Nai Nangla, SC"
+2020,7,Jharkhand,East Singhbhum,Chickenpox,21,00,2020-02-02,2020-02-14,Under Control,"Cases reported from Village Raipur, HSC"
+2020,7,Jharkhand,Khunti,Chickenpox,09,00,2020-02-12,2020-02-12,Under Control,"Cases reported from Village Barkatoli, SC Echa,"
+2020,7,Jharkhand,West Singhbhum,Food Poisoning,72,00,2020-02-14,2020-02-14,Under Surveillance,Cases reported from Village Kasturba Gandhi
+2020,7,Kerala,Pathanamthitta,Acute Diarrhoeal Disease,12,00,2020-02-11,2020-02-11,Under Surveillance,"Cases reported from Village Naranamoozhy, HSC"
+2020,7,Madhya Pradesh,Umaria,Measles,15,00,2020-02-13,2020-02-13,Under Control,"Cases reported from Village Barkhera, SHC"
+2020,7,Odisha,Nabarangpur,Food Poisoning,04,02,2020-02-12,2020-02-13,Under Surveillance,"Cases reported from Village Dandamunda, SC"
+2020,7,Odisha,Sundargarh,Food Poisoning,25,00,2020-02-14,2020-02-17,Under Control,Cases reported from Sukuda Primary School
+2020,7,Punjab,Sasnagar,Chickenpox,09,00,2020-02-11,2020-02-13,Under Surveillance,Cases reported from Government Meritorious
+2020,7,Punjab,Faridkot,Chickenpox,11,00,2020-02-10,2020-02-18,Under Surveillance,"Cases reported from Govt. Primary School,"
+2020,7,Punjab,Moga,Mumps,09,00,2020-02-15,2020-02-15,Under Control,"Cases reported from Govt. Primary School,"
+2020,7,Tamil Nadu,Tiruvannamalai,Acute Diarrhoeal Disease,31,00,2020-02-13,2020-02-17,Under Surveillance,"Cases reported from Village Palayanur/Periyeri,"
+2020,7,Tamil Nadu,Dharmapuri,Food Poisoning,13,00,2020-02-12,2020-02-12,Under Surveillance,Under Surveillance
+2020,7,Tamil Nadu,Salem,Chickenpox,40,00,2020-02-12,2020-02-12,Under Surveillance,Under Surveillance
+2020,7,West Bengal,Uttar Dinajpur,Food Poisoning,409,00,2020-02-11,2020-02-12,Under Surveillance,Under Surveillance
+2020,7,Jharkhand,East Singhbhum,Chickenpox,81,00,2020-01-16,,Under Control,"Cases reported from Village Amlatola, HSC Amlatola, Block"
+2020,7,Jharkhand,Saraikela Kharsawan,Chickenpox,15,00,2020-02-05,,Under Surveillance,"Cases reported from Village Kopilong, HSC Sursi, CHC"
+2020,7,Jharkhand,Saraikela Kharsawan,Chickenpox,07,00,2020-02-05,,Under Surveillance,"Cases reported from Village Sindri, HSC Mundatand, CHC"
+2020,7,Jharkhand,Saraikela Kharsawan,Chickenpox,09,00,2020-02-08,,Under Surveillance,"Cases reported from Village Satbahini, UPHC Adiyapur,"
+2020,7,Jammu & Kashmir,Srinagar,Viral Hepatitis-A,39,00,2019-10-05,,Under Control,"Cases reported from Sheikh Dawood Colony, Zone"
+2020,7,Kerala,Kasaragod,Malaria,05,00,2020-01-29,,Under Surveillance,"Cases reported from Block Kasaba Kadappuram, HSC/PHC"
+2020,7,Kerala,Kozhikode,Viral Hepatitis-A,36,00,2020-01-21,,Under Surveillance,"Cases reported from Village Engappuzha, HSC Puthupady,"
+2020,7,Kerala,Pathanamthitta,Viral Hepatitis-A,05,00,2020-12-18,,Under Surveillance,"Cases reported from Village Pandalam Municipality, HSC"
+2020,7,Maharashtra,Bhandara,Chickenpox,10,00,2020-01-31,,Under Control,"Cases reported from Village Bhojapur, SC Kudurli, PHC"
+2020,7,Maharashtra,Bhandara,Chickenpox,06,00,2020-01-28,,Under Control,"Cases reported from Village Hattidoi, SC Mohadura, PHC"
+2020,7,Maharashtra,Bhandara,Food Poisoning,106,00,2020-01-06,,Under Control,"Cases reported from Village Rohani, SC/PHC Kudegaon,"
+2020,7,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,56,00,2020-02-06,,Under Control,"Cases reported from Bujavade, SC Bujevade, PHC Adkur,"
+2020,7,Maharashtra,Raigad,Measles,05,00,2020-01-29,,Under Surveillance,"Cases reported from Village/SC Taloja, PHC Wavanje, Block"
+2020,7,Odisha,Koraput,Acute Diarrhoeal Disease,20,00,2020-02-08,,Under Control,Cases reported from SSD Girls High School G. PHC/CHC
+2020,7,West Bengal,Jhargram,Acute Diarrhoeal Disease,62,00,2020-02-08,,Under Surveillance,"Cases reported from Village Khosa & Guri, GP Nepura,"
+2020,7,Kerala,Thrissur,COVID-19,01,00,,,Under Surveillance,"Case reported from Village Mathilakom, HSC Perijanam, PHC/Block Mathilakam. District RRT investigated the outbreak. Case gave history of travel from Wuhan, China. She left from the affected country 23-1-20 and reached Cochin, Kerala 25-01-20. A total of 95 contacts were traced all are asymptomatic and negative for COVID 19. Case treated. Health education given."
+2020,7,Kerala,Kasaragod,COVID-19,01,00,,,Under Surveillance,"Case reported from Village Ajanur, HSC FWC Madiyan, PHC Ajanur, Block Periya. District RRT investigated the outbreak. Case was a 23 year old male who had travelled from Wuhan, China. A total of 162 contacts traced, all are negative for COVID-19. Health education given on personal hygiene. Awareness created using mass media and social media networks. Cases treated. Awareness sessions arranged in schools."
+2020,45,Assam,Nalbari,Food Poisoning,36,00,,2020-11-05,Under Control,"Cases reported from Village Dolgobindapur, PHC"
+2020,45,Nagaland,Longleng,Rickettsial Scrub Typhus,65,01,,2020-11-09,Under Surveillance,Under Surveillance
+2020,45,Odisha,Subarnapur,Viral Hepatitis-A,04,00,,2020-11-05,Under Control,"Cases reported from Chamarpur, PO-Digsara, PS-"
+2020,45,Odisha,Mayurbhanj,Food Poisoning,26,00,,2020-11-06,Under Control,Cases reported from Sethi Sahi (Solagadia) Block
+2020,45,Maharashtra,Kolhapur,Chikungunya,11,00,,,Under Control,"Cases reported from Ichalkaranji. District RRT investigated the outbreak. State and District NVBDCP officials were informed. House to house survey conducted. Breeding sites identified in the area. A total of 14 blood samples collected and sent to SSH, CPRH, Kolhapur of these 11 were found to be positive for Chikungunya by IgM ELISA. All cases treated. Source reduction activities undertaken. Fogging done. Personal protective and environmental measures for vector control adopted. Health education given"
+2020,45,Madhya Pradesh,Khargon,Dengue,22,00,,,Under Surveillance,"Cases reported from Khargone, Block Kharode, Kasrawad and Maheshwar. District RRT investigated the outbreak. State and District NVBDCP officials were informed. House to house survey conducted. A total of 14 male and 8 female affected, most cases belonged to the age group 11-30 years. A total of 56 blood samples collected and sent to District Sentinel Site Lab District Hospital Khargon and 22 samples were found to be positive for Dengue by IgM ELISA. All cases treated. Fogging done. Health Education given"
+2020,43,Maharashtra,Ahmednagar,Food Poisoning,45,00,2020-10-17,2020-10-19,Under Control,"Cases reported from Village Chinchvihire,"
+2020,43,Tamil Nadu,Ramanathapur am- Paramakudi,Dengue,21,00,2020-10-15,2020-10-26,Under Control,Cases reported from Village Urakudi
+2020,20,Assam,Dibrugarh,Acute Diarrhoeal Disease,21,00,,2020-05-16,Under control,"Cases reported from Village 26 Ghoria Gaon, SC"
+2020,20,Assam,Jorhat,Japanese Encephalitis,04,00,,2020-05-15,Under control,"Cases reported from Village Titabor, Nakachari,"
+2020,20,Manipur,Bishnupur,Japanese Encephalitis,01,00,,2020-05-13,Under control,Cases reported from Village Moirang. District
+2020,20,Odisha,Bolangir,Acute Diarrhoeal Disease,52,00,,2020-05-16,Under control,Cases reported from CHC Deogaon. District RRT
+2020,20,West Bengal,Bankura,Food Poisoning,123,00,,2020-05-16,Under control,"Cases reported from Monohartola, Rampur, Ward"
+2020,20,Arunachal Pradesh,Dibang valley,Enteric Fever,12,00,,,Under control,Cases reported from Anini Township. District RRT
+2020,20,Assam,Karbi-Anglog (Diphu),Food Poisoning,104,00,,,Under control,"Cases reported from CRPF Camp Birla Gate, SC Rongkhelon,"
+2020,20,Sikkim,East Singtam Gangtok,Acute Diarrhoeal Disease,71,00,,,Under control,Cases reported from ITBP Tadong And ITBP Namli East
+2020,20,Uttar Pradesh,Khusi Nagar,Chickenpox,06,00,,,Under control,"Cases reported from Village Khajuria No 3, CHC/Block"
+2020,9,Assam,Chirang,Chickenpox,06,02,2020-02-20,,Under Control,"Cases reported from Village Amlaguri, SC"
+2020,9,Assam,Dibrugarh,Viral Hepatitis-A,03,00,2020-02-17,,Under Surveillance,Under Surveillance
+2020,9,Assam,Dibrugarh,Food Poisoning,15,00,2020-02-26,,Under Surveillance,Under Surveillance
+2020,9,Assam,Jorhat,Enteric Fever,09,00,2020-02-17,,Under Surveillance,Under Surveillance
+2020,9,Assam,Lakhimpur,Food Poisoning,81,00,2020-02-22,2020-02-26,Under Control,"Cases reported from Padigaon, SC Raidongia,"
+2020,9,Assam,Tinsukia,Chickenpox,25,00,2020-02-22,2020-02-29,Under Surveillance,"Cases reported from Village/SC Monkhooshi,"
+2020,9,Assam,Udalguri,Chickenpox,08,00,2020-02-20,2020-02-28,Under Surveillance,"Cases reported from Village Dharamjuli Jungle, SC"
+2020,9,Bihar,Jahanabad,Chickenpox,17,00,2020-02-22,2020-02-28,Under Control,"Cases reported from Village Pakari, APHC Mandil,"
+2020,9,Gujarat,Narmada,Food Poisoning,09,00,2020-02-27,2020-02-27,Under Surveillance,"Cases reported from Village Khuparbunda (Aganvadi), SC Badda, PHC Khaidipada, Taluk Dediyapada. District RRT investigated the outbreak. Active case search done. Cases occurred probably due to consumption of contaminated milk. All cases treated. Health education given."
+2020,9,Gujarat,Narmada,Jatropha Poisoning,06,00,2020-02-27,2020-02-28,Under Surveillance,"Cases reported from Village Shaherav (Tarshal), SC"
+2020,9,Jharkhand,Pakur,Chickenpox,28,00,2020-02-17,2020-02-29,Under Surveillance,Cases reported from Village Sonadhani (Santhal
+2020,9,Jharkhand,Godda,Food Poisoning,14,00,2020-03-02,2020-03-03,Under Control,"Cases reported from Poreyahat Devdand, Shyamlaltuddu Memorial Middle School Chorbad. District RRT investigated the outbreak. Cases presented with pain abdomen, headache, nausea after consuming puffed rice with ghugni. All cases treated. Health education given."
+2020,9,Jharkhand,West Singhbhum,Chickenpox,32,00,2020-02-25,2020-02-28,Under Surveillance,"Cases reported from Village Jangiburu, HSC"
+2020,9,Karnataka,Chamarajana gar,Acute Diarrhoeal Disease,10,00,2020-02-11,2020-02-24,Under Control,"Cases reported from Village Nagavalli, SC Nallur Mole, PHC Nagavalli. District RRT investigated the outbreak. Active case search conducted. All cases treated. Chlorination of overhead tanks done in the affected area. Health education given on hand and water hygiene."
+2020,9,Karnataka,Raichur,Chikungunya,06,00,2020-02-24,2020-02-24,Under Control,"Cases reported from SC/PHC Gurugunta, Block"
+2020,9,Kerala,Wayanad,Acute Diarrhoeal Disease,47,00,2020-02-21,2020-02-26,Under Surveillance,"Cases reported from Village Vellamunda, HSC"
+2020,9,Maharashtra,Ahmednagar,Measles,08,00,2020-02-17,2020-02-27,Under Control,"Cases reported from Village Pirewadi, Akola Lohsar"
+2020,9,Maharashtra,Sindudurng (Kudal),Kyasanur Forest Disease,02,01,2020-02-17,2020-02-24,Under Surveillance,"Cases reported from Padve Dhangar, SC Kalane,"
+2020,9,Maharashtra,Sindudurng (Kudal),Acute Diarrhoeal Disease,49,00,2020-02-22,2020-02-25,Under Surveillance,"Cases reported from SC Sateli Bhedashi, PHC Sateli"
+2020,9,Madhya Pradesh,Khargon,Chickenpox,51,00,2020-02-12,2020-02-25,Under Surveillance,Cases reported from Asthagram Trust Rahimpura Block Khargone. District RRT investigated the outbreak. Active case search done. Most cases were below 14 years of age. All cases treated. Health education given.
+2020,9,Madhya Pradesh,Rewa,Food Poisoning,15,00,2020-02-21,2020-02-24,Under Surveillance,Cases reported from Village Gyanoday Vidyalay
+2020,9,Madhya Pradesh,Sheopur- Kalan,BHC Poisoning,06,00,2020-02-25,2020-02-26,Under Control,"Cases reported from Dhab Ki Talai, SHC"
+2020,9,Meghalaya,South Garo Hills,Chickenpox,08,00,2020-02-27,2020-03-02,Under Surveillance,"Cases reported from Village Konagittim, SC Gasuapara, PHC Sibbari, Block Gasuapara. District RRT investigated the outbreak. House to house survey conducted. Cases presented with fever with rash. All cases treated. Health education given."
+2020,9,Odisha,Balasore,Food Poisoning,21,00,2020-02-27,2020-02-27,Under Control,Cases reported from Village Pratapur (Hamlet-
+2020,9,Odisha,Balasore,Food Poisoning,09,00,2020-03-01,2020-03-03,Under Control,"Cases reported from Village Khalamuhani, GP"
+2020,9,Odisha,Balasore,Food Poisoning,30,00,2020-03-01,2020-03-03,Under Control,"Cases reported from Banabhuin Govt High school,"
+2020,9,Punjab,Ludhiana,Viral Hepatitis,10,00,2020-02-24,2020-02-24,Under Surveillance,Cases reported from Durlabh Nagar And Kang
+2020,9,Tamil Nadu,Thanjavur,Chickenpox,09,00,2020-02-25,2020-03-01,Under Control,"Cases reported from Village Vivekananda School, HSC Thirulogi, PHC Thugili. District RRT investigated the outbreak. All cases treated. Health education given."
+2020,9,Tamil Nadu,Thiruvallur,Food Poisoning,45,00,2020-02-25,2020-02-25,Under Surveillance,"Cases reported from HSC Odhapai, PHC Katchur,"
+2020,9,Uttar Pradesh,Ghazipur,Chickenpox,12,00,2020-02-25,2020-02-25,Under Control,"Cases reported from Village Churamanpur (Jhoriya),"
+2020,9,Uttarakhand,U S Nagar,Food Poisoning,98,00,2020-02-24,2020-03-01,Under Control,"Cases reported from Village Basantipur, Block Gadarpur. District RRT investigated the outbreak. Active case search done. Most cases belonged to the age group 20-30 years. A total of 03 food samples collected and sent to Rudrapur Lab, result awaited. All cases treated. Health education given."
+2020,9,West Bengal,Purulia,Acute Diarrhoeal Disease,68,00,2020-02-27,2020-02-28,Under Surveillance,Cases reported from Village Parbelia. - Parbelia 8
+2020,9,Kerala,Thrissur,COVID-19,01,00,2020-01-27,,Under Surveillance,"Case reported from Village Mathilakom, HSC"
+2020,9,Kerala,Kasaragod,COVID-19,00,,,,"Case reported from Village Ajanur, HSC FWC","Case reported from Village Ajanur, HSC FWC"
+2020,9,Kerala,Alappuzha,COVID-19,00,,,,"Cases reported from Village Thamarakulam, HSC","Cases reported from Village Thamarakulam, HSC"
+2020,42,Tamil Nadu,Vellore-Ranipet,Food Poisoning,38,00,,2020-10-19,Under Control,Cases reported from Village/HSC Guruvarajapet
+2020,42,Assam,Kokrajhar,Japanese Encephalitis,04,02,,,Under Control,"Cases reported from several BPHC, Pratapkhata, Serfanguri"
+2020,30,Assam,Bongaigaon,Japanese Encephalitis,04,00,,2020-07-22,Under Control,"Cases reported from various villages, SC"
+2020,30,Assam,Karbi-Anglog (DIPHU),Japanese Encephalitis,01,00,,2020-02-24,Under Control,"Case reported from Village Dokhora Bey Gaon,"
+2020,30,Assam,Lakhimpur,Japanese Encephalitis,01,00,2020-07-13,2020-07-20,Under Control,"Case reported from Village Kaman Chapori, SC"
+2020,30,Assam,Dima Hasao,Rickettsial Scrub Typhus,03,01,2020-07-19,2020-07-26,Under Control,"Cases reported from Mahur, Village Kanabasti,"
+2020,30,Assam,Dima Hasao,Japanese Encephalitis,01,00,2020-07-16,2020-07-24,Under Control,"Case reported from Village Nathudisa, PHC"
+2020,30,Assam,Udalguri,Japanese Encephalitis,01,01,2020-07-22,2020-07-24,Under Control,"Case reported from Village Nisilamari, SC Pachim Chamua Gaon, BPHC Orang. District RRT investigated the outbreak. State and District NVBDCP officials were informed. House to house survey conducted. Water logging and paddy field found in the affected area. The deceased was a 3month old female who had presented with fever, belonged to lower socio- economic status and Japanese Encephalitis vaccination status was unknown. A single CSF sample was collected and tested at Tezpur Mission Hospital, Sonitpur was found positive for Japanese Encephalitis by IgM ELISA. Fogging done in the affected area. Health education given"
+2020,30,Nagaland,Tuensang,Measles,01,00,2020-07-24,2020-07-24,Under Control,"Case reported from High School B Ward Tuensang. District RRT investigated the outbreak. Active case search conducted. The case was a 5 month old female presented with fever, maculopapular rash, cough and running nose. Lab samples collected and result awaited. Case treated. Health education given"
+2020,11,Arunachal Pradesh,Anjaw,Food Poisoning,27,02,2020-03-14,,Under Surveillance,Under Surveillance
+2020,11,Assam,Darrang (Mangaldoi),Food Poisoning,70,00,2020-03-09,,Under Control,Cases reported from Village/SC Mollapara BPHC
+2020,11,Assam,Lakhimpur,Food Poisoning,16,00,2020-03-12,,Under Surveillance,Under Surveillance
+2020,11,Gujarat,Mahesana,Measles,07,00,2020-03-08,,Under Surveillance,Under Surveillance
+2020,11,Gujarat,Mahesana,Measles,05,00,2020-03-09,2020-03-11,Under Surveillance,"Cases reported from Desainagar, UHC Manavashramta. District RRT investigated the outbreak. Active case search conducted. A total of 05 serum samples collected and sent to BJMC, Ahmedabad. Result awaited. All cases treated. Health education given."
+2020,11,Himachal Pradesh,Mandi,Acute Diarrhoeal Disease,33,00,2020-03-10,2020-03-12,Under Surveillance,"Cases reported from Village Chailchowk Rehan,"
+2020,11,Jharkhand,West Singhbhum,Food Poisoning,50,00,2020-03-06,2020-03-09,Under Surveillance,"Cases reported from Village Tilingdiri, HSC"
+2020,11,Odisha,Kandhamal,Acute Diarrhoeal Disease,64,00,2020-03-13,2020-03-15,Under Control,Cases reported from
+2020,11,Odisha,Balasore,Food Poisoning,11,00,2020-03-11,2020-03-11,Under Control,"Cases reported from Village Ranasingpur, SC"
+2020,11,Tamil Nadu,Thanjavur,Chickenpox,17,00,2020-03-12,2020-03-12,Under Control,"Cases reported from Village Ward 31 (Andu Illam,"
+2020,11,Tamil Nadu,Thiruvarur,Acute Diarrhoeal Disease,32,00,2020-03-10,2020-03-11,Under Surveillance,Cases reported from Village Thiruvarur
+2020,11,Bihar,Madhubani,Chickenpox,51,00,,,Under Surveillance,Under Surveillance
+2020,11,Bihar,Nalanda,Chickenpox,15,00,,,Under Surveillance,Under Surveillance
+2020,11,Maharashtra,Latur,Food Poisoning,10,00,,,Under Control,"Cases reported from Village Hasegaonwadi, SC/PHC"
+2020,11,Tamil Nadu,Perambalur,Chickenpox,07,00,,,Under Control,"Cases reported from Village Ayukudi, PHC Maruvathur,"
+2020,53,Andhra Pradesh,Anantapur,Food Poisoning,13,00,,2021-01-05,Under Control,"Cases reported from Mandly, Village/SC Mandal,"
+2020,53,Maharashtra,Amravati,Acute Diarrhoeal Disease,53,00,,2020-12-31,Under Surveillance,Under Surveillance
+2020,53,Madhya Pradesh,Morena,Food Poisoning,07,00,,2021-01-02,Under Surveillance,Under Surveillance
+2020,53,Meghalaya,East Jaintia Hills,Chickenpox,10,00,,2021-01-04,Under Surveillance,Under Surveillance
+2020,53,Mizoram,Serchhip,Acute Diarrhoeal Disease,36,00,,2020-12-30,Under Surveillance,Under Surveillance
+2020,53,Odisha,Rayagada,Acute Diarrhoeal Disease,31,00,,2021-01-05,Under Control,Cases reported from Village M Pitesu (Adibasi
+2020,53,Tamil Nadu,Thanjavur,Food Poisoning,05,00,2020-12-29,2020-12-29,,"Cases reported from Village Anoor, HSC Athiyur, PHC Kothangudi, Block Kumbakonam. District RRT investigated the outbreak. Health Education was given regarding personal hygiene."
+2020,53,Assam,Tinsukia,Leptospirosis,01,00,2020-12-14,,31-12-20,"A 43 year old female from Village Hijuguri, SC Dhekiajuri, BPHC Hapjan. presented with high fever with headache followed by myalgia. Blood sample tested positive for Leptospira by IgM ELISA. District RRT investigated the outbreak. Health Education was given regarding leptospirosis."
+2020,53,Maharashtra,Beed,Chikungunya,10,00,2020-10-16,,31-12-20,"Cases were reported from Ananadwadi PHC Yelambghat. 05 blood samples were collected for Dengue & Chikungunya test, out of which 02 samples tested positive for Chikungunya by IgM ELISA. Breeding sites of aedes mosquito were observed. District RRT investigated the outbreak. Health Education was given."
+2020,53,Maharashtra,Beed,Fever,41,00,2020-12-07,,31-12-20,"Cases reported from Babhuldara tanda PHC Chaklamba Tq Georai. 10 blood samples were taken, all were found negative for Dengue & Chikungunya. District RRT investigated the outbreak. Health Education was given."
+2020,53,Maharashtra,Beed,Chikungunya,15,00,2020-09-16,,31-12-20,"Cases reported from Mochipimpalgaon, PHC Nalwandi Tq Beed. 15 samples were collected for Dengue & Chikungunya test, out of which 07 samples were found positive for Chikungunya by IgM ELISA. District RRT investigated the outbreak. Health Education was given regarding Chikungunya."
+2020,53,Maharashtra,Parbhani,Acute Diarrhoeal Disease,66,00,2020-10-05,,31-12-20,"Cases reported from Village Nandgaon, PHC Walur, Block Selu.12 water samples sent for test; 07 samples found contaminated. District RRT investigated the outbreak. Health Education was given regarding purification of water."
+2020,53,Maharashtra,Parbhani,Fever,30,01,2020-10-27,2020-12-31,"Cases reported from Village & PHC Pedgaon, Block Parbhani. 29 blood samples were collected; serum sample collected was negative for Dengue. Out of 1260 (houses) and 3780 (containers), 175 containers had confirmed breeding sites of Aedes Mosquito Larva. District RRT investigated the outbreak. Health Education was given regarding fogging and abating measures. The deceased was a 55 year old female.",31-12-20
+2020,53,Maharashtra,Thane,Leptospirosis,04,01,2020-11-12,2020-12-29,"Multiple cases were reported from Village Mhatrepada, SC Hedutane, PHC Nilje; Village Kalambad, SC Palu, PHC Dhasai, Taluka Murbad; Village & SC Sapgaon, PHC Shenva, Taluka Shahapur; Village Indirawadi, SC & PHC Saralgaon, Taluka Murbad. The cases presented with fever, headache and muscle pain. On RDK testing, 87 samples tested for Leptospirosis, 133 for Dengue, 121 for Malaria; out of which 05 Leptospirosis positive, 25 NS-1, 10-IGg, 5-IG M- Dengue, 3-PF Malaria, 01 mix Malaria positive. District RRT investigated the outbreak. Rapid fever survey done. Doxycycline chemoprophylaxis was given.",29-12-20
+2020,25,Gujarat,Sabarkantha,Acute Diarrhoeal Disease,08,00,,2020-06-17,Under Control,"Cases reported from Village Davad, PHC Aroda,"
+2020,25,Maharashtra,Chandrapur,Viral Hepatitis-A,28,00,,2020-06-18,Under Control,"Cases reported from Sidharthnagar, Block"
+2020,25,Kerala,Kannur,Dengue,174,02,,,Under Control,"Cases reported from Village Kooveri, PHC Chapparapadavu,"
+2020,25,Kerala,Kannur,Dengue,94,02,,,Under Control,"Cases reported from Village Pariyaram, HSC Mavichery"
+2020,25,Kerala,Kozhikode,Dengue,30,00,2020-01-20,,Under Control,"Cases reported from Village Chakkitipara, HSC Muthukad,"
+2020,12,Bihar,Bhojpur,Chickenpox,28,00,,2020-03-16,Under Control,"Cases reported from Village/HSC Fuhan, PHC"
+2020,12,Bihar,Buxar,Chickenpox,21,00,,2020-03-19,Under Control,Cases reported from Village/HSC Purana
+2020,12,Bihar,Katihar,Chickenpox,17,00,,2020-03-20,Under Control,"Cases reported from PHC Kursela, Tengariya"
+2020,12,Gujarat,Botad,Crimean-Congo Hemorrhagic Fever,01,00,,2020-03-18,Under Control,"Case reported from Village Paliyad, SC Paliyad"
+2020,12,Karnataka,Raichur,Dengue,15,00,2020-03-16,2020-03-17,Under Control,"Cases reported from Village Katti, SC Baban, PHC Sajjalgudda, Block Lingsugur. District RRT investigated the outbreak. House to house survey conducted. High mosquito density and high breeding sites observed. Poor hygiene conditions and sanitation observed. A total of 15 serum blood samples collected and tested at DSL, Raichur and 01 sample positive for Dengue by IgM ELISA. All cases treated. Source reduction activities undertaken. Fogging done. Health education given."
+2020,12,West Bengal,Nadia,Food Poisoning,40,00,2020-03-19,2020-03-20,Under Control,"Cases reported from Village Raynagar Daspara, GP Nokari, Block Ranaghat-II. District RRT investigated the outbreak. House to house survey conducted. A total of 05 rectal swab, food samples and water sample collected and result awaited. All cases treated. Health education given."
+2020,29,Assam,Dhemaji,Japanese Encephalitis,01,01,,2020-07-15,Under Control,"Case reported from Village 1 No., Borbila"
+2020,29,Assam,Lakhimpur,Japanese Encephalitis,01,00,,2020-07-19,Under Control,"Case reported from Village Morton Chapori, Na"
+2020,29,Meghalaya,South West Garo Hills,Acute Diarrhoeal Disease,42,01,,2020-07-14,Under Control,"Cases reported from Village Rangiyam, HSC"
+2020,29,Tamil Nadu,Ariyalur,Acute Diarrhoeal Disease,18,00,2020-07-13,2020-07-13,Under Control,"Cases reported from Village Rangiyam, HSC"
+2020,29,Tamil Nadu,Namakkal,Viral Hepatitis-A,16,00,2020-07-19,2020-07-22,Under Control,"Cases reported from Village Alampalayam, HSC"
+2020,29,Assam,Karbi- Anglog (Diphu),Japanese Encephalitis,01,01,,,Under Surveillance,Under Surveillance
+2020,29,Assam,Kokrajhar,Japanese Encephalitis,01,00,,,Under Control,"Case reported from Dotma, BPHC Nawerbhita. District RRT"
+2020,29,Assam,Kokrajhar,Food Poisoning,03,02,,,Under Control,Cases reported from Dotma BPHC. District RRT investigated
+2020,29,Assam,Marigaon,Japanese Encephalitis,03,01,,,Under Control,"Cases reported from Village Borchapori, Bagalipara Jungal"
+2020,29,Kerala,Kozhikode,Dengue,20,00,2020-06-15,,Under Control,"Cases reported from Village Mepayur, HSC Keezhpeyur,"
+2020,29,Madhya Pradesh,Guna,Food Poisoning,70,00,2020-06-30,,Under Control,Cases reported from Village Shri Ram Colony Guna Urban
+2020,14,Maharashtra,RRT,Chickenpox,10,00,2020-03-30,2020-03-30,,Kapshi Chandur. District RRT investigated the
+2020,51,Assam,Tinsukia,Chickenpox,15,00,,2020-12-16,Under Surveillance,Under Surveillance
+2020,51,Assam,Dhemaji,Leptospirosis/Rickettsial Scrub Typhus,01,00,,2020-12-22,Under Surveillance,Under Surveillance
+2020,51,Karnataka,Raichur,Dengue,29,00,,2020-12-17,Under Control,"Cases reported from Village Gonwatla Tanda,"
+2020,51,Kerala,Kozhikode,Dysentery,50,01,,2020-12-15,Under Surveillance,Under Surveillance
+2020,51,Assam,Tinsukia,Leptospirosis,01,00,2020-12-06,,Under Surveillance,"Cases reported from Ketetong, Kujupather, Village/SC Kujupather. District RRT investigated the outbreak. Cases presented with high-fever, diarrhea and vomiting. Blood samples collected and sent to AMCH, and result positive for Leptospira."
+2020,51,Jharkhand,Pakaur,Measles,12,00,2020-12-01,,Under Surveillance,"Cases reported from Village Randanga, HSC Sangrampur, CHC Pakur. District RRT investigated the outbreak. House to house survey done. Two blood samples collected and sent to Institute of Serology Kolkata with the help of WHO Pakur, and both tested negative for Rubella and Measles."
+2020,51,Kerala,Trivandrum,Chikungunya,11,00,2020-12-06,,Under Surveillance,"Cases reported from Village/HSC Pangode, PHC Thrikkannapuram, Block Trivandrum Corporation. Vector breeding sites were found in money plant holding containers, flower vases, plastic containers and tyres. 13 Blood samples collected and sent to PH Lab and all samples were found positive."
+2020,27,Chhattisgarh,Balodabazar,Food Poisoning,43,00,,2020-07-03,Under Control,"Cases reported from Simga, Village Binaika."
+2020,27,Meghalaya,West Khasi Hills (Nongstoin),Acute Diarrhoeal Disease,04,04,,2020-07-02,Under Control,"Cases reported from Village Nonglanglieh, PHC"
+2020,27,Maharashtra,Jalgaon,Acute Diarrhoeal Disease,74,00,,2020-07-02,Under Control,"Cases reported from Village Satkheda, SC"
+2020,27,Maharashtra,Kolhapur,Food Poisoning,48,00,,2020-06-29,Under Control,"Cases reported from Majare Kasarwada, SC"
+2020,27,Tamil Nadu,Thanjavur,Acute Diarrhoeal Disease,57,00,,2020-07-05,Under Control,"Cases reported from Village Tholkapiyar Nagar,"
+2020,27,Assam,Morigaon,Japanese Encephalitis,02,01,,,Under Control,"Cases reported from Village Boramari and Dharamtul, PHC"
+2020,32,Assam,Chirang,Japanese Encephalitis,02,00,,2020-08-07,Under Control,Cases reported from Village Balamguri Bijni
+2020,32,Assam,Kokrajhar,Japanese Encephalitis,03,00,,2020-08-08,Under Surveillance,Under Surveillance
+2020,32,Assam,Marigaon,Japanese Encephalitis,01,01,,2020-08-05,Under Control,Case reported from Village Ghumatigaon Under
+2020,4,Chhattisgarh,Dhamtari,Acute Diarrhoeal Disease,169,00,,2020-01-24,Under Control,"Cases reported from Village Arjuni, CHC Gujra,"
+2020,4,Gujarat,Mahesana,Acute Diarrhoeal Disease,45,00,,2020-01-24,Under Control,"Cases reported from Village/PHC Kansarakui,"
+2020,4,Jharkhand,Chatra,Chickenpox,42,00,,2020-01-21,Under Control,"Cases reported from Village Pokla & Kasiyadih,"
+2020,4,Kerala,Kannur,Food Poisoning,95,00,,2020-01-21,Under Control,"Cases reported from Vilakkode, PHC"
+2020,4,Kerala,Kannur,Food Poisoning,55,00,,2020-01-23,Under Control,"Cases reported from Village Mangattidam, HSC"
+2020,4,Maharashtra,Kolhapur,Dengue,02,01,2020-01-18,2020-01-23,Under Control,"Cases reported from Laxmi Nagar, SC Shirol,"
+2020,4,Odisha,Khordha,Chickenpox,17,00,2020-01-23,2020-01-27,Under Control,"Cases reported from Village Satakania, SC"
+2020,4,Punjab,Ferozepur,Chickenpox,12,00,2020-01-23,2020-01-27,,"Cases reported from Village/SC Wakeela wala,"
+2020,4,Punjab,Moga,Mumps,14,00,2020-01-21,2020-01-21,Under Control,"Cases reported from Govt Primary School,"
+2020,4,Tamil Nadu,Ariyalur,Chickenpox,43,00,2020-01-25,2020-01-26,Under Control,Cases reported from Village/HSC St Joseph
+2020,4,Tamil Nadu,Salem,Chickenpox,23,00,2020-01-23,2020-01-27,Under Control,"Cases reported from Village Sengaradu,"
+2020,4,Chhattisgarh,Balodabazar,Acute Diarrhoeal Disease,06,00,,,Under Control,"Cases reported from Village Bachordih, SHC Jhumka, PHC Sarsiva, Block Balaigarh. District RRT investigated the outbreak. All cases treated symptomatically. Health education given."
+2020,4,Haryana,Jhajjar,Chickenpox,11,00,,,Under Control,"Cases reported from Village Ramgarh Dhani, PHC Badsa. District RRT investigated the outbreak. All cases treated. Health education given."
+2020,4,Jharkhand,Hazaribagh,Food Poisoning,45,00,,,Under Control,Cases reported from Institution Padma Police Training Centre
+2020,4,Jharkhand,Saraikela Kharsawan,Chickenpox,31,02,,,Under Control,Cases reported from various villages of CHC Gamhariya.
+2020,4,Jharkhand,West Singhbhum,Chickenpox,10,00,,,Under Control,"Cases reported from Village/HSC Banabir, CHC Tantnagar"
+2020,4,Karnataka,Kolar,Diphtheria,05,01,,,Under Surveillance,Under Surveillance
+2020,4,Karnataka,Mysuru,Acute Diarrhoeal Disease,37,00,,,Under Surveillance,Under Surveillance
+2020,4,Karnataka,Mysuru,Food Poisoning,20,00,2020-01-06,,Under Control,Cases reported from Adarsh Residential School General
+2020,4,Karnataka,Tumakuru,Dengue,15,00,2020-01-05,,Under Surveillance,"Cases reported from Pavagada, Doddahalli, Hossahalli Tanda."
+2020,4,Kerala,Ernakulam,Chickenpox,12,00,2020-01-07,,Under Surveillance,"Cases reported from Village Mukkannur, Block Angamaly."
+2020,4,Kerala,Kozhikode,Dengue,25,00,2019-12-05,,Under Surveillance,"Cases reported from Village Kodiyoor, HSC"
+2020,4,Kerala,Kannur,Food Poisoning,20,00,2020-01-14,,Under Control,"Cases reported from Village Kolayad, HSC Peruva Main"
+2020,4,Maharashtra,Chandrapur,Malaria,23,01,2020-01-16,,Under Surveillance,"Cases reported rom Village Belgaon, PHC Naranda, Taluk"
+2020,34,Jharkhand,Godda,Japanese Encephalitis,05,00,2020-08-21,2020-08-23,Under Surveillance,Under Surveillance
+2020,34,Karnataka,Hassan,Food Poisoning,46,00,2020-08-17,2020-08-17,Under Control,"Cases reported from Village Ebeedu, PHC/CHC Hagare, Taluk Hassan. District RRT investigated the outbreak. House to house survey conducted. A single water sample was collected and found potable. All cases treated. Health education given."
+2020,34,Assam,Chirang,Japanese Encephalitis,03,00,2020-07-12,,Under Surveillance,Under Surveillance
+2020,34,Assam,Karbi-Anglog (Diphu),Japanese Encephalitis,01,00,2020-07-22,,Under Surveillance,"Case reported from Village Rongbong Pathar, SC"
+2020,34,Karnataka,Tumkur,Chikungunya,31,00,2020-08-10,,Under Surveillance,"Cases reported from Village Mallashettyhalli, PHC/CHC"
+2020,34,Assam,Kokrajhar,Japanese Encephalitis,06,01,,,Under Control,"Cases reported from Dotma Borshijhora, Gossaigaon, SC Bhalamjora, Khangkhraibari, Athiabari, Baldiabathan BPHC Singimari, Bhumka, Gossaichina, Shaktiashram MPHC Dudumari CHC Dotma,. District RRT investigated the outbreak. State and District NVBDCP officials were informed. House to house survey conducted. Rice fields and pigs present in the affected area. The deceased also tested positive for SARS CoV-2 by RT PCR at Apollo Hospital, Guwahati, he was a K/C/O Hypertension and Diabetes and was in Acute Renal Failure. Cases presented with fever, headache and altered sensorium. A total of 05 CSF samples were collected and sent to DPHL, Bongaigaon all were found to be positive for Japanese encephalitis by IgM ELISA. All cases treated. Fogging done in the affected area. Health education given"
+2020,28,Andhra Pradesh,Visakhapatnam,Acute Diarrhoeal Disease,99,00,,2020-07-10,Under Control,"Cases reported from Village Magatapalem, PHC"
+2020,28,Assam,Bongaigaon,Japanese Encephalitis,04,00,,2020-07-09,Under Control,Cases reported from Village Pub Barbila
+2020,28,Assam,Dhemaji,Food Poisoning,17,00,,2020-07-06,Under Control,"Cases reported from Village 1 No. Bharalichuk,"
+2020,28,Assam,Marigaon,Japanese Encephalitis,01,00,2020-06-29,2020-07-09,Under Control,"Cases reported from Village/SC Borchapori, PHC Moirabari FRU, BPHC Laharighat.. District RRT investigated the outbreak. State and District NVBDCP officials were informed. House to house survey conducted. A 03 CSF samples were collected and all were positive for Japanese Encephalitis by IgM ELISA. All cases treated. Health education given."
+2020,28,Assam,Sonitpur (Tezpur),Japanese Encephalitis,05,00,2020-07-07,2020-07-08,Under Control,"Cases reported from Village Namonigaon, SC Nagapother, PHC Rangapara. District RRT investigated the outbreak. State and District NVBDCP officials were informed. House to house survey conducted. A total of 05 CSF sample collected and sent to KCH, Tezpur, all were found positive for Japanese Encephalitis by IgM ELISA.. All cases treated. Health education given"
+2020,28,Assam,Golaghat,Japanese Encephalitis,01,00,2020-06-22,,Under Control,"Cases reported from Village Difoloo TE, SC Pokimuri, Block"
+2020,28,Assam,Udalguri,Japanese Encephalitis,01,00,2020-06-29,,Under Control,"Cases reported from Village Bholabari, SC Kalagaon, BPHC"
+2020,28,Gujarat,Kutch,Crimean-Congo Hemorrhagic Fever,01,,,,13-03-20,"Cases reported from Village/PHC Dumara, Block Abdasa."
+2020,28,Maharashtra,Ahmedanagar,Acute Diarrhoeal Disease,14,,,,02-07-20,"Cases reported from Village Morwadi, SC Ambitkhind, PHC"
+2020,31,Arunachal Pradesh,Kurung Kumey,Rickettsial Scrub Typhus,21,02,,2020-07-08,Under Surveillance,Under Surveillance
+2020,31,Assam,Bongaigaon,Japanese Encephalitis,02,00,,2020-07-29,Under Surveillance,Under Surveillance
+2020,31,Assam,Barpeta,Food Poisoning,50,00,,2020-07-30,Under Control,"Cases reported from Village Bampara, PHC"
+2020,31,Kerala,Kannur,Dengue,35,00,2020-07-03,2020-07-29,Under Control,"Cases reported from Village Vayakkara,"
+2020,31,Kerala,Ernakulam,Chickenpox,19,01,2020-07-21,2020-08-03,Under Control,"Cases reported from Village Kuzhupilly, PHC"
+2020,31,Maharashtra,Gadchiroli,Malaria,03,01,2020-07-18,2020-07-28,Under Control,"Cases reported from Village/SC Gongwada, PHC"
+2020,31,Maharashtra,Gadchiroli,Malaria,02,01,2020-07-19,2020-07-28,Under Control,"Cases reported from Village Lekha, SC Rajoli,"
+2020,31,Maharashtra,Gadchiroli,Malaria,05,01,2020-07-26,2020-07-28,Under Control,"Cases reported form Village Zarewada, SC"
+2020,31,Mizoram,Kolasib,Measles,20,00,2020-05-18,2020-07-31,Under Control,"Cases reported from, SC N. Chaltalang, PHC"
+2020,31,Odisha,Keonjhar,Food Poisoning,05,01,2020-08-02,2020-08-03,Under Control,"Cases reported from Village Janardanpur, SC"
+2020,31,Assam,Marigaon,Japanese Encephalitis,04,00,,,Under Control,"Cases reported from various villages, SC Burgaon Under Burgaon SC1 Solmari Under Ahatguri, Betoni Under Boralamari BPHC Jhargaon and Laharighat. District RRT investigated the outbreak. State and District NVBDCP officials were informed. A total of 04 CSF samples were collected and all were found positive for Japanese Encephalitis by IgM ELISA. All cases treated. Health education given"
+2020,49,Assam,Dibrugarh,Food Poisoning,03,03,,2020-12-04,Under Surveillance,Under Surveillance
+2020,49,Chandigarh,Chandigarh,Dengue,13,00,,2020-12-09,Under Surveillance,Under Surveillance
+2020,49,Maharashtra,Akola,Dengue,40,00,2020-12-02,2020-12-03,Under Surveillance,"Cases were reported from Barshitakli, Pinjar"
+2020,49,Maharashtra,Satara,Chikungunya,07,00,2020-11-24,2020-12-03,Under Control,"Cases reported from Village Dhangarwadi, SC"
+2020,49,Maharashtra,Pune,Dengue,05,00,2020-06-01,,Under Control,"Cases were reported from Khed, Rajgurunagar, Urban, Rajgurunagar. All 05 serum samples tested positive for Dengue by IgM ELISA. Container survey, Fogging, counselling to patients was done."
+2020,49,Maharashtra,Satara,Dengue,27,00,2020-11-13,,Under Surveillance,"Cases reported from Village Belade Bk, SC Belavade, PHC Rethare, Block Karad. Uncovered water storing practices leading to increased density of mosquito larva. 12 serum samples were collected and sent to Civil Lab, out of which 3 were positive for Dengue by IgM ELISA.. House to house survey was done."
+2020,26,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,39,00,2020-06-21,2020-06-28,Under Control,"Cases reported from Ambavade, SC Nebapur, PHC Borpadale, Block Borpadate. Cases presented with loose stools, vomiting and weakness. Water leakages identified in the affected area. Water samples collected sent to Kodoli Lab. All cases were treated symptomatically. ORS and halogen tablets distributed. Repairing of water pipeline and arrangements for super chlorination of water has been carried out. Health education given on hand washing, hygiene and safe drinking water."
+2020,26,West Bengal,Howrah,Food Poisoning,80,00,2020-06-27,2020-06-28,Under Control,"Cases reported from GP Maju, Block Jagatballavpur. District RRT investigated the outbreak. Cases presented with vomiting, pain abdomen and diarrhea. Cases consumed food (prasad) in a social ceremony. 2 stool samples collected and sent to SSKM. All cases were treated symptomatically. Water sources were super chlorinated. Health education given on personal hygiene and sanitation."
+2020,26,Meghalaya,East Khasi Hills,Food Poisoning,43,00,2020-06-14,,Under Control,"Cases reported from PHC Rynjah State Dispensary Shillong,"
+2020,26,Kerala,Kozhikode,Dengue,33,00,2020-05-30,,Under Control,"Cases reported from Village Cheruvannurm HSC Muyipoth,"
+2020,15,Assam,Sonitpur,Food Poisoning,06,00,,2020-04-13,Under Surveillance,Under Surveillance
+2020,15,Dadra and Nagar Haveli,Dadra and Nagar Haveli,Mumps,05,00,,2020-04-08,Under Control,"Cases reported from Village Umarkuli Hatpada,"
+2020,15,Himachal Pradesh,Jawali Kangra,Viral Hepatitis,195,01,,2020-04-11,Under Control,Cases reported from Village Jawali Ward No.
+2020,15,Karnataka,Chikkamgaluru,Fever,26,00,,2020-04-12,Under Control,"Cases reported from Village Ninganahalli, SC"
+2020,15,Karnataka,Raichur,Acute Diarrhoeal Disease,42,00,,2020-04-11,Under Control,"Cases reported from Village Devarabhapur,"
+2020,15,Chhattisgarh,Raipur,Viral Hepatitis-E,09,00,,,Under Control,Cases reported from Shivaji Nagr Daldal Shivni Ward NO-26
+2020,15,Kerala,Kozhikode,Viral Hepatitis-A,16,00,,,Under Surveillance,Under Surveillance
+2020,15,Tamil Nadu,Virudhunagar,Typhoid,14,00,,,Under Control,Cases reported from Village Athikulam. HSC
+2020,15,Tamil Nadu,Vellor-Ranipet,Acute Diarrhoeal Disease,10,00,,,Under Control,"Cases reported from Village Poigainallur Colany, HSC"
+2020,47,Kerala,Kozhikode,Food Poisoning,300,00,,2020-11-19,Under Control,"Cases reported from Village Pashukadavu,"
+2020,47,Kerala,Kannur,Kala-Azar,01,00,,2020-11-18,Under Surveillance,Under Surveillance
+2020,47,Maharashtra,Sindhudurg (Kudal),Leptospirosis,01,01,2020-11-09,2020-11-19,Under Surveillance,Under Surveillance
+2020,47,Madhya Pradesh,Sidhi,Food Poisoning,08,01,2020-11-17,2020-11-18,Under Surveillance,Under Surveillance
+2020,47,Meghalaya,East Khasi Hills,Rickettsial Scrub Typhus,19,02,2020-11-07,,Under Surveillance,"Cases reported from Village Shilliang Jashar, CHC Pyursla. Block Pynursla. Both genders are affected with females being affected more (60%). All age groups affected (youngest being 8 years of age and oldest being 50 years of age) The most common symptoms exhibited by all cases are fever of unknown origin. An eschar mark was found in one case. There were two deaths, One 50 year, female with symptoms of fever, chills and nausea who expired on 9/11/2020 and a 11 year old male with symptoms of fever, chills and nausea who expired on 7/11/2020. Rapid Antigen test for COVID-19 were conducted and all were negative. 2 Nasal swabs samples were collected to rule out Influenza and H1N1.13 serum samples were collected by Weil Felix test out of which 8 samples titration level (OXK) were significantly high. RRT investigated the outbreak. An IEC was conducted along with door to door case search and IEC."
+2020,6,Andhra Pradesh,Chittor,Food Poisoning,25,00,,2020-02-02,Under Control,"Cases reported from Adharam ST Colony,"
+2020,6,Assam,Dibrugarh,Acute Diarrhoeal Disease,06,02,,2020-02-06,Under Control,Cases reported from Village Jarai Kharuwa
+2020,6,Chhattisgarh,Balod,Chickenpox,29,00,,2020-02-07,Under Control,"Cases reported from Village Joratarai, PHC"
+2020,6,Chhattisgarh,Rajnandgaon,Chickenpox,22,00,,2020-02-06,,"Cases reported from Village Jangleser, PHC"
+2020,6,Dadra and Nagar Haveli,Dadra and Nagar Haveli,Mumps,35,00,2020-02-05,2020-02-05,Under Control,"Cases reported from Ward No 11, Anand Nagr"
+2020,6,Jharkhand,East Singhbhum,Acute Diarrhoeal Disease,65,00,2020-02-07,2020-02-08,Under Control,"Cases reported from Village KGBV, HSC"
+2020,6,Jharkhand,West Singhbhum,Chickenpox,22,00,2020-02-01,2020-02-07,Under Control,"Cases reported from Village Chota Koata, HSC"
+2020,6,Kerala,Idukki,Mumps,28,00,2020-02-01,2020-02-08,Under Control,"Cases reported from Village Mannakandam, HSC"
+2020,6,Madhya Pradesh,Umaria,Chickenpox,05,00,2020-02-05,2020-02-06,Under Control,"Cases reported from Village Khichkhidi, SHC"
+2020,6,Odisha,Khordha,Chickenpox,05,00,2020-02-03,2020-02-10,Under Control,"Cases reported from Ward No-1, Harijana Sahi, UPHC Mukundaprasad, Block Khordha. District RRT investigated the outbreak. Active case search done. Cases presented with fever, sore throat, maculopapular rash with vesicles and pustules. All cases treated. Health education given."
+2020,6,Punjab,Ludhiana,Chickenpox,14,00,2020-02-08,2020-02-08,Under Control,"Cases reported from Observation Home, Shimlapuri, Ludhiana. District RRT investigated the outbreak. Active case search done. Cases belonged to the age group 7-18 years. All cases treated. Cases were isolated. Health education given."
+2020,6,Uttar Pradesh,Mahoba,Acute Diarrhoeal Disease,40,00,2020-02-05,,Under Surveillance,Under Surveillance
+2020,6,Arunachal Pradesh,Papumpare,Chickenpox,08,00,2020-01-31,,Under Control,"Cases reported from Char Valley Tari School, Hawa Camp,"
+2020,6,Odisha,Nayagarh,Food Poisoning,05,01,2020-01-31,,Under Control,"Cases reported from Village Marichia, GP Golapokhari,"
+2020,6,Odisha,Nabarangpur,Chickenpox,13,00,2019-01-31,,"Cases reported from Village/SC Gadabakatara, CHC/Block Papadahandi. District RRT investigated the outbreak. Active case search done. All cases treated. Health education given.","Cases reported from Village/SC Gadabakatara, CHC/Block Papadahandi. District RRT investigated the outbreak. Active case search done. All cases treated. Health education given."
+2020,6,Punjab,Barnala,Chickenpox,20,00,2020-02-10,,Under Control,"Cases reported from Village Bhadalwad, SC Vajidkekalan,"
+2020,6,Kerala,Thrissur,COVID-19,01,00,,,Under Surveillance,"Case reported from Village Mathilakom, HSC Perijanam, PHC/Block Mathilakam. District RRT investigated the outbreak. Case gave history of travel from Wuhan, China. She left from the affected country 23-1-20 and reached Cochin, Kerala 25-01-20. A total of 95 contacts were traced all are asymptomatic and negative for COVID 19. Case treated. Health education given."
+2020,6,Kerala,Kasaragod,COVID-19,01,00,,,Under Surveillance,"Case reported from Village Ajanur, HSC FWC Madiyan, PHC Ajanur, Block Periya. District RRT investigated the outbreak. Case was a 23 year old male who had travelled from Wuhan, China. A total of 162 contacts traced, all are negative for COVID-19. Health education given on personal hygiene. Awareness created using mass media and social media networks. Cases treated. Awareness sessions arranged in schools."
+2020,6,Kerala,Alappuzha,COVID-19,01,00,,,Under Surveillance,"Cases reported from Village Thamarakulam, HSC FWC Pachakkadu, PHC Thamarakulam, Block Chunakara. District RRT investigated the outbreak. Fever surveillance done. The case traveled along with a friend on 23-01-20 took a taxi from college to Wuhan Airport. A total of 67 contacts were traced. Primary contacts isolated and their samples sent to NIV, Pune were reported as negative for COVID-19. Cases treated. Health education given."
+2020,44,Assam,Kamrup Metro,Acute Diarrhoeal Disease,21,00,,2020-10-28,Under Control,"Cases reported from Village Sankargog,"
+2020,44,Assam,Nagaon,Acute Diarrhoeal Disease,21,02,,2020-10-30,Under Control,"Cases reported from Village Salona Tea Estate,"
+2020,44,Jammu & Kashmir,Srinagar,Acute Diarrhoeal Disease,35,00,,2020-10-29,Under Control,Cases reported from Alamdar colony Nowpora
+2020,44,Karnataka,Dharwad,Dengue,08,00,2020-10-30,2020-10-30,Under Control,"Cases reported from Village Yadawad, PHC U."
+2020,44,Karnataka,Mandya,Food Poisoning,72,00,2020-10-26,2020-10-29,Under Control,"Cases reported from Village Lingapatna, PHC"
+2020,44,Kerala,Trivandrum,Food Poisoning,06,00,2020-10-27,2020-10-30,Under Control,"Cases reported from Village/HSC/PHC Nagaroor,"
+2020,44,Maharashtra,Chandrapur,Food Poisoning,11,00,2020-09-27,2020-10-29,Under Control,"Cases reported from Village Rudrapur, SC"
+2020,44,Maharashtra,Gadchiroli,Malaria,08,01,2020-10-23,2020-10-26,Under Control,"Cases reported from Village Ampayali, SC"
+2020,44,Nagaland,Mon,Malaria,03,00,2020-10-28,2020-10-28,Under Control,Cases reported from village Tobu. District RRT
+2020,44,Odisha,Kendrapara,Food Poisoning,87,00,2020-10-25,2020-10-25,Under Control,"Cases reported from Village Pinchabatia, SC"
+2020,44,Uttarakhand,Haridwar,Food Poisoning,35,00,,,Under Control,"Cases reported from areas of Manawli, Matlabpur, Chwmani, Mangalore Roorkee, Haridwar. District RRT investigated the outbreak. Active search of cases done. All the cases consumed food (buckwheat chapattis) and presented with symptoms of loose motion and vomiting. 17 food samples were collected. All cases treated symptomatically. Health education given regarding food hygiene and sanitation."
+2020,50,Maharashtra,Nashik,Chikungunya,08,00,,2020-12-11,Under Control,"Cases reported from Village Bajrangwadi, SC"
+2020,50,Madhya Pradesh,Santna,Leptospirosis,11,00,,2020-12-09,Under Control,"Cases reported from Unchehra, Kulgarhi, Atra."
+2020,50,Tamil Nadu,Perambalur,Food Poisoning,08,00,,2020-12-09,Under Control,"Cases reported from Village/SC Perali, PHC"
+2020,50,Uttar Pradesh,Ballia,Food Poisoning,10,02,,2020-12-11,Under Surveillance,Under Surveillance
+2020,50,Bihar,Rohtas,Malaria,112,00,,,Under Control,"Cases reported from Village Chunhatta, Block Nauhatta, Panchayat- Pipardih. District RRT investigated the outbreak. State and District NVBDCP officials were informed. House to house survey done. All 36 blood sample collected were found positive Malaria by rapid kit. All cases treated as per the programme guidelines. Source reduction and fogging activities undertaken. Health education given."
+2020,5,Andhra Pradesh,Visakhapatnam,Acute Diarrhoeal Disease,13,00,,2020-02-02,Under Control,"Cases reported from Village Mulakalapalli, PHC"
+2020,5,Assam,Udalguri,Fever,08,00,,2020-01-30,Under Surveillance,Under Surveillance
+2020,5,Chhattisgarh,Baster,Japanese Encephalitis,06,01,,2020-01-29,Under Surveillance,Under Surveillance
+2020,5,Dadra and Nagar Haveli,Dadra & Nagar Haveli,Acute Diarrhoeal Disease,98,00,2020-01-29,2020-01-29,Under Control,Cases reported from Village Silli 1 (Jawahar
+2020,5,Dadra and Nagar Haveli,Dadra & Nagar Haveli,Chickenpox,64,00,2020-02-01,2020-02-01,Under Control,"Cases reported from Village Bonta (Khoripada,"
+2020,5,Gujarat,Banaskantha,Measles,16,00,2020-01-28,2020-01-28,Under Surveillance,Cases reported from Village/SC Malana
+2020,5,Jharkhand,Chatra,Chickenpox,07,00,2020-01-29,2020-02-01,Under Surveillance,Cases reported from School-Samarth Awasiya
+2020,5,Kerala,Thrissur,COVID-19,01,00,2020-01-27,2020-02-01,Under Surveillance,"Case reported from Village Mathilakom, HSC"
+2020,5,Kerala,Kasaragod,COVID-19,01,00,2020-02-03,2020-02-03,Under Surveillance,"Case reported from Village Ajanur, HSC FWC"
+2020,5,Kerala,Alappuzha,COVID-19,01,00,2020-01-24,2020-02-06,Under Surveillance,"Cases reported from Village Thamarakulam, HSC"
+2020,5,Maharashtra,Amravati,Acute Diarrhoeal Disease,11,00,2020-02-01,2020-02-02,Under Surveillance,"Cases reported from Village/SC Riddhapur, PHC"
+2020,5,Maharashtra,Kolhapur,Food Poisoning,35,00,2020-01-30,2020-01-30,Under Surveillance,"Cases reported from Padali Paiki Manewadi, SC"
+2020,5,Maharashtra,Kolhapur,Chikungunya,02,00,2020-01-29,2020-01-30,Under Control,"Cases reported from Madilage KH, SC"
+2020,5,Odisha,Koraput,Food Poisoning,30,00,2020-02-01,2020-02-02,Under Control,"Cases reported from Village Kurkuti, GP"
+2020,5,Odisha,Subarnapur,Food Poisoning,44,00,2020-01-28,2020-01-28,Under Control,"Cases reported from Pansiali (Deaf, Blind Dumb"
+2020,5,Odisha,Subarnapur,Food Poisoning,36,00,2020-01-28,2020-01-28,Under Control,"Cases reported from Village Antarda, Block"
+2020,5,Punjab,Nawanshahr,Viral Hepatitis-A,16,00,2020-01-31,2020-01-31,Under Surveillance,"Cases reported from Village Kangna Bet, Block"
+2020,5,Punjab,Faridkot,Mumps,60,00,2020-01-30,2020-02-04,Under Control,"Cases reported from Village Chaina, Block"
+2020,5,Punjab,Barnala,Mumps,8,00,2020-01-30,2020-01-30,Under Surveillance,"Cases reported from Village Ramdasiya Vehra,"
+2020,5,Punjab,Moga,Acute Diarrhoeal Disease,68,00,2020-02-01,2020-02-01,Under Control,"Cases reported rom Ward No 17, Ahata Badan"
+2020,5,Tamil Nadu,Nagapattinam,Chickenpox,25,00,2020-01-27,2020-02-03,Under Control,"Cases reported from Village Pallavarayan Pet,"
+2020,5,Bihar,Nalanda,Chickenpox,19,00,2020-01-20,,Under Control,"Cases reported from Rahui Bena And Bangoria. District RRT investigated the outbreak. Cases presented with mild fever and rash on the back and chest which gradually progressed to involve the whole body. The cases were in the age group 0-10 years. A total of 07 samples collected and tested at Microbiology Department PMCH, result awaited. All cases treated. Health education given."
+2020,5,Chhattisgarh,Bastar,Food Poisoning,13,00,2020-01-17,,Under Control,"Cases reported from Village Ghatkawalli, SHC Kukanar, PHC Kolchur. District RRT investigated the outbreak. House to house survey conducted. All cases treated. Health education given."
+2020,5,Jharkhand,Ranchi,Chickenpox,06,00,2020-01-22,,Under Control,"Cases reported from Sonahatu, Rahe Hotlo, Phulwar. District RRT the outbreak. House to house survey conducted. Cases belonged to lower socio-economic status and were found to be living in single room house. A total of 06 blood samples were collected and tested at RIMS; of which 05 were positive for Chicken pox. All cases treated. Health education given."
+2020,5,Jammu & Kashmir,Ganderbal,Viral Hepatitis-A,44,00,2020-01-23,,Under Control,Cases reported from Ganderbal. District RRT investigated the
+2020,5,Maharashtra,Satara,Dengue,06,00,2020-01-18,,Under Surveillance,"Cases reported from Village/PHC Rethare BK, Taluk Karad."
+2020,5,Maharashtra,Thane,Dengue,06,00,2020-01-20,,Under Surveillance,"Cases reported from Village Behari, SC Vidhe, PHC Tulai,"
+2020,36,Arunachal Pradesh,Leparada,Rickettsial Scrub Typhus,02,02,,2020-08-28,Under Control,"Cases reported from Village Ratak Gamlin & Jiri,"
+2020,36,Assam,Chirang,Japanese Encephalitis,01,01,,2020-09-05,,Case reported from Ballamguri. District RRT
+2020,36,Chhattisgarh,Balod,Acute Diarrhoeal Disease,206,00,,2020-09-02,Under Control,"Cases reported from Village Sangli Chandanbirhi,"
+2020,36,Haryana,Mewat,Diphtheria,27,08,,2020-08-27,Under Surveillance,Under Surveillance
+2020,36,Karnataka,Tumkur,Food Poisoning,14,00,2020-09-03,2020-09-03,Under Control,"Cases reported from Village Kaidala Gate,"
+2020,36,Maharashtra,Amravati,Acute Diarrhoeal Disease,68,00,2020-08-24,2020-08-31,Under Control,"Cases reported from Village Shirdoli, PHC"
+2020,36,Maharashtra,Wardha,Dengue,06,00,2020-08-07,2020-09-02,Under Control,Cases reported from Hinganghat Burkoni
+2020,36,Madhya Pradesh,Damoh,Leptospirosis,01,01,2020-08-20,2020-09-04,Under Control,"Case reported from Village Podi, SHC Vardha"
+2020,36,Madhya Pradesh,Jabalpur,Leptospirosis,04,00,2020-08-31,2020-09-04,Under Control,"Cases reported from Bargi, Deori Barela ,Naya"
+2020,36,Madhya Pradesh,Jabalpur,Rickettsial Scrub Typhus,07,00,2020-08-31,2020-09-04,Under Control,"Cases reported from Bargi, Deori Barela,"
+2020,36,Madhya Pradesh,Katni,Rickettsial Scrub Typhus,02,00,2020-08-24,2020-09-02,Under Control,"Cases reported from Village Harduakala, CHC"
+2020,36,Madhya Pradesh,Shahdol,Leptospirosis,01,00,2020-08-10,2020-09-03,Under Control,"Case reported from Jaisinghnagar, Village Girui"
+2020,36,Madhya Pradesh,Umaria,Rickettsial Scrub Typhus,01,01,2020-08-31,2020-09-04,Under Control,"Case reported from Village Jaitpuri, SHC"
+2020,36,Puducherry,Karikal,Japanese Encephalitis,01,00,2020-09-02,2020-09-02,Under Control,"Case reported from Thamizhselv 65/F No. 45, Northpet, Dharmapuram, Karaikal. District RRT investigated the outbreak. House to house survey conducted. A total of 03 samples collected and result 1 sample positive found positive for Japanese encephalitis. Case treated. Health education given."
+2020,36,Tamil Nadu,Kancheepuram,Food Poisoning,23,00,2020-09-03,2020-09-05,Under Control,"Cases reported from Village ‘Municipality & Block area, HSC Konerikuppam, PHC Chinna kancheepuram, Pillayar palayam, Nathapettai, Kooram, Kancheepuram Block & Municipality. District RRT investigated the outbreak. Food samples collected and sent to Lab Salem, result awaited. All cases treated. Health education given."
+2020,36,Arunachal Pradesh,Kumey,Rickettsial Scrub Typhus,51,02,2020-07-03,,Under Control,"Cases reported from Koloriang, Damin, Nyapin, Sarli, Parsi Parlo, Nyapin, under Kurung. District RRT investigated the outbreak. State and District NVBDCP officials were informed. House to house survey conducted. Cases were between the age group 1-18 years. A total of 51 samples were collected and result 51 samples positive for Scrub typhus antibodies on rapid kit. All cases treated. Health education given."
+2020,41,Assam,Dima Hasao,Food Poisoning,60,00,,2020-10-11,Under Control,Cases reported from Village Borolangtheng. PHC
+2020,41,Jammu & Kashmir,Kupwara,Acute Diarrhoeal Disease,20,00,,2020-10-06,Under Control,"Cases reported from Bongam, Langate. District"
+2020,41,Uttar Pradesh,Fatehpur,Dengue,05,00,,2020-10-08,Under Surveillance,Under Surveillance
+2020,41,Jammu & Kashmir,Kupwara,Viral Hepatitis-E,10,00,,,Under Control,Cases reported from Poshpora Trehgam. District RRT

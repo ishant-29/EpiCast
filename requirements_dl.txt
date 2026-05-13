@@ -1,0 +1,19 @@
+# Deep Learning Dependencies for Hybrid ML+DL Ensemble
+# Install with: pip install -r requirements_dl.txt
+
+# Core deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Optional: For GPU support (CUDA 11.8)
+# torch==2.0.0+cu118 -f https://download.pytorch.org/whl/torch_stable.html
+
+# Existing ML dependencies (if not already installed)
+xgboost>=1.7.0
+lightgbm>=3.3.0
+scikit-learn>=1.2.0
+pandas>=1.5.0
+numpy>=1.23.0
+imbalanced-learn>=0.10.0
+joblib>=1.2.0

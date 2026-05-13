@@ -1,0 +1,24 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Ignore large datasets and model files (> 50MB) to comply with GitHub limits
+src/modeling/artifacts/*.pkl
+src/modeling/artifacts/*.pth
+data/interim/
+data/raw/
+X_*.csv
+model_input*.csv
+panel_with_weather.csv
+*.pdf
+data/gadm41_IND_2.json
+data/india_districts_official.geojson
+idsp/2026/*.pdf

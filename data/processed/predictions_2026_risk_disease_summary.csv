@@ -1,0 +1,42 @@
+risk_level,predicted_disease,count
+Medium,Acute Diarrhoeal Disease,1593
+Medium,Dengue/Chikungunya,947
+Medium,Food Poisoning,731
+Medium,Measles,610
+Medium,Chicken Pox,492
+Medium,Hepatitis/Jaundice,154
+Medium,Fever/Typhoid,103
+Medium,Other Diseases,100
+Medium,Encephalitis (AES/JE),88
+Medium,Mumps,88
+Medium,Malaria,67
+Medium,Leptospirosis,19
+Medium,Scrub Typhus,9
+Low,Acute Diarrhoeal Disease,7768
+Low,Measles,5505
+Low,Food Poisoning,4144
+Low,Dengue/Chikungunya,2833
+Low,Chicken Pox,2590
+Low,Hepatitis/Jaundice,1651
+Low,Other Diseases,440
+Low,Encephalitis (AES/JE),420
+Low,Fever/Typhoid,357
+Low,Malaria,328
+Low,Mumps,314
+Low,Scrub Typhus,255
+Low,Leptospirosis,52
+Low,Viral Fever,7
+High,Acute Diarrhoeal Disease,459
+High,Dengue/Chikungunya,341
+High,Food Poisoning,249
+High,Hepatitis/Jaundice,212
+High,Chicken Pox,172
+High,Measles,79
+High,Other Diseases,55
+High,Mumps,40
+High,Malaria,24
+High,Fever/Typhoid,22
+High,Encephalitis (AES/JE),9
+High,Leptospirosis,2
+High,Scrub Typhus,2
+High,Viral Fever,1

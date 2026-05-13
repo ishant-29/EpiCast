@@ -1,0 +1,288 @@
+year,week,state,district,disease,cases,deaths,start_date,report_date,status,comments
+2026,8,Andhra Pradesh,Tirupati,Food Poisoning,22,0,,,Under Surveillance,Under Surveillance
+2026,8,Assam,Biswanath,Chickenpox,10,0,,,Under Surveillance,Under Surveillance
+2026,8,Assam,Charaideo,Food Poisoning,9,0,,,Under Surveillance,"Cases of loose motion, abdominal"
+2026,8,Assam,Nagaon,Measles,12,0,,,Under Surveillance,Cases of fever with rash and headcahe
+2026,8,Bihar,Begusarai,Measles,17,0,,,Under Surveillance,Cases of fever with rash were
+2026,8,Bihar,Sheohar,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,8,Chhattisgarh,Janjgir-Champa,Chickenpox,0,,,,Cases were reported from Village,Cases were reported from Village
+2026,8,Chhattisgarh,Raipur,Jaundice,33,0,,,Under Surveillance,"Cases of nausea, abdominal pain and"
+2026,8,Chhattisgarh,Surguja,Jaundice,67,0,,,Under Surveillance,"Cases of nausea, abdominal pain and"
+2026,8,Gujarat,Chhotaudepur,Enteric Fever,39,0,,,Under Surveillance,Cases of fever and chills were
+2026,8,Gujarat,Surendranagar,Measles,18,0,,,Under Surveillance,Cases of fever with maculopapular
+2026,8,Jharkhand,Dhanbad,Chickenpox,7,0,,,Under Surveillance,Cases of fever with vesicular rash
+2026,8,Jharkhand,Dumka,Chickenpox,12,0,,,Under Surveillance,Cases of fever with vesicular rash
+2026,8,Jharkhand,East Singhbum,Chickenpox,14,0,,,Under Surveillance,Cases of fever with vesicular rash
+2026,8,Jharkhand,Jamtara,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,8,Karnataka,Koppal,Food Poisoning,0,,,,"Cases of stomach pain, vomiting, and","Cases of stomach pain, vomiting, and"
+2026,8,Kerala,Kannur,Acute Diarrhoeal Disease,0,,,,"Cases of loose stools, vomiting,","Cases of loose stools, vomiting,"
+2026,8,Kerala,Kannur,Food Poisoning,0,,,,Cases of loose motion and vomiting,Cases of loose motion and vomiting
+2026,8,Kerala,Kottayam,Mumps,0,,,,Cases of fever with parotid gland,Cases of fever with parotid gland
+2026,8,Kerala,Kozhikode,Mpox (Clade II),0,,,,A 33-year-old male case was reported,A 33-year-old male case was reported
+2026,8,Kerala,Kozhikode,Chickenpox,0,,,,Cases of fever with vesicular rash and,Cases of fever with vesicular rash and
+2026,8,Kerala,Malappuram,Acute Diarrhoeal Disease,0,,,,"Cases of fever, loose stools,","Cases of fever, loose stools,"
+2026,8,Kerala,Palakkad,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,8,Kerala,Thiruvananthap uram,Food Poisoning,2,,,,"Cases of slurring of speech, numbness","Cases of slurring of speech, numbness"
+2026,8,Kerala,Thrissur,Zika Virus Disease,0,,,,Case was reported from Village,Case was reported from Village
+2026,8,Madhya Pradesh,Panna,Measles,0,,,,Cases of fever with maculopapular,Cases of fever with maculopapular
+2026,8,Madhya Pradesh,Raisen,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,8,Madhya Pradesh,Raisen,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,8,Madhya Pradesh,Shajapur,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,8,Maharashtra,Nagpur,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,8,Maharashtra,Nagpur,Viral Hepatitis-A,0,,,,"Cases of abdominal pain, nausea,","Cases of abdominal pain, nausea,"
+2026,8,Maharashtra,Sangli,Acute Diarrhoeal Disease,0,,,,Cases of loose motion were reported,Cases of loose motion were reported
+2026,8,Odisha,Bhadrak,Food Poisoning,0,,,,Cases of watery stools and vomiting,Cases of watery stools and vomiting
+2026,8,Odisha,Cuttack,Viral Hepatitis-A,0,,,,"Cases of yellow colored urine, fever","Cases of yellow colored urine, fever"
+2026,8,Odisha,Deogarh,Acute Diarrhoeal Disease,54,0,,,Under Surveillance,Cases with 3–4 episodes of loose
+2026,8,Odisha,Kendujhar,Jaundice,10,0,,,Under Surveillance,Cases were reported from Village
+2026,8,Odisha,Kendujhar,Measles,36,0,,,Under Surveillance,Cases of fever with rash were
+2026,8,Odisha,Nayagarh,Viral Hepatitis-A,0,,,,"Cases of abdominal pain, nausea,","Cases of abdominal pain, nausea,"
+2026,8,Punjab,Sangrur,Viral Hepatitis-E,0,,,,"Cases of abdominal pain, nausea and","Cases of abdominal pain, nausea and"
+2026,8,Tamil Nadu,Karur,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,8,Tamil Nadu,Pudukkottai,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,8,Tamil Nadu,Pudukkottai,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,8,Tamil Nadu,Salem,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,8,Tamil Nadu,The Nilgiris,Acute Diarrhoeal Disease,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,8,Tamil Nadu,Tiruvannamalai,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,8,West Bengal,24 Paraganas North,Acute Diarrhoeal Disease,0,,,,Cases of loose motion and vomiting,Cases of loose motion and vomiting
+2026,8,West Bengal,Alipurduar,Measles,19,0,,,Under Surveillance,Cases of fever with maculopapular
+2026,8,Andhra Pradesh,Alluri Sitharama Raju,Acute Diarrhoeal Disease,139,0,,,Under Surveillance,Under Surveillance
+2026,8,Andhra Pradesh,Visakhapatna m,Acute Diarrhoeal Disease,65,0,,,Under Surveillance,Under Surveillance
+2026,8,Bihar,Khagaria,Dysentery,98,0,,,Under Surveillance,"Cases of loose motion, vomiting, abdominal"
+2026,8,Bihar,Supaul,Chickenpox,14,0,,,Under Control,Cases of fever with rash were reported from
+2026,8,Chhattisgarh,Bilaspur,Measles,7,0,,,Under Surveillance,Cases of fever and rashes were reported from
+2026,8,Tamil Nadu,Thanjavur,Chickenpox,9,0,,,Under Surveillance,Cases of fever with vesicular rash were
+2026,8,Uttar Pradesh,Jaunpur,Measles,5,0,,,Under Surveillance,Cases of fever with maculopapular rash were
+2026,3,Arunachal Pradesh,Papum Pare,Measles,4,0,,,Under Control,Cases of fever with rash and cough
+2026,3,Assam,Biswanath,Dysentery,150,0,,,Under Surveillance,Under Surveillance
+2026,3,Assam,Kokrajhar,Measles,0,,,,Cases of fever with small red,Cases of fever with small red
+2026,3,Delhi,South East,Meningitis,0,,,,A 71-year-old male was admitted to,A 71-year-old male was admitted to
+2026,3,Jharkhand,Jamtara,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,3,Karnataka,Hassan,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,3,Kerala,Ernakulam,Chickenpox,0,,,,Cases of fever and vesicular blisters,Cases of fever and vesicular blisters
+2026,3,Kerala,Ernakulam,Acute Diarrhoeal Disease,0,,,,"Cases of fever, loose stools,","Cases of fever, loose stools,"
+2026,3,Kerala,Ernakulam,Acute Diarrhoeal Disease,0,,,,Cases of loose stools and fever,Cases of loose stools and fever
+2026,3,Kerala,Palakkad,Viral Hepatitis-A,0,,,,"Cases of fever, abdominal pain,","Cases of fever, abdominal pain,"
+2026,3,Kerala,Palakkad,Viral Hepatitis-A,0,,,,Cases were reported from Village,Cases were reported from Village
+2026,3,Kerala,Thiruvananth apuram,Acute Diarrhoeal Disease,0,,,,Cases of pain in abdomen and loose,Cases of pain in abdomen and loose
+2026,3,Madhya Pradesh,Burhanpur,Measles,0,,,,Cases of fever with maculo-papular,Cases of fever with maculo-papular
+2026,3,Madhya Pradesh,Narsinghpur,Chickenpox,0,,,,Cases of fever with rash and itching,Cases of fever with rash and itching
+2026,3,Odisha,Kendujhar,Food Poisoning,0,,,,"Cases of loose motion, vomiting","Cases of loose motion, vomiting"
+2026,3,Tamil Nadu,Pudukkottai,Mumps,0,,,,Cases of fever were reported from,Cases of fever were reported from
+2026,3,West Bengal,24 Paraganas North,Acute Diarrhoeal Disease,0,,,,Cases of loose watery stools were,Cases of loose watery stools were
+2026,3,West Bengal,24 Paraganas North,Nipah Virus,1,,,,Cases were reported from,Cases were reported from
+2026,3,West Bengal,Alipurduar,Chickenpox,7,0,,,Under Control,Cases of fever with rash were
+2026,3,West Bengal,Purba Bardhaman,Food Poisoning,101,0,,,Under Surveillance,Cases of abdominal pain with
+2026,3,Himachal Pradesh,Hamirpur,Acute Diarrhoeal Disease,29,0,,,Under Control,"Cases were reported from Village Gauna, Sub-"
+2026,3,Kerala,Malappuram,Viral Hepatitis-A,14,0,,,Under Surveillance,Under Surveillance
+2026,3,Madhya Pradesh,Alirajpur,Measles,6,0,2025-12-13,,Under Surveillance,Cases of fever with maculopapular rash were
+2026,3,Madhya Pradesh,Datia,Measles,8,0,2026-01-05,,Under Surveillance,Cases of fever with rash were reported from
+2026,1,Andhra Pradesh,Sri Sathya Sai,Food Poisoning,15,0,,,Under Surveillance,Under Surveillance
+2026,1,Andhra Pradesh,Sri Sathya Sai,Food Poisoning,17,0,,,Under Surveillance,Under Surveillance
+2026,1,Assam,Jorhat,Food Poisoning,13,0,,,Under Surveillance,"Cases of nausea, vomiting and"
+2026,1,Chhattisgarh,Balod,Chickenpox,8,0,,,Under Surveillance,Cases of fever with rash were reported
+2026,1,Gujarat,Anand,Food Poisoning,11,0,,,Under Control,"Cases of loose motion, vomiting and"
+2026,1,Gujarat,Arvalli,Crimean-Congo Hemorrhagic Fever,1,,,,Cases was reported from Village,Cases was reported from Village
+2026,1,Gujarat,Banas Kantha,Measles,37,0,,,Under Surveillance,Cases of fever with rash were reported
+2026,1,Gujarat,Gandhinagar,Acute Diarrhoeal Disease,29,0,,,Under Surveillance,Cases of loose watery stools were
+2026,1,Gujarat,Gandhinagar,Enteric Fever,0,,,,"Cases of nausea, abdominal pain and","Cases of nausea, abdominal pain and"
+2026,1,Gujarat,Narmada,Acute Diarrhoeal Disease,0,,,,Cases of loose motion and vomiting,Cases of loose motion and vomiting
+2026,1,Kerala,Ernakulam,Acute Diarrhoeal Disease,0,,,,Cases were reported from Village:,Cases were reported from Village:
+2026,1,Kerala,Ernakulam,Acute Diarrhoeal Disease,3,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,1,Kerala,Palakkad,Acute Diarrhoeal Disease,0,,,,"Cases of vomiting, diarrhea, headache","Cases of vomiting, diarrhea, headache"
+2026,1,Kerala,Thrissur,Food Poisoning,0,,,,Cases of loose motion and vomiting,Cases of loose motion and vomiting
+2026,1,Kerala,Thrissur,Dengue,0,,,,Cases of fever with myalgia and,Cases of fever with myalgia and
+2026,1,Madhya Pradesh,Indore,Acute Diarrhoeal Disease,0,,,,Cases of loose motion and vomiting,Cases of loose motion and vomiting
+2026,1,Madhya Pradesh,Rajgarh,Acute Diarrhoeal Disease,0,,,,"Cases of nausea, vomiting and","Cases of nausea, vomiting and"
+2026,1,Madhya Pradesh,Ujjain,Fever,0,,,,Cases of fever with joint pain were,Cases of fever with joint pain were
+2026,1,Maharashtra,Jalgaon,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,1,Maharashtra,Parbhani,Measles,0,,,,Cases of fever with rash were reported,Cases of fever with rash were reported
+2026,1,Odisha,Kalahandi,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,1,Odisha,Kendrapara,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,1,Odisha,Khordha,Viral Hepatitis-A,63,0,,,Under Surveillance,Cases of fever with yellowish
+2026,1,Tamil Nadu,Coimbatore,Chickenpox,26,0,,,Under Surveillance,Cases of fever with rash were reported
+2026,1,Tamil Nadu,Thiruvallur,Acute Diarrhoeal Disease,41,0,,,Under Surveillance,Cases of loose motion were reported
+2026,1,Tamil Nadu,Tiruchirappal li,Food Poisoning,41,0,,,Under Surveillance,"Cases of loose motion, vomiting and"
+2026,1,West Bengal,Jhargram,Measles,9,0,,,Under Surveillance,Cases of fever with maculopapular
+2026,1,Bihar,Purbi Champaran,Measles,5,0,,,Under Surveillance,Under Surveillance
+2026,1,Uttar Pradesh,Sambhal,Measles,5,0,,,Under Control,Cases of fever with rash were reported from
+2026,5,Andhra Pradesh,Prakasam,Chickenpox,18,0,,,Under Surveillance,Under Surveillance
+2026,5,Bihar,Begusarai,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,5,Bihar,Purnia,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,5,Chhattisgarh,Raigarh,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,5,Chhattisgarh,Rajnandgaon,Acute Diarrhoeal Disease,0,,,,Cases of loose stools and vomiting,Cases of loose stools and vomiting
+2026,5,Gujarat,Bhavnagar,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,5,Gujarat,Panch Mahals,Measles,13,0,,,Under Surveillance,Cases of fever with rash were
+2026,5,Gujarat,Rajkot,Measles,7,0,,,Under Surveillance,Cases of fever with rash were
+2026,5,Jammu & Kashmir,Baramulla,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,5,Kerala,Ernakulam,Viral Hepatitis-A,0,,,,"Cases of nausea, abdominal pain and","Cases of nausea, abdominal pain and"
+2026,5,Kerala,Idukki,Viral Hepatitis-A,0,,,,"Cases of nausea, abdominal pain and","Cases of nausea, abdominal pain and"
+2026,5,Kerala,Idukki,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,5,Kerala,Kottayam,Mumps,0,,,,Cases of fever with parotid gland,Cases of fever with parotid gland
+2026,5,Kerala,Kozhikode,Food Poisoning,0,,,,Cases of loose watery stools were,Cases of loose watery stools were
+2026,5,Kerala,Kozhikode,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,5,Kerala,Kozhikode,Mpox (Clade I),0,,,,A case was reported from Village,A case was reported from Village
+2026,5,Kerala,Palakkad,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,5,Kerala,Palakkad,Chickenpox,12,0,,,Under Surveillance,Cases of fever with rash were
+2026,5,Kerala,Thrissur,Mumps,34,0,,,Under Surveillance,Cases of fever with parotid gland
+2026,5,Kerala,Thiruvananth apuram,Food Poisoning,29,0,,,Under Surveillance,"Cases of loose motion, abdominal"
+2026,5,Madhya Pradesh,Dewas,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,5,Madhya Pradesh,East Nimar,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,5,Madhya Pradesh,Gwalior,Measles,9,0,,,Under Surveillance,Cases of fever with maculopapular
+2026,5,Madhya Pradesh,Umaria,Acute Diarrhoeal Disease,41,0,,,Under Surveillance,Cases of loose motion were reported
+2026,5,Maharashtra,Dharashiv,Measles,6,0,,,Under Surveillance,Cases of fever with rash were
+2026,5,Maharashtra,Gadchiroli,Food Poisoning,0,,,,Cases of vomiting and stomach ache,Cases of vomiting and stomach ache
+2026,5,Nagaland,Noklak,Malaria,0,,,,"Cases of fever with chills, headache","Cases of fever with chills, headache"
+2026,5,Odisha,Jharsuguda,Food Poisoning,55,0,,,Under Surveillance,"Cases of loose motion, vomiting and"
+2026,5,Odisha,Nabarangpur,Measles,8,0,,,Under Surveillance,Cases of fever with maculopapular
+2026,5,Tamil Nadu,Coimbatore,Food Poisoning,83,0,,,Under Surveillance,Cases were reported from Village
+2026,5,Tamil Nadu,Perambalur,Food Poisoning,81,0,,,Under Surveillance,Cases of abdominal pain and
+2026,5,Telangana,Suryapet,Acute Diarrhoeal Disease,104,0,,,Under Surveillance,Cases of loose motion were reported
+2026,5,Uttar Pradesh,Farrukhabad,Measles,15,0,,,Under Surveillance,Cases of fever with rash were
+2026,5,Uttarakhand,Chamoli,Jaundice,101,0,,,Under Surveillance,"Cases of abdominal pain, nausea,"
+2026,5,West Bengal,Purba Bardhaman,Food Poisoning,53,0,,,Under Surveillance,"Cases of loose motion, vomiting and"
+2026,5,Andaman and Nicobar Islands,Nicobars,Dengue,10,0,2025-12-26,,Under Surveillance,Under Surveillance
+2026,5,Bihar,Katihar,Measles,7,0,2026-01-20,,Under Surveillance,Under Surveillance
+2026,5,Himachal Pradesh,Mandi,Viral Hepatitis-A,180,0,2026-01-19,,Under Surveillance,"Cases of nausea, abdominal pain and"
+2026,5,Odisha,Ganjam,Chickenpox,28,0,2026-01-28,,Under Surveillance,Cases of fever with vesicular rash were
+2026,4,Andhra Pradesh,Ananthapuram u,Acute Diarrhoeal Disease,22,0,,,Under Control,Cases of loose watery stools were
+2026,4,Bihar,Purbi Champaran,Measles,12,0,,,Under Surveillance,Under Surveillance
+2026,4,Bihar,Purbi Champaran,Measles,19,0,,,Under Surveillance,Under Surveillance
+2026,4,Chhattisgarh,Janjgir- Champa,Acute Diarrhoeal Disease,0,,,,"Cases of nausea, headache,","Cases of nausea, headache,"
+2026,4,Gujarat,Ahmadabad,Acute Diarrhoeal Disease,0,,,,Cases of vomiting and stomach pain,Cases of vomiting and stomach pain
+2026,4,Jharkhand,Jamtara,Chickenpox,5,0,,,Under Surveillance,Cases of fever with rash were
+2026,4,Jharkhand,Latehar,Enteric Fever,30,0,,,Under Surveillance,"Cases of fever, nausea, abdominal"
+2026,4,Karnataka,Bidar,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,4,Karnataka,Gadag,Chikungunya,0,,,,Cases of fever with joint pain and,Cases of fever with joint pain and
+2026,4,Karnataka,Hassan,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,4,Kerala,Ernakulam,Acute Diarrhoeal Disease,0,,,,"Cases of fever, loose stools and","Cases of fever, loose stools and"
+2026,4,Kerala,Idukki,Chickenpox,0,,,,"Cases of fever, headache and blister-","Cases of fever, headache and blister-"
+2026,4,Kerala,Kannur,Jaundice,0,,,,"Cases of fever, vomiting, headache,","Cases of fever, vomiting, headache,"
+2026,4,Kerala,Kottayam,Mumps,0,,,,Cases of fever with parotid gland,Cases of fever with parotid gland
+2026,4,Kerala,Kozhikode,Monkeypox,0,,,,A case was reported from Mavoor,A case was reported from Mavoor
+2026,4,Kerala,Kozhikode,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,4,Kerala,Malappuram,Viral Hepatitis-A,0,,,,"Cases of nausea, vomiting, abdominal","Cases of nausea, vomiting, abdominal"
+2026,4,Madhya Pradesh,Ashoknagar,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,4,Madhya Pradesh,Morena,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,4,Maharashtra,Thane,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,4,Odisha,Sundargarh,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,4,Punjab,Ludhiana,Food Poisoning,0,,,,"Cases of abdominal pain, vomiting","Cases of abdominal pain, vomiting"
+2026,4,Tamil Nadu,Mayiladuthura i,Chickenpox,0,,,,Cases of fever and rash were reported,Cases of fever and rash were reported
+2026,4,Tamil Nadu,Namakkal,Acute Diarrhoeal Disease,0,,,,"Cases of headache, giddiness, and","Cases of headache, giddiness, and"
+2026,4,Tamil Nadu,Salem,Chickenpox,0,,,,Cases of fever with vesicles were,Cases of fever with vesicles were
+2026,4,Tamil Nadu,Villupuram,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,4,Tamil Nadu,Villupuram,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,4,Tamil Nadu,Villupuram,Viral Hepatitis-A,0,,,,"Cases of fever, abdominal pain,","Cases of fever, abdominal pain,"
+2026,4,Uttar Pradesh,Gautam Buddha Nagar,Acute Diarrhoeal Disease,0,,,,,Cases of loose watery stools were
+2026,4,Uttar Pradesh,Ghaziabad,Acute Diarrhoeal Disease,0,,,,,Cases of loose motion and vomiting
+2026,4,Uttar Pradesh,Lucknow,Acute Diarrhoeal Disease,21,0,,,Under Surveillance,"Cases of loose motion, vomiting and"
+2026,4,Chhattisgarh,Baloda Bazar,Measles,8,0,,,Under Surveillance,Under Surveillance
+2026,4,Gujarat,Panch Mahals,Measles,53,0,,,Under Surveillance,Under Surveillance
+2026,4,Kerala,Idukki,Chickenpox,10,0,,,Under Surveillance,Cases of fever with rash were reported from
+2026,4,Kerala,Malappuram,Viral Hepatitis-A,31,0,,,Under Surveillance,"Cases of nausea, vomiting, abdominal pain"
+2026,4,Kerala,Palakkad,Viral Hepatitis-A,81,0,,,Under Surveillance,"Cases of nausea, abdominal pain, yellow"
+2026,4,Madhya Pradesh,Jhabua,Measles,7,0,,,Under Surveillance,"Cases of fever with rash, cough and watery"
+2026,2,Andaman and Nicobar Islands,South Andamans,Measles,73,0,,,Under Surveillance,Under Surveillance
+2026,2,Andhra Pradesh,Visakhapatanam,Chickenpox,14,0,,,Under Surveillance,Under Surveillance
+2026,2,Assam,Jorhat,Acute Diarrhoeal Disease,25,0,,,Under Surveillance,"Cases of loose motion, pain in"
+2026,2,Gujarat,Gandhinagar,Crimean-Congo Hemorrhagic Fever,1,0,,,Under Surveillance,Case was reported from Village
+2026,2,Gujarat,Jamnagar,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,2,Gujarat,Navsari,Food Poisoning,36,0,,,Under Surveillance,Cases of loose emotion and vomiting
+2026,2,Jammu & Kashmir,Jammu,Acute Diarrhoeal Disease,170,0,,,Under Surveillance,Cases of loose motion and vomiting
+2026,2,Jharkhand,Jamtara,Chickenpox,5,0,,,Under Surveillance,Cases of fever with rash were
+2026,2,Jharkhand,Jamtara,Chickenpox,8,0,,,Under Surveillance,Cases of fever with rash were
+2026,2,Karnataka,Koppal,Chickenpox,15,0,,,Under Surveillance,Cases of fever with rash were
+2026,2,Kerala,Ernakulam,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,2,Kerala,Ernakulam,Acute Diarrhoeal Disease,0,,,,"Cases of loose stools, vomiting and","Cases of loose stools, vomiting and"
+2026,2,Kerala,Kottayam,Food Poisoning,0,,,,"Cases of loose motion, vomiting,","Cases of loose motion, vomiting,"
+2026,2,Kerala,Kozhikode,Monkeypox,0,,,,A 27 year old male with travel history,A 27 year old male with travel history
+2026,2,Kerala,Palakkad,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,2,Kerala,Wayanad,Acute Diarrhoeal Disease,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,2,Maharashtra,Nagpur,Acute Diarrhoeal Disease,0,,,,Cases of loose motion and vomiting,Cases of loose motion and vomiting
+2026,2,Maharashtra,Satara,Acute Diarrhoeal Disease,0,,,,Cases of loose motion and vomiting,Cases of loose motion and vomiting
+2026,2,Odisha,Jagatsinghapur,Chickenpox,0,,,,Cases of fever with maculo-papular,Cases of fever with maculo-papular
+2026,2,Odisha,Kendrapara,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,2,Punjab,Rupnagar,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,2,Tamil Nadu,Coimbatore,Acute Diarrhoeal Disease,0,,,,Cases of loose stools with abdominal,Cases of loose stools with abdominal
+2026,2,Tamil Nadu,Salem,Chickenpox,27,0,,,Under Surveillance,Cases of fever with rash were
+2026,2,West Bengal,Howrah,Food Poisoning,185,0,,,Under Surveillance,"Cases of loose motion, vomiting and"
+2026,2,Madhya Pradesh,Shivpuri,Measles,5,0,,,Under Surveillance,Under Surveillance
+2026,6,Assam,Nagaon,Rabies,1,1,,,Under Surveillance,Under Surveillance
+2026,6,Bihar,Begusarai,Measles,15,0,,,Under Surveillance,Under Surveillance
+2026,6,Bihar,Gopalganj,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,6,Bihar,Gopalganj,Measles,0,,,,Cases were reported from Village,Cases were reported from Village
+2026,6,Bihar,Gopalganj,Chickenpox,5,0,,,Under Surveillance,Cases of fever with rash were
+2026,6,Bihar,Gopalganj,Chickenpox,5,0,,,Under Surveillance,Cases of fever with vesicular rash
+2026,6,Bihar,Jehanabad,Chickenpox,5,0,,,Under Surveillance,Cases of fever with vesicular rash
+2026,6,Bihar,Vaishali,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,6,Chhattisg arh,Rajnandgaon,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,6,Gujarat,Mahisagar,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,6,Gujarat,Navsari,Measles,0,,,,Cases of fever with maculopapular,Cases of fever with maculopapular
+2026,6,Gujarat,Valsad,Measles,0,,,,Cases of fever with maculopapular,Cases of fever with maculopapular
+2026,6,Karnataka,Haveri,Acute Diarrhoeal Disease,0,,,,Cases of loose watery stools were,Cases of loose watery stools were
+2026,6,Karnataka,Mandya,Chickenpox & Rubella,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,6,Kerala,Ernakulam,Mumps,0,,,,Cases of fever with parotid gland,Cases of fever with parotid gland
+2026,6,Kerala,Ernakulam,Acute Diarrhoeal Disease,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,6,Kerala,Ernakulam,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,6,Kerala,Idukki,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,6,Kerala,Kannur,Food Poisoning,0,,,,Cases of loose motion and vomiting,Cases of loose motion and vomiting
+2026,6,Kerala,Kannur,Food Poisoning,47,0,,,Under Surveillance,"Cases of loose motion, vomiting and"
+2026,6,Kerala,Kottayam,Acute Diarrhoeal Disease,67,0,,,Under Surveillance,Cases of loose motion and vomiting
+2026,6,Kerala,Wayanad,Food Poisoning,23,0,,,Under Surveillance,Cases of loose motion and vomiting
+2026,6,Madhya Pradesh,Shivpuri,Measles,5,0,,,Under Surveillance,Cases of fever with maculo-papular
+2026,6,Madhya Pradesh,Singrauli,Chickenpox,9,0,,,Under Surveillance,Cases of fever with rash were
+2026,6,Madhya Pradesh,Ujjain,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,6,Maharashtra,Nanded,Viral Hepatitis-A,0,,,,"Cases of nausea, abdominal pain,","Cases of nausea, abdominal pain,"
+2026,6,Meghalaya,East Khasi Hills,Acute Diarrhoeal Disease,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,6,Odisha,Jagatsinghapur,Chickenpox,38,0,,,Under Surveillance,Cases of fever with maculopapular
+2026,6,Odisha,Khordha,Viral Hepatitis-A,89,0,,,Under Control,Cases of fever with yellowish
+2026,6,Odisha,Rayagada,Dysentery,81,1,,,Under Surveillance,"Cases of loose motion, vomiting and"
+2026,6,Odisha,Sambalpur,Acute Diarrhoeal Disease,34,0,,,Under Surveillance,Cases of loose watery stools were
+2026,6,Odisha,Sonepur,Measles,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,6,Tamil Nadu,Ariyalur,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,6,Tamil Nadu,Tenkasi,Chikungunya,0,,,,Cases of fever with joint pain were,Cases of fever with joint pain were
+2026,6,Tamil Nadu,Thanjavur,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,6,Uttar Pradesh,Jaunpur,Measles,0,,,,Cases of fever with maculopapular,Cases of fever with maculopapular
+2026,6,West Bengal,Birbhum,Acute Diarrhoeal Disease,0,,,,Cases of loose motion were reported,Cases of loose motion were reported
+2026,7,Assam,Lakhimpur,Pertussis,1,1,,,Under Surveillance,Under Surveillance
+2026,7,Chhattisgarh,Jashpur,Food Poisoning,32,0,,,Under Surveillance,Cases of loose motion were reported
+2026,7,Chhattisgarh,Raipur,Chickenpox,11,0,,,Under Surveillance,Cases of fever with vesicular rash
+2026,7,Goa,South Goa,Chickenpox,17,0,,,Under Surveillance,Cases were reported from Govt.
+2026,7,Gujarat,Jamnagar,Cholera,22,0,,,Under Surveillance,Cases of loose watery stools were
+2026,7,Gujarat,Kheda,Food Poisoning,0,,,,Cases of abdominal pain and,Cases of abdominal pain and
+2026,7,Gujarat,Navsari,Food Poisoning,0,,,,"Cases of loose motion, vomiting and","Cases of loose motion, vomiting and"
+2026,7,Haryana,Fatehabad,Acute Diarrhoeal Disease,0,,,,Cases of loose motion and vomiting,Cases of loose motion and vomiting
+2026,7,Himachal Pradesh,Kangra,Acute Diarrhoeal Disease,0,,,,Cases of loose motion and vomiting,Cases of loose motion and vomiting
+2026,7,Jammu & Kashmir,Baramulla,Jaundice,0,,,,"Cases of fatigue, yellow","Cases of fatigue, yellow"
+2026,7,Jammu & Kashmir,Baramulla,Jaundice,0,,,,"Cases of abdominal pain, nausea and","Cases of abdominal pain, nausea and"
+2026,7,Jammu & Kashmir,Kupwara,Viral Hepatitis-A,0,,,,"Cases of fatigue, yellow","Cases of fatigue, yellow"
+2026,7,Jharkhand,Latehar,Enteric Fever,45,0,,,Under Surveillance,Cases of fever with loss of appetite
+2026,7,Jharkhand,Palamu,Chickenpox,10,0,,,Under Surveillance,Cases of fever with vesicular rash
+2026,7,Karnataka,Chitradurga,Food Poisoning,48,0,,,Under Surveillance,Cases of loose motion and
+2026,7,Karnataka,Dakshin Kannad,Food Poisoning,142,0,,,Under Surveillance,"Cases of loose motion, vomiting and"
+2026,7,Karnataka,Gadag,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,7,Karnataka,Gadag,Food Poisoning,83,0,,,Under Surveillance,"Cases of diarrhoea, abdominal pain,"
+2026,7,Kerala,Ernakulam,Acute Diarrhoeal Disease,60,0,,,Under Surveillance,"Cases of headache, abdominal pain,"
+2026,7,Kerala,Ernakulam,Acute Diarrhoeal Disease,0,,,,Cases of loose stools and vomiting,Cases of loose stools and vomiting
+2026,7,Kerala,Ernakulam,Mpox (Clade I),0,,,,Case was reported from Village,Case was reported from Village
+2026,7,Kerala,Ernakulam,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,7,Kerala,Ernakulam,Measles,0,,,,Cases of fever with maculopapular,Cases of fever with maculopapular
+2026,7,Kerala,Kottayam,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,7,Kerala,Thiruvananth apuram,Chickenpox,0,,,,Cases of fever with vesicular rash,Cases of fever with vesicular rash
+2026,7,Kerala,Thrissur,Food Poisoning,58,0,,,Under Surveillance,Cases of loose stools and vomiting
+2026,7,Madhya Pradesh,Jabalpur,Rubella,5,0,,,Under Surveillance,Cases of fever with rash were
+2026,7,Madhya Pradesh,Panna,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,7,Madhya Pradesh,Rajgarh,Food Poisoning,0,,,,Cases of loose watery stools were,Cases of loose watery stools were
+2026,7,Maharashtra,Latur,Food Poisoning,36,0,,,Under Surveillance,"Cases of loose motion, vomiting and"
+2026,7,Maharashtra,Parbhani,Measles,10,0,,,Under Surveillance,Cases of fever with rash were
+2026,7,Maharashtra,Parbhani,Measles,5,0,,,Under Surveillance,Cases of fever with rash were
+2026,7,Odisha,Bhadrak,Measles,21,0,,,Under Surveillance,Cases of fever with maculopapular
+2026,7,Odisha,Mayurbhanj,Food Poisoning,10,0,,,Under Surveillance,Cases of loose motion and vomiting
+2026,7,Tamil Nadu,Erode,Chickenpox,6,0,,,Under Surveillance,Cases of fever with rash were
+2026,7,Tamil Nadu,Krishnagiri,Chickenpox,5,0,,,Under Surveillance,Cases of fever with vesicular rash
+2026,7,Tamil Nadu,Namakkal,Chickenpox,25,0,,,Under Surveillance,Cases of fever with rash were
+2026,7,Tamil Nadu,Perambalur,Chickenpox,20,0,,,Under Surveillance,Cases of fever with vesicular rash
+2026,7,Tamil Nadu,Tenkasi,Chickenpox,12,0,,,Under Surveillance,Cases of fever with vesicular rash
+2026,7,Tamil Nadu,Tiruvannamal ai,Chickenpox,0,,,,Cases of fever with rash were,Cases of fever with rash were
+2026,7,Bihar,Samastipur,Measles,11,0,,,Under Surveillance,Under Surveillance
+2026,7,Kerala,Palakkad,Acute Diarrhoeal Disease,56,0,,,Under Surveillance,Under Surveillance

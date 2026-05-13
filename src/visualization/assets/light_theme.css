@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+    --bg-main: #F6F5EF;
+    --bg-sidebar: #F1F0E8;
+    --border-color: #E5E4DB;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --text-label: #8D7A5E;
+    --accent-primary: #8D7A5E;
+}
+
+/* ── Keyframe Animations ── */
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes slideRight { from { opacity: 0; transform: translateX(-16px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes scaleIn { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
+@keyframes subtlePulse { 0%,100% { opacity: 1; } 50% { opacity: 0.7; } }
+@keyframes borderGlow { 0%,100% { border-color: var(--border-color); } 50% { border-color: var(--accent-primary); } }
+@keyframes shimmerBar { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+
+html, body, [data-testid="stAppViewContainer"], .stApp {
+    background-color: var(--bg-main) !important;
+    color: var(--text-main) !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: var(--bg-sidebar) !important;
+    border-right: 1px solid var(--border-color) !important;
+    animation: slideRight 0.5s cubic-bezier(0.19, 1, 0.22, 1) both;
+}
+
+header[data-testid="stHeader"] {
+    background: rgba(246, 245, 239, 0.85) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color) !important;
+}
+
+/* ── Animated Metric Cards ── */
+div[data-testid="stMetric"] {
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    border-radius: 0px !important;
+    padding: 24px 0 !important;
+    animation: slideUp 0.6s cubic-bezier(0.19, 1, 0.22, 1) both;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+div[data-testid="stMetric"]:hover {
+    transform: translateY(-2px);
+    border-bottom-color: var(--accent-primary) !important;
+}
+
+div[data-testid="stMetricValue"] {
+    transition: color 0.3s ease;
+}
+
+/* ── Animated Charts ── */
+div.stPlotlyChart {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    animation: scaleIn 0.5s cubic-bezier(0.19, 1, 0.22, 1) both;
+}
+
+/* ── Typography ── */
+h1, h2, h3, h4, h5 {
+    color: var(--text-main) !important;
+    font-family: 'Fraunces', serif !important;
+    font-weight: 400 !important;
+    letter-spacing: -0.01em !important;
+}
+
+/* ── Tab Styling with Slide Animation ── */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 32px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 8px;
+    animation: fadeIn 0.4s ease both;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: var(--text-label) !important;
+    font-weight: 500 !important;
+    font-size: 0.85rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 4px 0 !important;
+    position: relative;
+    transition: color 0.3s ease !important;
+}
+
+.stTabs [data-baseweb="tab"]::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--text-main);
+    transition: width 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.stTabs [data-baseweb="tab"]:hover::after {
+    width: 100%;
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--text-main) !important;
+    border-bottom: 2px solid var(--text-main) !important;
+}
+
+/* Remove default blue highlight line */
+[data-baseweb="tab-highlight"] {
+    background-color: transparent !important;
+}
+
+/* ── Animated Buttons ── */
+.stButton button {
+    background-color: transparent !important;
+    color: var(--text-main) !important;
+    border: 1px solid var(--text-main) !important;
+    border-radius: 0 !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.8rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+    padding: 10px 24px !important;
+    transition: all 0.4s cubic-bezier(0.19, 1, 0.22, 1) !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.stButton button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--text-main);
+    transition: left 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+    z-index: 0;
+}
+
+.stButton button:hover {
+    background-color: var(--text-main) !important;
+    color: var(--bg-main) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(51,51,51,0.15) !important;
+}
+
+/* ── Animated DataFrame ── */
+div[data-testid="stDataFrame"] {
+    animation: slideUp 0.5s cubic-bezier(0.19, 1, 0.22, 1) both;
+    animation-delay: 0.2s;
+}
+
+/* ── Selectbox & Slider Hover ── */
+div[data-baseweb="select"] {
+    transition: border-color 0.3s ease !important;
+}
+
+div[data-baseweb="select"]:hover {
+    border-color: var(--accent-primary) !important;
+}
+
+/* ── Columns Stagger ── */
+div[data-testid="stHorizontalBlock"] > div {
+    animation: slideUp 0.5s cubic-bezier(0.19, 1, 0.22, 1) both;
+}
+
+div[data-testid="stHorizontalBlock"] > div:nth-child(1) { animation-delay: 0.05s; }
+div[data-testid="stHorizontalBlock"] > div:nth-child(2) { animation-delay: 0.15s; }
+div[data-testid="stHorizontalBlock"] > div:nth-child(3) { animation-delay: 0.25s; }
+
+/* ── Folium Map Container ── */
+iframe {
+    animation: scaleIn 0.6s cubic-bezier(0.19, 1, 0.22, 1) both !important;
+    animation-delay: 0.3s;
+    border-radius: 4px;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg-main); }
+::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent-primary); }
+
+/* ── Smooth Page Transitions ── */
+.main .block-container {
+    animation: fadeIn 0.4s ease both;
+}

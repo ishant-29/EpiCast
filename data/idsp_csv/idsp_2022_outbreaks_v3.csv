@@ -1,0 +1,1005 @@
+year,week,state,district,disease,cases,deaths,start_date,report_date,status,comments
+2022,25,Chhattisgarh,Balod,Food Poisoning,15,00,2022-06-25,2022-06-25,Under Control,Cases reported from Village Nagbel Block Gurur.
+2022,25,Dadra and Nagar Haveli,Dadra And Nagar Haveli,Acute Diarrhoeal Disease,17,0,2022-06-16,2022-06-21,Under Control,"Cases reported from Village Naroli, Subcentre"
+2022,25,Himachal Pradesh,Mandi,Acute Diarrhoeal Disease,19,00,2022-06-22,2022-06-22,Under Surveillance,Under Surveillance
+2022,25,Karnataka,Bangalore Rural,Dengue,14,01,2022-06-23,2022-06-24,Under Surveillance,"Cases reported from Taluk Doddaballapura,"
+2022,25,Karnataka,Bengaluru Rural,Rabies,01,01,2022-03-03,2022-06-22,Under Control,"Cases reported from Dasaralli village, Mugabala"
+2022,25,Karnataka,Mysuru,Acute Diarrhoeal Disease,26,00,2022-06-20,2022-06-22,Under Control,"Cases reported from Taluk Mysuru Urban,"
+2022,25,Karnataka,Mandya,Acute Diarrhoeal Disease,21,00,2022-06-20,2022-06-24,Under Control,"Cases reported from Taluk Nagamangala, District"
+2022,25,Kerala,Ernakulam,Dengue,47,01,2022-05-10,2022-06-27,Under Surveillance,"Cases reported from UPHC Ponnurunny, District"
+2022,25,Kerala,Kozhikode,Viral Hepatitis-A,17,00,2022-06-20,2022-06-27,Under Surveillance,"Cases reported from PHC Perumnna, Block MCH"
+2022,25,Kerala,Wayanad,Mumps,11,00,2022-06-25,2022-05-27,Under Control,"Cases reported from Village Vythiri, SC Pookode,"
+2022,25,Maharashtra,Pune,Dengue,7,0,2022-05-17,2022-06-22,Under Control,"Cases reported from Khamgaon Tek Village,"
+2022,25,Maharashtra,Sangli,Acute Diarrhoeal Disease,83,0,2022-06-23,2022-06-24,Under Control,"Cases reported from Village Bahe, Subcentre"
+2022,25,Punjab,Fatehgarh Sahib,Acute Diarrhoeal Disease,6,0,2022-06-18,2022-06-21,Under Control,"Cases reported from CHC Khera, District"
+2022,25,Punjab,Patiala,Acute Diarrhoeal Disease,140,00,2022-06-22,2022-06-22,Under Surveillance,"Cases reported from Village Jhill, District Patiala."
+2022,25,Rajasthan,Jalore,Acute Diarrhoeal Disease,115,0,2022-06-22,2022-06-23,Under Control,"Cases reported from Village Surajwara, PHC-"
+2022,25,Tamil Nadu,Thiruvarur,Food Poisoning,12,00,2022-06-24,2022-06-27,Under Surveillance,"Cases reported from Village Radhanallur, HSC"
+2022,25,Tamil Nadu,Tiruvannamalai,Food Poisoning,47,00,2022-06-23,2022-06-27,Under Surveillance,Cases reported from Village Padiagraharam
+2022,25,Assam,Nagaon,Leptospirosis,02,01,,,Under Surveillance,Under Surveillance
+2022,25,Assam,Nagaon,Japanese Encephalitis,01,01,,,Under Surveillance,Under Surveillance
+2022,25,Assam,Nagaon,Leptospirosis,04,00,,,Under Surveillance,Under Surveillance
+2022,25,Karnataka,Dakshina Kannada,Measles,32,00,2022-05-16,,Under Surveillance,"Cases reported from Taluk Puttur, District Dakshina"
+2022,25,Kerala,Ernakulam,Dengue,50,00,2022-05-02,,Under Surveillance,Cases reported from Village Kochi Corporation UPHC
+2022,25,Kerala,Ernakulam,Dengue,20,00,2022-05-10,,Under Surveillance,"Cases reported from Village UPHC Thrikkarara, Divission-"
+2022,39,Bihar,Nalanda,Dengue,31,0,2022-09-26,2022-09-27,Under Control,"Cases reported from Rajgir, District Nalanda."
+2022,39,Chhattisgarh,Balodabazar,Acute Diarrhoeal Disease,43,0,2022-09-29,2022-09-30,Under Control,"Cases reported from Village Chediya, CHC"
+2022,39,Jharkhand,East Singhbum,Acute Diarrhoeal Disease,15,0,2022-09-30,2022-09-30,Under Control,"Cases reported from Village Kukro, Subdistrict"
+2022,39,Kerala,Alappuzha,Food Poisoning,27,00,2022-09-30,2022-10-01,Under Surveillance,Under Surveillance
+2022,39,Kerala,Kollam,Food Poisoning,20,00,2022-09-23,2022-09-28,Under Surveillance,"Cases reported from Kollam Corporation,"
+2022,39,Kerala,Kollam,Food Poisoning,65,00,2022-09-29,2022-10-06,Under Surveillance,"Cases reported from Chavara, Ward 3,"
+2022,39,Kerala,Kasaragod,Monkeypox,01,00,2022-09-28,2022-10-03,Under Control,"Case reported from Muliyar. CHC Muliyar,"
+2022,39,Madhya Pradesh,Indore,Acute Diarrhoeal Disease,37,0,2022-09-22,2022-09-26,Under Control,Cases reported from Government Medical
+2022,39,Maharashtra,Aurangabad,Food Poisoning,7,0,2022-09-27,2022-09-27,Under Control,Cases reported from Gangapur Block and
+2022,39,Odisha,Koraput,Dengue,10,04,2022-09-27,2022-10-01,Under Surveillance,Cases reported from Village Ambedkar Nagar
+2022,39,Odisha,Nabarangpur,Food Poisoning,07,00,2022-09-27,2022-09-28,Under Control,"Cases reported from Village Jandriguda, SC"
+2022,39,Uttar Pradesh,Bahraich,Food Poisoning,12,0,2022-09-25,2022-09-26,Under Control,"Cases reported from Village Ghanghata, Block"
+2022,39,Uttarakhand,Udhamsingh Nagar,Japanese Encephalitis,01,00,2022-09-26,2022-10-03,Under Surveillance,Under Surveillance
+2022,39,Karnataka,Tumkur,Japanese Encephalitis,01,00,,,Under Control,"Case reported from Nagavalli town, Nagavalli PHC, Taluk Tumkur, District Tumkur. Case presented with headache, giddiness and weakness. One blood sample was sent to NIMHANS Bangalore and was found positive for Japanese Encephalitis by IgM ELISA. District RRT investigated the outbreak. House to house fever survey was done. Health education was given."
+2022,39,Kerala,Ernakulam,Viral Hepatitis-A,21,00,,,Under Surveillance,Under Surveillance
+2022,39,Kerala,Malappuram,Viral Hepatitis-A,17,00,2022-09-11,,Under Surveillance,"Cases reported from Village Makkaraparambu, SC"
+2022,39,Odisha,Kalahandi,Acute Diarrhoeal Disease,48,00,2022-09-18,,Under Surveillance,"Cases reported from Village Sirol, Subcentre Kandel,"
+2022,39,Tamil Nadu,Salem,Food Poisoning,13,0,2022-09-19,,Under Control,"Cases reported from Village Kolathur, Subcentre"
+2022,10,Gujarat,Navsari,Acute Diarrhoeal Disease,57,00,,2022-03-08,Under Surveillance,Under Surveillance
+2022,10,Gujarat,Gandhinagar,Acute Diarrhoeal Disease,14,00,,2022-03-06,Under Surveillance,Under Surveillance
+2022,10,Gujarat,Anand,Acute Diarrhoeal Disease,24,01,,2022-03-03,Under Surveillance,Under Surveillance
+2022,10,Punjab,Faridkot,Viral Hepatitis,31,00,2022-03-08,2022-03-08,Under Surveillance,"Cases reported from CHC Jaitu, District"
+2022,10,Telangana,Adilabad,Food Poisoning,47,00,,2022-03-10,Under Control,Cases reported from Kasturba Gandhi Balika
+2022,10,Telangana,Adilabad,Food Poisoning,70,00,2022-03-12,2022-03-13,Under Control,Cases reported from Kasturba Gandhi Balika
+2022,10,Telangana,Nalgonda,Dengue,06,00,2022-03-11,2022-03-12,Under Control,Cases reported from Village
+2022,10,Telangana,Peddapalli,Food Poisoning,12,00,2022-03-11,2022-03-12,Under Control,"Cases reported from Village/SC/PHC, Block"
+2022,10,Telangana,Peddapalli,Food Poisoning,20,00,2022-03-09,2022-03-10,Under Control,"Cases reported from Village ZPHS, Maidaram,"
+2022,10,Tamil Nadu,Virudhunagar - Sivakasi,Food Poisoning,07,00,2022-03-07,2022-03-08,Under Control,"Cases reported from Village Thirumalapuram,"
+2022,10,Tamil Nadu,Madurai,Chickenpox,25,00,2022-03-05,2022-03-07,Under Control,"Cases reported from Village/HSC Thenpalanji,"
+2022,10,West Bengal,North 24 Parganas,Acute Diarrhoeal Disease,556,00,2022-03-05,2022-03-06,Under Surveillance,Cases reported from Village Halisahar
+2022,10,Kerala,Trivandrum,Dengue,09,00,,,Under Surveillance,Under Surveillance
+2022,10,Tamil Nadu,Ariyalur,Dengue,06,00,2022-02-05,,Under Control,"Cases reported from Village Keezha Street, PHC Urban"
+2022,10,Tamil Nadu,Ariyalur,Fever of Unknown Origin (PUO),15,00,2022-01-31,,Under Control,"Cases reported from Village/HSC Nayaganaipriyal,"
+2022,10,Tamil Nadu,Virudhunagar,Dengue,17,00,2022-02-16,,Under Control,"Cases reported from Village Nanthikudu, HSC"
+2022,23,Assam,Dibrugarh,Acute Diarrhoeal Disease,18,00,2022-06-10,2022-06-11,Under Control,"Cases reported from Village 3 no Chapatoli, Sub"
+2022,23,Assam,Karbi Anglong,Acute Diarrhoeal Disease,54,00,2022-06-09,2022-06-10,Under Control,Cases reported from Village Jeng Bey and
+2022,23,Assam,Sonitpur,Dengue,02,00,2022-06-03,2022-06-08,Under Control,"Cases reported from Village SSB Colony,"
+2022,23,Chhattisgarh,Balod,Food Poisoning,3,1,2022-06-03,2022-06-06,Under Control,"Cases reported from Village Pauwara, PHC-"
+2022,23,Chhattisgarh,Bilaspur,Food Poisoning,59,1,2022-06-06,2022-06-10,Under Control,"Cases reported from Village Devkirari, Sub"
+2022,23,Chhattisgarh,Jashpur,Acute Diarrhoeal Disease,12,0,2022-06-07,2022-06-09,Under Control,Cases reported from Village Dodharamba block
+2022,23,Gujarat,Junagadh,Acute Diarrhoeal Disease,25,0,2022-06-06,2022-06-06,Under Control,"Cases reported from Village-Keshod, Sub center-"
+2022,23,Jammu & Kashmir,Bandipora,Acute Respiratory Infection,32,,,,06-06-2022,"Cases reported from Govt Boys Middle School,"
+2022,23,Jammu & Kashmir,Kupwara,Acute Diarrhoeal Disease,18,,,,08-06-2022,Cases reported from Village Dardpora block
+2022,23,Jharkhand,Latehar,Food Poisoning,3,,,,06-06-2022,"Cases reported from Village Parsahi, CHC"
+2022,23,Jharkhand,Ranchi,Acute Encephalitis Syndrome,1,,,,21-01-2022,"Cases reported from UPHC Edelhatu, Ranchi."
+2022,23,Jharkhand,Ranchi,Measles,1,,,,03-06-2022,"Cases reported from Sub centre- Namkum,"
+2022,23,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,04,00,2022-06-06,2022-06-06,Under Control,Cases reported from Village Bari Pukhri Sub
+2022,23,Karnataka,Kolar,Food Poisoning,30,00,2022-06-06,2022-06-06,Under Control,"Cases reported from Matnahalli Sub Centre,"
+2022,23,Karnataka,Davanagere,Food Poisoning,30,00,2022-06-07,2022-06-07,Under Control,"Cases reported from Village Goudagondanahalli,"
+2022,23,Karnataka,Vijayapura,Food Poisoning,23,00,2022-06-07,2022-06-08,Under Control,"Cases reported from Village-Tadavlaga,"
+2022,23,Karnataka,Haveri,Japanese Encephalitis,02,00,2022-06-08,2022-06-08,Under Control,Cases reported from Village-
+2022,23,Karnataka,Gadag,Food Poisoning,38,00,2022-06-10,2022-06-11,Under Control,Cases reported from Village-Mundavada
+2022,23,Kerala,Thrissur,Food Poisoning,49,00,2022-06-13,2022-06-15,Under Surveillance,"Cases reported from PHC/Block Vilvattom,"
+2022,23,Kerala,Thiruvanantha puram,Acute Diarrhoeal Disease (Norovirus),08,00,2022-06-05,2022-06-06,Under Surveillance,"Cases reported from Village Mannoorkkara,"
+2022,23,Kerala,Thiruvanantha puram,Acute Diarrhoeal Disease,09,00,2022-06-07,2022-06-08,Under Surveillance,"Cases reported from Agasthya Balamandiram,"
+2022,23,Kerala,Thiruvanantha puram,"Hand, Foot and Mouth Disease",05,00,2022-06-04,2022-06-11,Under Surveillance,"Cases reported from Jagathy ward, Trivandrum,"
+2022,23,Madhya Pradesh,Bhopal,Acute Diarrhoeal Disease,32,00,2022-06-07,2022-06-12,Under Control,Cases reported from Village Samardha jungle
+2022,23,Madhya Pradesh,Morena,Acute Diarrhoeal Disease,12,0,2022-06-07,2022-06-07,Under Control,Cases reported from Village -Ber Kheda Bared
+2022,23,Madhya Pradesh,Sagar,Chickenpox,5,0,2022-06-04,2022-06-07,Under Control,Cases reported from Block Malthone District
+2022,23,Maharashtra,Chandrapur,Malaria,3,1,2022-06-04,2022-06-06,Under Control,"Cases reported from Village Palebarsa, Sub"
+2022,23,Maharashtra,Latur,Acute Diarrhoeal Disease,21,0,2022-06-07,2022-06-08,Under Control,Cases reported from Village Sonwala Sub center
+2022,23,Maharashtra,Satara,Chikungunya,5,0,2022-06-03,2022-06-07,Under Control,"Cases reported from Village Khatav, Sub center"
+2022,23,Maharashtra,Yavatmal,Food Poisoning,15,00,2022-06-06,2022-06-08,Under Control,"Cases reported from Village Isapur, SC Isapur,"
+2022,23,Nagaland,Longleng,Chickenpox,10,0,2022-05-26,2022-06-10,Under Control,"Cases reported from Yachem CHC, Longleng"
+2022,23,Nagaland,Mon,Measles,26,0,2022-06-06,2022-06-07,Under Control,"Cases reported from Neitong village, under"
+2022,23,Nagaland,Peren,Measles,4,0,2022-06-07,2022-06-08,Under Control,Cases reported from Jalukie town ward-1 under
+2022,23,Odisha,Khordha,Acute Diarrhoeal Disease,07,00,2022-06-10,2022-06-13,Under Control,"Cases reported from Village Goudaput, SC"
+2022,23,Rajasthan,Bhilwara,Acute Diarrhoeal Disease,160,00,2022-06-08,2022-06-09,Under Control,Cases reported from Village Gadriyo Ki Jopdi
+2022,23,Tamil Nadu,Dharmapuri,Acute Diarrhoeal Disease,26,0,2022-06-03,2022-06-06,Under Control,"Cases reported from Village Noolahalli, Kolavi"
+2022,23,Tamil Nadu,Tiruchirappalli,Acute Diarrhoeal Disease,07,00,2022-06-06,2022-06-07,Under Control,Cases reported from Village Nehru Nursing
+2022,23,Tamil Nadu,Tiruchirappalli,Cholera,17,00,2022-06-06,2022-06-07,Under Control,"Cases reported from Village Killiyur, Sub center"
+2022,23,Tamil Nadu,Tiruchirappalli,Acute Diarrhoeal Disease,17,00,2022-06-06,2022-06-14,Under Surveillance,Under Surveillance
+2022,23,Andhra Pradesh,Nandyal,Acute Diarrhoeal Disease,10,00,,,Under Control,"Cases reported from Chadaram penta gudem village, PHC Kothapalli, kothapalli mandal, Nandyal District. Cases presented with vomiting and loose stools. Four water samples were sent to Kurnool regional lab and none of them showed any eneteropathogenic organisms. District RRT investigated the outbreak. House to house survey in the affected area was done. Disinfection and sanitation measures were taken. ORS sachets were distributed. Health education was given regarding importance of safe drinking water and sanitation."
+2022,23,Assam,Cachar,Chickenpox,5,00,2022-05-22,,Under Control,Cases reported from Village Khaspur grant. Sub center
+2022,23,Karnataka,BBMP,Cholera,169,01,2022-05-31,,Under Control,"Cases reported from Ward 150, Bellanaduru PHC,"
+2022,23,Kerala,Ernakulam,Dengue,69,00,2022-04-24,,Under Surveillance,"Cases reported from UPHC Thammanam, Kochi"
+2022,23,Kerala,,Dysentery,Malappuram,,,,02,"Cases reported from FWC Anakkayam, PHC Anakkayam,"
+2022,23,Kerala,,Leptospirosis,Thiruvanantha puram,,,,10,"Cases reported from FHC Vamanapuram, FWC"
+2022,23,Maharashtra,,Chikungunya,Jalgaon,,,,9,Cases reported from Village Shelwad Tal Jalgaon Dist
+2022,23,Tamil Nadu,Tenkasi,Dengue,19,0,2022-05-20,,Under Control,"Cases reported from Village Kasinathapuram, Sub center"
+2022,42,Delhi,West Delhi,Measles,02,00,2022-10-20,2022-10-20,Under Control,Two cases of fever with rash were reported
+2022,42,Jharkhand,Lohardaga,Fever,45,00,2022-10-15,2022-10-17,Under Control,"Cases reported from Village- Nari, CHC -"
+2022,42,Jharkhand,Sahebganj,Acute Diarrhoeal Disease,05,00,2022-10-18,2022-10-19,Under Control,Cases reported from Pathna subdistrict with
+2022,42,Karnataka,Koppal,Acute Diarrhoeal Disease,50,00,2022-10-16,2022-10-18,Under Control,Cases reported from Gothagi village and
+2022,42,Kerala,Palakkad,Acute Diarrhoeal Disease,131,00,2022-10-19,2022-10-23,Under Surveillance,"Cases reported from Kumbidi, PHC Kumbidi,"
+2022,42,Kerala,Palakkad,Chickenpox,21,00,2022-10-15,2022-10-15,Under Surveillance,"Cases reported from Ashram school, FHC"
+2022,42,Maharashtra,Aurangabad,Acute Diarrhoeal Disease,20,00,2022-10-16,2022-10-17,Under Control,"Cases reported from Village– Thana, SC-"
+2022,42,Maharashtra,Pune,Dengue,10,00,2022-09-23,2022-10-21,Under Control,"Cases reported from Village Wagholi, PHC"
+2022,42,Maharashtra,Sangli,Dengue,12,00,2022-10-20,2022-10-20,Under Control,"Cases reported from Village Koregaon, Sub"
+2022,42,Uttar Pradesh,Deoria,Acute Diarrhoeal Disease,48,00,2022-10-14,2022-10-17,Under Control,Cases reported from Ramnath Devaria
+2022,42,Andhra Pradesh,Nandyal,Acute Diarrhoeal Disease,32,00,,,Under Control,"Cases reported from Tummalur village, PHC"
+2022,42,Kerala,Palakkad,Chickenpox,31,00,,,Under Surveillance,Under Surveillance
+2022,42,Maharashtra,Pune,Dengue,10,00,,,Under Control,"Cases reported from Village Wagholi, PHC Wagholi,"
+2022,42,Tamil Nadu,Thiruvarur,Acute Diarrhoeal Disease,11,01,,,Under Control,"Cases reported from Pulivalam village, Thiruvarur block"
+2022,49,Assam,Marigaon,Acute Diarrhoeal Disease,15,00,2022-12-01,2022-12-09,Under Control,Cases reported from Jagibhakat SD/ Jhargaon
+2022,49,Bihar,Jehanabad,Measles,06,00,2022-04-07,2022-12-08,Under Control,"Cases reported from village- Bhabanpura,"
+2022,49,Chhattisgarh,Dhamtari,Acute Diarrhoeal Disease,103,00,2022-10-13,2022-12-06,Under Control,"Cases reported from Village Deori, Block"
+2022,49,Chhattisgarh,Dhamtari,Acute Diarrhoeal Disease,207,00,2022-09-19,2022-12-06,Under Control,"Cases reported from Village Madeli, Block"
+2022,49,Chhattisgarh,Raigarh,Acute Diarrhoeal Disease,58,00,2022-12-06,2022-12-06,Under Control,"Cases reported from Chaple, Kharasia and"
+2022,49,Karnataka,Chitradurga,Food Poisoning,54,00,2022-12-04,2022-12-04,Under Surveillance,Cases reported from Village Bharamasagara/
+2022,49,Karnataka,Chamarajanagar,Acute Diarrhoeal Disease,26,00,2022-12-04,2022-12-08,Under Surveillance,Cases reported from Village Dodda-Nayaka
+2022,49,Karnataka,Kolar,Chickenpox,11,00,2022-12-04,2022-12-05,Under Surveillance,"Cases reported from Village M. Venkatapura,"
+2022,49,Karnataka,Mandya,Fever,36,00,2022-12-05,2022-12-09,Under Surveillance,"Cases reported from Village- K.M Doddi A,"
+2022,49,Karnataka,Raichur,Food Poisoning,18,00,2022-12-06,2022-12-07,Under Control,"Cases reported from Village Gillesugur Camp,"
+2022,49,Karnataka,Raichur,Food Poisoning,18,00,2022-12-06,2022-12-07,Under Control,"Cases reported from Village Gillesugur Camp,"
+2022,49,Karnataka,Raichur,Zika Virus Disease,01,00,2022-11-15,2022-12-09,Under Surveillance,"Cases reported from Village- Koli Camp,"
+2022,49,Karnataka,Tumakuru,Acute Diarrhoeal Disease,11,00,2022-12-02,2022-12-05,Under Control,Cases reported from PHC Kuppur and one case
+2022,49,Kerala,Alappuzha,Acute Diarrhoeal Disease,161,00,2022-12-02,2022-12-13,Under Surveillance,Cases reported from Alappuzha Municipality
+2022,49,Kerala,Malappuram,Food Poisoning,16,00,2022-10-29,2022-12-09,Under Surveillance,"Cases reported from Village Chelembra, SC"
+2022,49,Kerala,Malappuram,Food Poisoning,70,00,2022-10-29,2022-12-09,Under Surveillance,"Cases reported from Village Vengara, SC"
+2022,49,Kerala,Malappuram,Measles,30,00,2022-11-13,2022-12-09,Under Surveillance,"Cases reported from Village Pookkottur, SC"
+2022,49,Kerala,Malappuram,Measles,28,00,2022-11-14,2022-12-09,Under Surveillance,Cases reported from SC Main Centre
+2022,49,Kerala,Malappuram,Cutaneous Leishmaniasis,02,00,2022-11-18,2022-12-07,Under Surveillance,"Cases reported from SC Kalkkulam, CHC"
+2022,49,Kerala,Palakkad,Food Poisoning,13,00,2022-12-07,2022-12-10,Under Control,"Cases reported from Village Vadakarapathy,"
+2022,49,Kerala,Thrissur,Acute Diarrhoeal Disease,66,00,2022-11-24,2022-12-10,Under Surveillance,"Cases reported from CHC Ollur, Thrissur"
+2022,49,Maharashtra,Amravati,Acute Diarrhoeal Disease,61,00,2022-12-06,2022-12-07,Under Control,"Cases presented to Jivanpura (urban Area),"
+2022,49,Tamil Nadu,Virudhunagar,Fever,12,00,2022-11-30,2022-12-07,Under Control,Cases reported with fever with
+2022,49,Chhattisgarh,Durg,Acute Diarrhoeal Disease,194,00,,,Under Control,"Cases reported from UPHC Baikunthdham with vomiting,"
+2022,49,Dadra and Nagar Haveli,Dadra And Nagar Haveli,Acute Diarrhoeal Disease,10,00,,,Under Control,"Cases with vomiting, pain abdomen and loose motions were"
+2022,49,Maharashtra,Kolhapur,Dengue,32,00,,,Under Control,Cases with fever and bodyache were reported from Block
+2022,49,Maharashtra,Latur,Fever,19,00,2022-11-30,,Under Control,"Cases reported from Vaishali Nagar, in Latur Block area, Sub"
+2022,49,Uttar Pradesh,Kannauj,Diphtheria,10,00,2022-09-15,,Under Control,"Cases reported from village- Mayapurwa, SD-Chhibramau,"
+2022,49,Uttar Pradesh,Kannauj,Measles,11,00,2022-10-12,,Under Control,"Cases reported from village- Dunduwa Buzurg, Block Talgram,"
+2022,18,Andhra Pradesh,Krishna,Acute Diarrhoeal Disease,30,00,,2022-05-03,Completed,"Cases reported from Village Balliparru, SC"
+2022,18,Gujarat,Sabarkantha,Dengue,04,03,,2022-05-02,Completed,Cases reported from Village -Rajendra Nagar
+2022,18,Jammu & Kashmir,Jammu,Chickenpox,08,00,,2022-05-05,Completed,"Cases reported from Block Dansal, Sub Center"
+2022,18,Jharkhand,Dhanbad,Measles,08,00,2022-05-07,2022-05-07,Under Control,"Cases reported from Govindadih Alias Bhosri,"
+2022,18,Karnataka,Chikkamagalu ru,Food Poisoning,51,00,2022-05-06,2022-05-07,Under Control,"Cases reported from Village Settihalli,"
+2022,18,Karnataka,Hassan,Acute Diarrhoeal Disease,40,00,2022-04-26,2022-05-05,Completed,"Cases reported from Taluk Donghatta, District"
+2022,18,Karnataka,Shivamogga,Acute Diarrhoeal Disease,85,00,2022-05-07,2022-05-07,Under Control,"Cases reported from Village Gejjenahalli,"
+2022,18,Kerala,Alappuzha,Food Poisoning,66,00,2022-04-29,2022-05-05,Under Surveillance,"Cases reported from SC Kuttamperur, PHC"
+2022,18,Kerala,Thiruvanantha puram,Acute Diarrhoeal Disease,10,00,2022-05-04,2022-05-09,Under Control,"Cases reported from SC Kanyakulangara, FHC"
+2022,18,Kerala,Wayanad,Food Poisoning,13,00,2022-05-03,2022-05-05,Under Surveillance,"Cases reported from Porunnanure, CHC"
+2022,18,Kerala,Wayanad,Food Poisoning,16,00,2022-05-02,2022-05-03,Under Surveillance,"Cases reported from Village Kaniyambatta, SC"
+2022,18,Madhya Pradesh,Dewas,Food Poisoning,300,00,2022-05-02,2022-05-02,Completed,"Cases reported from Village Gurdiya, Block"
+2022,18,Madhya Pradesh,Mandsaur,Acute Diarrhoeal Disease,254,00,2022-05-07,2022-05-08,Completed,Cases reported from Village Neemthur Block-
+2022,18,Odisha,Jajpur,Food Poisoning,18,00,2022-05-02,2022-05-05,Completed,Cases reported from Village Jhatipada Block
+2022,18,Odisha,Nabarangpur,Food Poisoning,18,00,2022-05-05,2022-05-06,Completed,"Cases reported from Village Cheliabeda, Block"
+2022,18,Punjab,S.A.S Nagar,Acute Diarrhoeal Disease,113,00,2022-04-25,2022-05-02,Completed,"Cases reported from Village Gazipur, Block"
+2022,18,Tamil Nadu,Pudukkottai,Food Poisoning,41,00,2022-05-05,2022-05-09,Under Control,"Cases reported from Village Kothadivayal, HSC"
+2022,18,Tamil Nadu,Pudukkottai,Food Poisoning,48,00,2022-05-05,2022-05-05,Completed,"Cases reported from Aranthangi, Village –"
+2022,18,Tamil Nadu,Thanjavur,Chickenpox,05,00,2022-05-03,2022-05-04,Under Control,"Cases reported from Village Ward No-4, HSC"
+2022,18,Tamil Nadu,Thanjavur,Chickenpox,08,00,2022-05-03,2022-05-04,Completed,Cases were reported from Village –
+2022,18,Tamil Nadu,Thiruvannama lai,Food Poisoning,18,00,2022-05-03,2022-05-04,Completed,Cases were reported from Village –
+2022,18,Tamil Nadu,Thiruvannama lai,Food Poisoning,18,00,2022-05-03,2022-05-04,Under Surveillance,"Cases reported from Village Malayampattu, HSC"
+2022,18,Tamil Nadu,Vellore,Acute Diarrhoeal Disease,15,00,2022-05-07,2022-05-07,Under Surveillance,"Cases reported from Village VIT Men’s Hostel,"
+2022,18,Uttarakhand,Almora,Measles,08,00,2022-05-02,2022-05-08,Under Surveillance,"Cases reported from Village Sakmyariu, PO"
+2022,18,Uttarakhand,Almora,Measles,08,00,2022-05-02,2022-05-03,Completed,"Cases reported from Village Saknyari, PO"
+2022,18,Uttar Pradesh,Fatehpur,Chickenpox,03,00,2022-05-06,2022-05-06,Completed,"Cases reported from Village Janikpur, District"
+2022,18,West Bengal,Paschim Medinipur,Food Poisoning,253,00,2022-05-02,2022-05-02,Under Surveillance,"Cases reported from Village/PO Kiyamacha,"
+2022,18,West Bengal,South 24 Parganas,Food Poisoning,195,00,2022-05-05,2022-05-10,Under Surveillance,Cases reported from Village Shyamnagar
+2022,18,Jharkhand,East Singhbhum,Malaria,37,01,,,Completed,"Cases reported from Village- Hathnabera, Sub Center-"
+2022,18,Kerala,Kottayam,Food Poisoning,13,00,,,Under Surveillance,Under Surveillance
+2022,18,Punjab,Kapurthala,Acute Diarrhoeal Disease,11,00,,,Completed,Cases were reported from Village Satnampura (Urban
+2022,20,Assam,Nalbari,Chickenpox,00,,,2022-05-17,Under Control,Frequent changes of bedding and personal
+2022,11,Karnataka,Haveri,Acute Diarrhoeal Disease,25,00,,2022-03-18,Under Control,"Cases reported from Village-Konnur, PHC/"
+2022,11,Karnataka,Haveri,Acute Diarrhoeal Disease,36,00,,2022-03-19,Under Surveillance,Under Surveillance
+2022,11,Kerala,Idukki,Chickenpox,17,00,,2022-03-15,Under Control,"Cases reported from Village- Peerumedu, HSC-"
+2022,11,Kerala,Ernakulam,Acute Diarrhoeal Disease,16,00,2022-03-11,2022-03-22,Under Surveillance,"Cases reported from Village & PHC-Payipra,"
+2022,11,Maharashtra,Akola,Chickenpox,05,00,2022-03-15,2022-03-17,Under Surveillance,"Cases reported from Village- Kinkhed Karodi,"
+2022,11,Maharashtra,Akola,Chikungunya,09,00,2022-03-12,2022-03-17,Under Surveillance,"Cases reported from Village- Barshitakli, SC-"
+2022,11,Odisha,Koraput,Acute Diarrhoeal Disease,41,00,2022-03-22,2022-03-22,Under Control,Cases reported from Village- Doraguda
+2022,11,Tamil Nadu,Krishnagiri,Food Poisoning,07,00,2022-03-18,2022-03-21,Under Control,"Cases reported from Village- Mettusulagarai,"
+2022,11,Tamil Nadu,Krishnagiri,Food Poisoning,06,00,2022-03-19,2022-03-21,Under Surveillance,Cases reported from Village- Ramamirtham
+2022,11,Tamil Nadu,Thanjavur,Rickettsial Scrub Typhus,35,00,2022-03-16,2022-03-18,Under Surveillance,"Cases reported from Village- Sathangudi, HSC-"
+2022,11,Tamil Nadu,Ranipet,Chickenpox,07,00,2022-03-17,2022-03-18,Under Control,"Cases reported from Village- Nandhimangalam,"
+2022,11,Telangana,Mahabubabad,Food Poisoning,56,00,2022-03-15,2022-03-16,Under Control,Cases reported from TS & MRS School &
+2022,11,Uttar Pradesh,Pratapgarh,Food Poisoning,49,00,2022-03-14,2022-03-16,Under Surveillance,"Cases reported from Village- Bibiyakaranpur,"
+2022,43,Arunachal Pradesh,Lohit,Acute Diarrhoeal Disease,116,00,2022-10-25,2022-10-25,Under Control,"Cases reported from VKV School, Tafragam,"
+2022,43,Jharkhand,Dumka,Dengue,03,00,2022-10-22,2022-10-28,Under Control,Case reported from PHC Rasikpur with
+2022,43,Karnataka,Belagavi,Cholera,328,01,2022-10-25,2022-10-26,Under Control,"Cases reported from Village Mudenur,"
+2022,43,Karnataka,Mysuru,Acute Diarrhoeal Disease,15,00,2022-10-26,2022-10-28,Under Control,"Cases reported from Village Bandipalya,"
+2022,43,Karnataka,Yadgiri,Acute Diarrhoeal Disease,40,01,2022-10-21,2022-10-25,Under Control,"Cases reported from Village Hotpeth,"
+2022,43,Kerala,Kollam,Dengue,05,01,2022-09-22,2022-10-29,Under Surveillance,"Cases reported from Palathara, Eravipuram,"
+2022,43,Kerala,Thrissur,Food Poisoning,20,00,2022-10-28,2022-11-02,Under Surveillance,"Cases reported from CHC Vilvattom, Thrissur"
+2022,43,Tamil Nadu,Kallakurichi,Chickenpox,15,00,2022-10-20,2022-10-28,Under Control,"Cases reported from Village Lalapetai, HSC La"
+2022,43,Telangana,Jangoan,Acute Diarrhoeal Disease,13,00,2022-10-28,2022-10-28,Under Control,Cases reported from Village Devaruppula
+2022,43,Telangana,Medak,Acute Diarrhoeal Disease,25,00,2022-10-25,2022-10-27,Under Control,"Cases reported from Village Pedda Shivanoor,"
+2022,43,Andhra Pradesh,Kurnool,Acute Diarrhoeal Disease,05,00,,,Under Control,"Cases reported from Polakal Village, PHC Polakal, C"
+2022,43,Chhattisgarh,Raigarh,Acute Diarrhoeal Disease,18,00,,,Under Control,"Cases reported from village-Telicoat, PHC-Turekela,"
+2022,43,Karnataka,Vijayapura,Chikungunya,20,00,,,Under Control,"Cases reported from Village Araladinni, PHC/CHC"
+2022,43,Kerala,Ernakulam,Chickenpox,12,00,,,Under Surveillance,Under Surveillance
+2022,43,Kerala,Kollam,Dengue,14,01,2022-10-04,,Under Surveillance,"Cases reported from Thrikkadavoor, Sakthikulangara,"
+2022,43,Kerala,Thituvanantha puram,Viral Hepatitis-A,03,00,2022-10-09,,Under Control,"Cases reported from CHC Kanyakulangara, FHC"
+2022,43,Tamil Nadu,Nagapattinam,Food Poisoning,30,00,2022-10-12,,Under Control,Cases reported from Government Nurse Training
+2022,1,Jharkhand,Godda,Measles,09,00,,2022-01-09,Under Surveillance,Under Surveillance
+2022,1,Meghalaya,East Jaintia Hills,Acute Diarrhoeal Disease,160,00,,2022-01-02,Under Surveillance,Under Surveillance
+2022,14,Karnataka,Dakshina Kannada,Acute Diarrhoeal Disease,12,00,,2022-04-03,Under Control,"Cases reported from Taluk Mangalore, District"
+2022,14,Jharkhand,Godda,Chickenpox,05,00,,2022-04-14,Under Surveillance,Under Surveillance
+2022,14,Meghalaya,South West Garo Hills,Chickenpox,32,00,,2022-04-18,Under Control,"Cases reported from PHC Mellim, District South"
+2022,14,Odisha,Angul,Food Poisoning,18,00,,2022-04-09,Under Control,"Cases reported from village Patharkhumpa, SC"
+2022,14,Telangana,Hyderabad,Acute Diarrhoeal Disease,95,00,2022-04-08,2022-04-07,Under Control,"Cases reported from Vaddera Basthi, Madhapur,"
+2022,14,West Bengal,Hooghly,Cholera,50,00,2022-04-06,2022-04-07,Under Surveillance,"Cases reported from Village Jakri, GP Rammohan"
+2022,14,Haryana,Nuh,Measles,09,00,,,Under Surveillance,Under Surveillance
+2022,14,Karnataka,Chikkaballapura,Chickenpox,17,00,,,Under Control,"Cases reported from Taluk Begepalli, District"
+2022,19,Arunachal Pradesh,West Siang,Food Poisoning,03,00,2022-05-09,2022-05-13,Under Control,"Cases reported from Karpu Kendra Vidyalaya,"
+2022,19,Assam,Nagaon,Leptospirosis,02,00,2022-05-07,2022-05-09,Under Control,"Cases reported from Village/HWC Soru Radhaati,"
+2022,19,Bihar,Supaul,Food Poisoning,23,00,2022-05-10,2022-05-14,Under Control,"Cases reported from village Rajwara panchayat,"
+2022,19,Chhattisgarh,Gariyaband,Acute Diarrhoeal Disease,33,00,2022-05-13,2022-05-14,Under Control,Cases reported from Village Gariba Sub center-
+2022,19,Chhattisgarh,Janjgir Champa,Acute Diarrhoeal Disease,57,00,2022-05-07,2022-05-10,Under Control,Cases reported from Village Salkhan PHC-
+2022,19,Gujarat,Navsari,Acute Diarrhoeal Disease,47,00,2022-05-15,2022-05-15,Under Control,"Cases reported from Village Devsar, Mandir"
+2022,19,Gujarat,Surendranagar,Viral Hepatitis-A,46,00,2022-05-10,2022-05-11,Under Control,"Cases reported from Subcenter : Bhathan, PHC :"
+2022,19,Haryana,Panipat,Measles,03,00,2022-05-14,2022-05-17,Under Control,"Cases reported from Village Rajasthani Colony,"
+2022,19,Haryana,Palwal,Measles,07,00,2022-05-10,2022-05-12,Under Surveillance,"Cases reported from Village Asawta, Karna,"
+2022,19,Jammu & Kashmir,Anantnag,Chickenpox,10,00,2022-05-13,2022-05-14,Under Control,Cases reported from village Lehan Dajani Sub
+2022,19,Jammu & Kashmir,Anantnag,Viral Hepatitis-A,26,00,2022-05-13,2022-05-14,Under Control,Cases reported from village LehanDajani Sub
+2022,19,Jammu & Kashmir,Badgam,Jaundice,12,00,2022-05-13,2022-05-13,Under Control,Cases reported from Village Khaipora HWC
+2022,19,Jharkhand,Dhumka,Chickenpox,28,00,2022-05-11,2022-05-11,Under Control,"Cases reported from PHC Kharu Kadma, Block"
+2022,19,Karnataka,Hassan,Acute Diarrhoeal Disease,20,00,2022-05-09,2022-05-11,Under Control,"Cases reported from Taluk Holenarsipur, District"
+2022,19,Karnataka,Kalaburgai,Cholera,144,00,2022-05-07,2022-05-09,Under Control,"Cases reported from Taluk Chittapur, District"
+2022,19,Karnataka,Tumkur,Acute Diarrhoeal Disease,13,00,2022-05-13,2022-05-20,Under Control,"Cases reported from Taluk C N Halli, District"
+2022,19,Kerala,Ernakulam,Acute Diarrhoeal Disease,65,00,2022-05-09,2022-05-18,Under Surveillance,"Cases reported from Village Njarakkal, SC TH"
+2022,19,Kerala,Kozhikode,Acute Diarrhoeal Disease,100,00,2022-05-08,2022-05-11,Under Surveillance,Cases reported from Block Ulliyeri Affected ward
+2022,19,Kerala,Malappuram,Viral Hepatitis-A,20,00,2022-04-14,2022-05-09,Under Surveillance,"Cases reported from SC Anamagad, PHC"
+2022,19,Kerala,Palakkad,Norovirus,21,00,2022-05-09,2022-05-16,Under Surveillance,"Cases reported from CHC Koduvayur, District"
+2022,19,Kerala,Wayanad,Food Poisoning,47,00,2022-05-08,2022-05-12,Under Surveillance,"Cases reported from Village/PHC Padinjarathara,"
+2022,19,Kerala,Thiruvanantha puram,Food Poisoning,04,00,2022-05-06,2022-05-10,Under Control,"Cases reported from Village/CHC/Block Kallara,"
+2022,19,Madhya Pradesh,Datia,Chickenpox,06,00,2022-05-09,2022-05-10,Under Control,Cases reported from Village Sadwara Subcentre
+2022,19,Madhya Pradesh,Morena,Acute Diarrhoeal Disease,15,00,2022-05-13,2022-05-14,Under Control,Cases reported from Village- Hauapura Block
+2022,19,Maharashtra,Jalgaon,Dengue,09,01,2022-05-06,2022-05-11,Under Control,"Cases reported from Village Choargon, Subcentre"
+2022,19,Maharashtra,Nashik,Chikungunya,06,00,2022-05-09,2022-05-10,Under Control,"Cases reported from Palsan, PHC Surgana. Cases"
+2022,19,Odisha,Ganjam,Acute Diarrhoeal Disease,22,00,2022-05-10,2022-05-16,Under Control,"Cases reported from Village Nakateri, SC/GP"
+2022,19,Punjab,Jalandhar,Chickenpox,16,00,2022-05-10,2022-05-13,Under Control,"Cases reported from Village Gadaipur, PHC"
+2022,19,Punjab,S.A.S Nagar,Acute Diarrhoeal Disease,18,00,2022-05-11,2022-05-12,Under Control,Cases reported from Village Barouli PHC
+2022,19,Rajasthan,Bikaner,Acute Diarrhoeal Disease,27,00,2022-05-12,2022-05-13,Under Control,"Cases reported from Village Baderan, SC"
+2022,19,Tamil Nadu,Krishnagiri,Dengue/Rickettsial Scrub Typhus,12,00,2022-05-15,2022-05-16,Under Control,"Cases reported from Village Kodakarai, PHC"
+2022,19,Tamil Nadu,Tiruchirappalli,Food Poisoning,12,00,2022-05-09,2022-05-16,Under Control,Cases reported from Village JJ College
+2022,19,Tamil Nadu,Thoothukudi,Viral Hepatitis-A,05,00,2022-05-11,2022-05-15,Under Control,"Cases reported from Village MK Street, Jayalani"
+2022,19,Tamil Nadu,Vellore,Acute Diarrhoeal Disease,15,00,2022-05-06,2022-05-11,Under Control,"Cases reported from Village VIT Men’s hostel,"
+2022,19,Uttar Pradesh,Lucknow,Chickenpox,06,00,2022-05-12,2022-05-13,Under Control,"Cases reported from Village, PHC Nigoha.,"
+2022,19,West Bengal,Jalpaiguri,Dengue,272,00,2022-05-08,2022-05-08,Under Surveillance,"Cases reported from Village Church Line, BDR"
+2022,19,West Bengal,Paschim Medinipur,Viral Hepatitis-A,10,00,2022-05-06,2022-05-06,Under Surveillance,"Cases reported from Village Bansbandi, GP"
+2022,19,West Bengal,South24 Parganas,Cholera,60,00,2022-05-12,2022-05-13,Under Surveillance,"Cases reported from Village Kamra (Das para),"
+2022,19,Haryana,Yamuna Nagar,Food Poisoning,20,00,,,Under Control,Cases reported from Village Azad Nagar Area Gali No 1 and
+2022,19,Jammu & Kashmir,Baramulla,Chickenpox,32,0,,,Under Control,"Cases reported from Village Chadersera SDH Kreeri,"
+2022,19,Jammu & Kashmir,Baramulla,Chickenpox,81,0,,,Under Control,Cases reported from Village Gogaldara sub center Chandil
+2022,19,Jammu & Kashmir,Kupwara,H1N1,10,0,,,Under Control,"Cases reported from Village Tanzoo Mohallah , Block"
+2022,19,Jharkhand,Gumla,Chickenpox,35,0,,,Under Control,"Cases reported from Village Atakhora Block Verno ,"
+2022,19,Jharkhand,Saraikela Kharsawan,Chickenpox,06,00,2022-05-04,,Under Surveillance,"Cases reported from Village Bhurkunda, CHC Kuchai,"
+2022,19,Karnataka,Shivamogga,Kyasanur Forest Disease,04,01,2022-05-03,,Under Control,"Cases reported from Village Gejjenahalli, PHC Harnahalli."
+2022,19,Karnataka,Tumakuru,Rabies,01,01,2022-05-04,,Under Control,"Case reported from Village Hosapatna, PHC"
+2022,19,Karnataka,Tumkur,Chickenpox,19,00,2022-04-28,,Under Control,Cases reported from Taluk/District Tumkur. Cases
+2022,19,Maharashtra,Sindhudurg (Kudal),Malaria,05,00,2022-05-04,,Under Surveillance,"Cases reported from Village/SC Degave, PHC Morgaon,"
+2022,19,Uttarakhand,Nainital,Measles,08,02,2022-04-24,,Under Control,"Cases reported from Village Gafur Basti, Haldwani, District"
+2022,13,Jharkhand,Sahibganj,Measles,63,00,,2022-03-29,Under Control,"Cases reported from Village- Ghatyari, Masania,"
+2022,13,Jharkhand,Godda,Measles,02,00,,2022-03-30,Under Control,"Case reported from Village- Ghatdharampur, SC-"
+2022,13,Kerala,Ernakulam,Acute Diarrhoeal Disease,21,00,,2022-04-06,Under Surveillance,Under Surveillance
+2022,13,Kerala,Thrissur,Acute Diarrhoeal Disease,7,00,2022-03-30,2022-04-04,Under Surveillance,"Cases reported from PHC Vallathol Nagar,"
+2022,13,Kerala,Kollam,Food Poisoning,18,00,2022-03-28,2022-04-01,Under Surveillance,"Cases reported from Kundara, Perumon FHC,"
+2022,13,Kerala,Thiruvanantha puram,Dengue,08,00,2022-03-16,2022-04-05,Under Surveillance,Cases reported from FHC Pangappara/ FWC
+2022,13,Kerala,Idukki,Food Poisoning,12,00,2022-03-28,2022-04-02,Under Control,"Cases reported from Block-Muttom, PHC-"
+2022,13,Karnataka,Davanagere,Acute Diarrhoeal Disease,21,00,2022-03-27,2022-03-28,Under Control,"Cases reported from Village- Kalledevarapura,"
+2022,13,Karnataka,Koppal,Food Poisoning,50,00,2022-03-29,2022-03-30,Under Control,"Cases reported from Village- Hulegudda, PHC &"
+2022,13,Maharashtra,Akola,Chikungunya,03,00,2022-03-29,2022-03-30,Under Surveillance,"Cases reported from Village-Sagad, SC-Nimbha,"
+2022,13,Odisha,Koraput,Acute Diarrhoeal Disease,09,01,2022-03-04,2022-04-04,******,"Cases reported from Village- Banamaliput, SC-"
+2022,13,Odisha,Ganjam,Acute Diarrhoeal Disease,83,00,2022-04-05,2022-04-07,Under Control,"Cases reported from Village- Bakharakota, SC-"
+2022,13,Odisha,Ganjam,Acute Diarrhoeal Disease,69,00,2022-04-03,2022-04-04,Under Control,"Cases reported from Village & SC- Karatali, GP-"
+2022,13,Odisha,Koraput,Acute Diarrhoeal Disease,08,00,2022-03-28,2022-03-29,Under Control,"Cases were reported from Village- K. Podapadar,"
+2022,13,Punjab,Nawanshahr,Viral Hepatitis-A,207,0,2022-03-28,2022-03-28,Under Surveillance,"Cases were reported from urban Nawanshehr,"
+2022,13,Punjab,Rupnagar,Viral Hepatitis-A,35,0,2022-04-01,2022-04-01,Under Surveillance,"Cases reported from Urban area, Anandpur"
+2022,13,Rajasthan,Sri Ganganagar,Jaundice,23,01,2022-03-25,2022-03-29,Under Surveillance,"Cases reported from ward-3,4,6,13, PHC-"
+2022,13,Tamil Nadu,Pudukkottai,Dengue,15,00,2022-03-30,2022-03-30,Under Control,"Cases reported from Village- Valavampatti, HSC"
+2022,13,Tamil Nadu,Krishnagiri,Food Poisoning,18,00,2022-03-31,2022-04-01,Under Control,"Cases reported from Village- Puthupatti,"
+2022,13,Tamil Nadu,Tiruchirappalli,Chickenpox,24,00,2022-03-28,2022-04-04,Under Surveillance,Cases reported from Village- Andhanallur 4th
+2022,13,Telangana,Jagtial,Food Poisoning,25,00,2022-04-02,2022-04-03,Under Control,Cases reported from Mahatma Jyotibaphule Girls
+2022,13,Uttarakhand,Haridwar,Food Poisoning,89,00,2022-04-03,2022-04-04,Under Control,"Cases reported from Kangdi Shyampur, Gajiwali,"
+2022,50,Gujarat,Anand,Acute Diarrhoeal Disease,25,0,2022-12-17,2022-12-17,Under Control,"Cases reported from primary school Jol, PHC"
+2022,50,Karnataka,Bagalakote,Chickenpox,12,00,2022-12-16,2022-12-17,Under Surveillance,Under Surveillance
+2022,50,Karnataka,Dakshina Kannada,H3N2,48,00,2022-12-12,2022-12-17,Under Surveillance,"Cases reported from Village Balepuni,"
+2022,50,Karnataka,Shivamogga,Measles,12,00,2022-12-12,2022-12-16,Under Control,"Cases reported from Village Haramaghatta,"
+2022,50,Kerala,Ernakulam,Food Poisoning,31,00,2022-12-11,2022-12-12,Under Control,"Cases reported from Village Kadavanthra,"
+2022,50,Kerala,Kannur,Food Poisoning,179,00,2022-12-10,2022-12-13,Under Surveillance,"Cases reported from CHC Pappinissery, PHC"
+2022,50,Kerala,Malappuram,Viral Hepatitis-A,49,00,2022-11-11,2022-12-19,Under Surveillance,Cases reported from Tirurangadi Municipal
+2022,50,Maharashtra,Nanded,Acute Diarrhoeal Disease,121,0,2022-12-15,2022-12-15,Under Control,"Cases reported from PO-Shimpala, Taluka-"
+2022,50,Telangana,Nirmal,Food Poisoning,16,00,2022-12-15,2022-12-16,Under Control,"Cases reported from ZPHS (Girls) Khanapur,"
+2022,50,Karnataka,Chikkaballapura,Rabies,04,01,,,Under Surveillance,Under Surveillance
+2022,50,Kerala,Palakkad,Food Poisoning,13,00,,,Under Surveillance,Under Surveillance
+2022,45,Bihar,Muzaffarpur,Dengue,02,00,2022-11-03,2022-11-08,Under Control,"Cases reported from CHC Motipur, District"
+2022,45,Gujarat,Bharuch,Food Poisoning,343,00,2022-11-13,2022-11-13,Under Control,"Cases reported from Village Chanchvel,"
+2022,45,Karnataka,Davangere,Food Poisoning,60,00,2022-11-07,2022-11-07,Under Control,"Cases reported from Belagutti, Nyamathi CHC,"
+2022,45,Karnataka,Davangere,Acute Diarrhoeal Disease,63,00,2022-11-07,2022-11-07,Under Surveillance,"Cases reported from Village Arundi, PHC/CHC"
+2022,45,Karnataka,Kodagu,Diphtheria,01,01,2022-11-03,2022-11-07,Under Control,"Case reported from Village Chonakere, Napoklu"
+2022,45,Karnataka,Koppal,Cholera,41,00,2022-11-05,2022-11-08,Under Surveillance,Cases reported from Village Vijaynagar Colony
+2022,45,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,13,00,2022-11-05,2022-11-07,Under Surveillance,"Cases reported from Village Motakpalli,"
+2022,45,Kerala,Ernakulam,Food Poisoning,21,00,2022-11-09,2022-11-16,Under Control,"Cases reported from Pampakuda,"
+2022,45,Kerala,Idukki,Food Poisoning,167,00,2022-11-06,2022-11-07,Under Control,"Cases reported from Kulamavu, Javahar"
+2022,45,Kerala,Kottayam,Food Poisoning,22,00,2022-11-06,2022-11-14,Under Surveillance,"Cases reported from BPHC Athirampuzha, PHC"
+2022,45,Kerala,Kottayam,Food Poisoning (Norovirus),37,00,2022-11-09,2022-11-14,Under Surveillance,"Cases reported from Ettumanoor, KMCHC"
+2022,45,Kerala,Kottayam,Food Poisoning,20,00,2022-11-04,2022-11-14,Under Surveillance,"Cases reported from BPHC Panachikkadu, FHC"
+2022,45,Kerala,Kollam,Zika Virus Disease,01,00,2022-11-08,2022-11-11,Under Surveillance,"Case reported from Thrikkadavoor,"
+2022,45,Kerala,Palakkad,Acute Diarrhoeal Disease,21,00,2022-11-13,2022-11-16,Under Control,"Cases reported from Kongad, Mundur,"
+2022,45,Maharashtra,Bhandara,Rickettsial Scrub Typhus,08,01,2022-11-06,2022-11-10,Under Control,Cases reported from Murmadi Tup Health
+2022,45,Tamil Nadu,Thanjavur,Allergic Conjunctivitis,22,00,2022-11-10,2022-11-10,Under Control,"Cases reported from Village Pudupatti, St."
+2022,45,Tamil Nadu,Thanjavur,Acute Diarrhoeal Disease,15,00,2022-11-09,2022-11-09,Under Control,"Cases reported from Ward 37 and 38, Sub"
+2022,45,Assam,Baksa,Rabies,01,01,,,Under Control,"Case presented with Village Darrang a Mela,"
+2022,45,Kerala,Malappuram,Measles,21,00,,,Under Surveillance,Under Surveillance
+2022,45,Uttarakhand,Dehradun,Chikungunya,423,00,,,Under Control,Cases reported from various sectors of Dehradun
+2022,24,Assam,Jorhat,Fever of Unknown Origin (PUO),25,0,2022-06-15,2022-06-16,Under Control,"Cases reported from Kakojan BPHC, Subcentre-"
+2022,24,Chhattisgarh,Balod,Acute Diarrhoeal Disease,8,1,2022-06-15,2022-06-15,Under Control,Cases reported from Village and PHC Suregaon.
+2022,24,Himachal Pradesh,Solan,Dengue,34,00,2022-06-10,2022-06-18,Under Control,Cases reported from MC Parwanoo and Taksal
+2022,24,Jammu & Kashmir,Ganderbal,Chickenpox,13,0,2022-06-12,2022-06-13,Under Control,Cases reported from Bal Ashram School Block
+2022,24,Jammu & Kashmir,Jammu,Measles,8,0,2022-06-17,2022-06-17,Under Control,Cases reported from Bal Gran (Orphanage)
+2022,24,Jharkhand,East Singhbhum,Acute Diarrhoeal Disease,21,1,2022-06-11,2022-06-13,Under Control,"Cases reported from Village Danga, Subcentre"
+2022,24,Jharkhand,West Singhbhum,Measles,5,0,2022-06-16,2022-06-16,Under Control,"Cases reported from Village Bhamarpani,"
+2022,24,Karnataka,Chikkamagalu ru,Acute Diarrhoeal Disease,37,00,2022-06-11,2022-06-13,Under Control,"Cases reported from Taluk Chikkamagaluru,"
+2022,24,Karnataka,Shivamogga,Acute Diarrhoeal Disease,45,00,2022-06-13,2022-06-14,Under Control,"Cases reported from Taluk Bhadravathi, District"
+2022,24,Karnataka,Kolar,Acute Diarrhoeal Disease,13,00,2022-06-14,2022-06-14,Under Control,"Cases reported from Taluk Mulbagal, District"
+2022,24,Karnataka,Dakshina Kannada,Acute Diarrhoeal Disease,18,00,2022-06-13,2022-06-14,Under Control,"Cases reported from Taluk Mangalore, District"
+2022,24,Karnataka,Mandya,Acute Diarrhoeal Disease,14,00,2022-06-12,2022-06-15,Under Control,"Cases reported from Taluk Maddur, District"
+2022,24,Karnataka,Vijayapura,Chikungunya,16,00,2022-06-12,2022-06-15,Under Control,"Cases reported from Taluk Vijayapura, District"
+2022,24,Karnataka,Chikkaballapu ra,Dengue,28,01,2022-06-08,2022-06-17,Under Control,"Cases reported from Taluk Chikkaballapura,"
+2022,24,Madhya Pradesh,Rewa,Acute Diarrhoeal Disease,20,1,2022-06-12,2022-06-13,Under Control,"Cases reported from Village Mado, PHC-"
+2022,24,Maharashtra,Gondia,Malaria,47,1,2022-06-13,2022-06-15,Under Control,"Cases reported from Chota Gondia, UPHC"
+2022,24,Maharashtra,Nagpur,Acute Diarrhoeal Disease,47,00,2022-06-15,2022-06-16,Under Control,"Cases reported from Katol Block, PHC-Mandhal,"
+2022,24,Punjab,Patiala,Acute Diarrhoeal Disease,283,0,2022-06-15,2022-06-17,Under Control,Cases reported from Village Jhill and Shahid
+2022,24,Tamil Nadu,Thanjavur,Chickenpox,08,00,2022-06-18,2022-06-18,Under Surveillance,Cases reported from Village
+2022,24,Uttar Pradesh,Kaushambi,Acute Diarrhoeal Disease,8,2,2022-06-16,2022-06-17,Under Control,"Cases reported from Urban area- NATO Ka Dera,"
+2022,24,Uttar Pradesh,Lucknow,Fever of Unknown Origin (PUO),19,0,2022-06-18,2022-06-18,Under Control,"Cases reported from Khadra-urban area,"
+2022,24,Uttar Pradesh,Sitapur,Food Poisoning,39,0,2022-05-03,2022-06-14,Under Control,Cases reported from Manwa village of Block
+2022,24,Gujarat,Sabarkantha,Viral Hepatitis-A,9,0,,,Under Control,"Cases reported from Village Nadari, PHC Therasana,"
+2022,24,Maharashtra,Washim,Measles & Rubella,30,0,,,Under Control,Cases reported from village Sudi PHC Medsi Tq Malegaon.
+2022,15,Jharkhand,Godda,Measles,14,00,,2022-04-12,Under Surveillance,Under Surveillance
+2022,15,Karnataka,Tumkuru,Food Poisoning,19,00,,2022-04-12,Under Surveillance,Under Surveillance
+2022,15,Odisha,Ganjam,Acute Diarrhoeal Disease,32,00,,2022-04-12,Under Surveillance,Under Surveillance
+2022,15,Odisha,Ganjam,Acute Diarrhoeal Disease,39,00,2022-04-08,2022-04-12,Under Surveillance,"Cases reported from Village Badulla, SC"
+2022,15,Tamil Nadu,Kancheepuram,Food Poisoning,15,00,2022-04-16,2022-04-18,Under Control,Cases reported from Village Motherson
+2022,15,Tamil Nadu,Kallakurichi,Acute Diarrhoeal Disease,14,00,2022-04-17,2022-04-18,Under Surveillance,"Cases reported from Village Nedumudaiyan,"
+2022,15,Uttar Pradesh,Lucknow,Chickenpox,10,00,2022-04-12,2022-04-13,Under Surveillance,"Cases reported from Village Sahiyagojhi, PHC"
+2022,15,West Bengal,Paschim Medinipur,Acute Diarrhoeal Disease,105,00,2022-04-12,2022-04-13,Under Control,Cases reported from Village Ramberia
+2022,15,West Bengal,South Parganas,Food Poisoning,160,00,2022-04-16,2022-04-17,Under Surveillance,Cases reported from Rajpur Sonarpur
+2022,15,West Bengal,North 24 Parganas,Acute Diarrhoeal Disease,132,00,2022-04-17,2022-04-19,Under Surveillance,"Cases reported from Badartala, Nagarthuba, W-"
+2022,15,Kerala,Palakkad,Dengue,18,00,,,Under Surveillance,Under Surveillance
+2022,15,Karnataka,Chamarajanag ara,Chikungunya,30,00,,,Under Surveillance,Under Surveillance
+2022,15,Karnataka,Bellary,Chikungunya,11,00,2022-04-06,,Under Surveillance,"Cases reported from Village Sirdaragodda, PHC/CHC"
+2022,9,Gujarat,Kheda,Acute Flaccid Paralysis,02,00,,2022-02-28,Under Surveillance,Under Surveillance
+2022,9,Gujarat,Mahisagar,Acute Flaccid Paralysis,02,00,,2022-02-25,Under Surveillance,Under Surveillance
+2022,9,Gujarat,Mahesana,Food Poisoning,1268,00,,2022-03-05,Under Surveillance,Under Surveillance
+2022,9,Jharkhand,West Singhbhum,Food Poisoning,09,00,2022-03-03,2022-03-04,Under Surveillance,Cases reported from Kasturba Ghandhi Balika
+2022,9,Kerala,Ernakulam,Acute Diarrhoeal Disease,21,00,2022-02-24,2022-03-07,Under Surveillance,"Cases reported from Malippuram, PHC"
+2022,9,Karnataka,Tumakuru,Acute Diarrhoeal Disease,27,00,2022-03-03,2022-03-04,Under Control,"Cases reported from Taluk CN Halli, District"
+2022,9,Maharashtra,Akola,Food Poisoning,102,00,2022-03-01,2022-03-02,Under Control,"Cases reported from Village & SC Ghungashi,"
+2022,9,Telangana,Hanumakonda,Food Poisoning,22,00,2022-03-02,2022-03-03,Under Control,"Cases reported from MPPS Primary School,"
+2022,9,West Bengal,South 24 Parganas,Acute Diarrhoeal Disease,21,00,2022-02-23,2022-02-23,Under Control,"Cases reported from DHHD, DH Municipality,"
+2022,9,West Bengal,North 24 Parganas,Acute Diarrhoeal Disease,359,01,2022-03-05,2022-03-06,Under Surveillance,"Cases reported from ward no 8,9,10,12 ,13, 14/"
+2022,9,Jharkhand,Simdega,Chickenpox,12,00,,,Under Control,"Cases reported from Village Jalpi Kasdega, HSC Chadrimunda, CHC & Block Kurdeg, District Simdega. Cases presented with fever and rashes. 4 blood samples were collected sent to the RIMS Ranchi for laboratory investigation. All the collected samples were found positive for Varicella Zoster Virus by IgM ELISA positive. Patients were treated symptomatically. District RRT investigated the outbreak. Heath education was provided to villagers regarding chickenpox."
+2022,9,West Bengal,Howrah,Viral Hepatitis-A,60,00,2022-02-02,,Under Surveillance,"Cases reported from Bhujanga Dhar Lane, Satyasadhan"
+2022,51,Chhattisgarh,Balod,Acute Diarrhoeal Disease,15,00,2022-12-19,2022-12-20,Under Control,Cases reported from village Khanharpuri
+2022,51,Haryana,Panipat,Measles,07,00,2022-12-03,2022-12-20,Under Control,"Cases reported from Area VPO Jattal, Shiv"
+2022,51,Karnataka,Davangere,Leptospirosis,01,01,2022-12-19,2022-12-20,Under Surveillance,Under Surveillance
+2022,51,Karnataka,Dakhina Kannada,Leptospirosis,01,01,2022-11-24,2022-12-20,Under Control,"Cases reported from Village/PHC/CHC Sarve,"
+2022,51,Karnataka,Koppal,Food Poisoning,20,00,2022-12-19,2022-12-20,Under Control,Cases reported from Village Alawandi Village
+2022,51,Karnataka,Mandya,Chickenpox,37,00,2022-12-19,2022-12-20,Under Surveillance,"Cases reported from Village Chinakuralli,"
+2022,51,Karnataka,Tumkur,Food Poisoning,80,00,2022-12-15,2022-12-20,Under Surveillance,Cases reported from Village/PHC/CHC SS
+2022,51,Karnataka,Tumkur,Fever,16,00,2022-12-10,2022-12-22,Under Surveillance,"Cases reported from Village Aralikerehalli,"
+2022,51,Kerala,Ernakulam,Food Poisoning,23,00,2022-12-18,2022-12-26,Under Control,"Cases reported from Ezhikkala, PHC"
+2022,51,Kerala,Kannur,Food Poisoning,37,00,2022-12-19,2022-12-20,Under Surveillance,"Cases reported from Village Makreri, SC"
+2022,51,Kerala,Thrissur,Acute Diarrhoeal Disease,22,00,2022-12-05,2022-12-27,Under Surveillance,"Cases reported from CHC Thiruvilwamala,"
+2022,51,Telangana,Nirmal,Acute Diarrhoeal Disease,16,00,2022-12-17,2022-12-19,Under Control,"Cases reported from ZPHS, Khanapur, Pembi"
+2022,51,Telangana,Adilabad,Acute Diarrhoeal Disease,35,00,2022-12-25,2022-12-26,Under Control,Cases reported from Kasturba Ghandi Balika
+2022,51,Gujarat,Surat,Measles,15,00,,,Under Control,"Cases reported from Nava Nagar UHC, South East Zone of"
+2022,51,Maharashtra,Aurangabad,Measles,06,00,,,Under Control,Cases reported from AGMC-Vijayanagar health Centre in
+2022,51,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,16,00,2022-12-07,,Under Control,"Cases reported from PO- Khadule, SC: Kirave, PHC: Niwade,"
+2022,51,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,50,00,2022-12-05,,Under Control,"Cases reported from PO- Blewadi masa/Allabad, SC: Blewadi"
+2022,51,Maharashtra,Raigad,Leptospirosis,28,01,2022-11-25,,Under Control,"Cases reported from PO- Chinchoti, PHC- Revdanda, Taluka"
+2022,51,Puducherry,Puducherry,Chickenpox,15,00,2022-11-30,,Under Control,Cases reported with fever and rash. The index case 6 yr old
+2022,51,Uttar Pradesh,Lucknow,Chickenpox,05,00,2022-12-09,,Under Control,"Cases reported from village- Kesari Kheda, Kudha,"
+2022,47,Karnataka,Dakshina Kannada,Acute Diarrhoeal Disease,15,00,2022-11-21,2022-11-22,Under control,"Cases reported from Village Permude, PHC-"
+2022,47,Karnataka,Davangere,Leptospirosis,01,01,2022-11-18,2022-11-23,Under Surveillance,Under Surveillance
+2022,47,Karnataka,Koppal,Acute Diarrhoeal Disease,13,00,2022-11-22,2022-11-23,Under Control,Cases reported from Village Nera By
+2022,47,Kerala,Malappuram,Monkeypox,02,00,2022-11-25,2022-01-12,Under Surveillance,"Cases reported from Village Kalpakanchery,"
+2022,47,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,14,00,2022-11-23,2022-11-23,Under Control,"Cases reported from Deulwadi, PHC:"
+2022,47,Gujarat,Bhavnagar,Crimean-Congo Hemorrhagic Fever,01,00,,,Under Control,"Patient residing in the Panchvada Village complained of fever,"
+2022,47,Gujarat,Bhavnagar,Jaundice,15,00,2022-10-08,,Under Control,"Cases reported from village Sar, Taluka.Sihor Dist Bhavnagar,"
+2022,47,Gujarat,Bhavnagar,Crimean-Congo Hemorrhagic Fever,01,00,2022-10-22,,Under Control,"Case reported from Paladi Road Area, Shivendranagar"
+2022,47,Jammu & Kashmir,Kulgam,Viral Hepatitis-A,20,00,2022-09-19,,Under Control,"Cases reported from village Bangward Payeen, Block D H"
+2022,47,Kerala,Ernakulam,Acute Diarrhoeal Disease,13,00,2022-11-08,,Under Surveillance,"Cases reported from Varappuzha, Alangad, Neerikode,"
+2022,47,Madhya Pradesh,Ratlam,Acute Diarrhoeal Disease,32,00,2022-10-26,,Under Control,All sample found negative. Rectal swab report: - No
+2022,47,Maharashtra,Kolhapur,Dengue,05,01,2022-11-01,,Under Control,"Cases reported from Shivajinagar, UPHC Phirangai Kolhapur,"
+2022,47,Uttar Pradesh,Auraiya,Dengue,101,00,2022-11-12,,Under Control,"Cases reported from Village Lahrapur, Block Sahar with fever"
+2022,47,Uttar Pradesh,Muzaffarnagar,Dengue,10,00,2022-11-02,,Under Control,"Cases reported from Village Salijuddi, Block-Meghakhri with"
+2022,32,Chhattisgarh,Balodabazar,Acute Diarrhoeal Disease,10,0,2022-08-09,2022-08-10,Under Control,"Cases reported from Village Khursipar, Block"
+2022,32,Jharkhand,Lohardaga,Food Poisoning,7,0,2022-08-07,2022-08-10,Under Control,"Cases reported from Sadar Block area, Kumba"
+2022,32,Kerala,Kollam,Food Poisoning,08,00,2022-08-10,2022-08-16,Under Surveillance,Under Surveillance
+2022,32,Kerala,Kasaragod,Acute Diarrhoeal Disease,18,00,2022-08-06,2022-08-08,Under Surveillance,"Cases reported from Muliyar, GH Kasaragod,"
+2022,32,Maharashtra,Chandrapur,Acute Diarrhoeal Disease,37,0,2022-08-04,2022-08-08,Under Control,"Cases reported from Village Sondo , Subcentre"
+2022,32,Maharashtra,Chandrapur,Acute Diarrhoeal Disease,5,1,2022-08-01,2022-08-08,Under Control,"Cases reported from Village Siddheshwar,"
+2022,32,Punjab,Ludhiana,Measles,6,0,2022-08-05,2022-08-09,Under Control,"Cases reported from Pakhowal CHC,"
+2022,32,Punjab,Patiala,Acute Diarrhoeal Disease,110,02,2022-08-06,2022-08-09,Under Control,"Cases reported from Ward no 40, New"
+2022,32,Uttarakhand,Pauri Garhwal,Dengue,11,00,2022-08-08,2022-08-14,Under Surveillance,Cases reported from Village Kalyasaud Dhari
+2022,32,West Bengal,Hooghly,Food Poisoning,119,00,2022-08-10,2022-08-10,Under Surveillance,"Cases reported from Village Dogachhiya,"
+2022,32,Chhattisgarh,Bilaspur,Acute Diarrhoeal Disease,24,0,,,Under Control,"Cases reported from Health Department, CHC Kota, District"
+2022,32,Jammu & Kashmir,Baramulla,Chickenpox,70,0,,,Under Control,"Cases reported from Village Branwari, Subcentre"
+2022,32,West Bengal,Uttar Dinajpur,Measles,38,00,,,Under Control,"Cases reported from Village Bondiramgachh, SC"
+2022,40,Gujarat,Gandhinagar,Food Poisoning,114,00,2022-10-03,2022-10-04,Under Control,"Cases reported from UPHC Koba, District"
+2022,40,Karnataka,Bidar,Rabies,01,01,2022-10-04,2022-10-06,Under Control,"Case reported from Taluk Aurad, District"
+2022,40,Karnataka,Koppal,Chikungunya,33,00,2022-10-06,2022-10-07,Under Control,"Cases reported from Taluk Koppal, District"
+2022,40,Maharashtra,Pune,Dengue,20,01,2022-09-17,2022-10-07,Under Control,Cases reported from Dapodi village under
+2022,40,Odisha,Angul,Acute Diarrhoeal Disease,14,00,2022-10-04,2022-10-08,Under Control,Cases reported from Village Paiksahi (Harijana
+2022,40,Odisha,Nabarangpur,Acute Diarrhoeal Disease,17,00,2022-10-07,2022-10-09,Under Control,Cases reported from Village and Subcentre B.
+2022,40,Chhattisgarh,Dantewada,Acute Diarrhoeal Disease,15,02,,,Under Control,"Cases reported from Badegudra, Kawasipara. Cases"
+2022,33,Assam,Bongaigaon,Japanese Encephalitis,2,0,2022-08-16,2022-08-16,Under Control,Cases reported from Nachanguri village under
+2022,33,Haryana,Yamuna Nagar,Acute Diarrhoeal Disease,25,00,2022-08-18,2022-08-18,Under Control,"Cases reported from Jammu Colony B, UPHC"
+2022,33,Karnataka,Bagalkote,Acute Diarrhoeal Disease,111,00,2022-08-18,2022-08-19,Under control,"Cases reported from chikkashellikeri Village,"
+2022,33,Karnataka,Ballari,Acute Diarrhoeal Disease,11,01,2022-08-19,2022-08-19,Under control,"Cases reported from Sushil Nagar Village,"
+2022,33,Karnataka,Raichur,Food Poisoning,58,00,2022-08-17,2022-08-17,Under control,Cases were reported from a higher primary
+2022,33,Karnataka,Vijayanagara,Acute Diarrhoeal Disease,79,01,2022-08-13,2022-08-14,Under control,"Kyasanakere village,"
+2022,33,Odisha,Dhenkanal,Food Poisoning,11,00,2022-08-19,2022-08-19,Under Control,Cases reported from SC Sogar School Sogar UP
+2022,33,Odisha,Kalahandi,Cholera,32,00,2022-08-14,2022-08-17,Under Controluj,Cases reported from Village Sandhikuliary &
+2022,33,Sikkim,West District,Dengue,5,0,2022-07-29,2022-08-18,Under Control,Cases reported with fever at CHC Soreng. 100
+2022,33,Tamil Nadu,Dindigul,Dengue,20,00,2022-08-16,2022-08-18,Under control,Cases reported from Village Kottur
+2022,33,Tamil Nadu,Tiruchirappalli,Chickenpox,07,00,2022-08-12,2022-08-15,Under Control,Cases reported from Village/HSC/PHC
+2022,33,Uttar Pradesh,Mirzapur,Acute Diarrhoeal Disease,22,0,2022-08-16,2022-08-18,Under Control,"Cases reported from: Nagar Palika, Jamalpur,"
+2022,33,Uttar Pradesh,Pratapgarh,Food Poisoning,6,0,2022-08-13,2022-08-18,Under Control,Cases reported from: Village- Mirpur Sandura
+2022,33,Assam,Goalpara,Japanese Encephalitis,2,1,,,Under Control,"Cases presented with fever, cough & chest pain, headache,"
+2022,12,Gujarat,Navsari,Acute Diarrhoeal Disease,19,00,,2022-03-27,Under Surveillance,Under Surveillance
+2022,12,Gujarat,Kheda,Acute Diarrhoeal Disease,19,00,,2022-03-23,Under Surveillance,Under Surveillance
+2022,12,Gujarat,Bhavnagar,Crimean-Congo Hemorrhagic Fever,01,00,,2022-03-24,Under Surveillance,Under Surveillance
+2022,12,Gujarat,Surendranagar,Food Poisoning,57,00,,2022-03-27,Under Surveillance,Under Surveillance
+2022,12,Haryana,Panchkula,Enteric Fever,06,00,2022-03-26,2022-03-26,Under Control,"Cases reported from Sector-19, District"
+2022,12,Jharkhand,Godda,Measles,10,00,2022-03-25,2022-03-26,Under Control,"Cases reported from Village Sijuakole, SC"
+2022,12,Karnataka,Bagalkote,Food Poisoning,63,00,2022-03-22,2022-03-27,Under Surveillance,Cases reported from Taluk/District Bagalkote.
+2022,12,Karnataka,Dakshina Kannada,Acute Diarrhoeal Disease,29,00,2022-03-22,2022-03-27,Under Surveillance,"Cases reported from Taluk Mangalore, District"
+2022,12,Kerala,Kottayam,Food Poisoning,09,00,2022-03-22,2022-03-23,Under Surveillance,"Cases reported from FWC Nattakom, Ward-42,"
+2022,12,Maharashtra,Raigad,Dengue,11,00,2022-03-21,2022-03-25,Under Surveillance,"Cases reported from Padavi, Tal Mahad, PHC"
+2022,12,Rajasthan,Pali,Measles,11,00,2022-03-28,2022-03-30,Under Control,"Cases reported from Village Ana, SC Sadri, PHC"
+2022,12,Rajasthan,Sri Ganganagar,Viral Hepatitis,23,01,2022-03-25,2022-03-29,Under Surveillance,"Cases reported from Ward- 3,4,6,13, PHC"
+2022,12,Tamil Nadu,Ramanathapur am,Food Poisoning,63,00,2022-03-25,2022-03-25,Under Control,"Cases reported from Village Kavalaivendran,"
+2022,12,Tamil Nadu,Salem,Food Poisoning,30,00,2022-03-22,2022-03-23,Under Surveillance,Cases reported from Village Sentharapatti TP –
+2022,12,Tamil Nadu,Namakkal,Chickenpox,32,00,2022-03-25,2022-03-25,Under Control,"Cases reported from Village Kariyampatty,"
+2022,12,Tamil Nadu,Ariyallur,Acute Diarrhoeal Disease,14,00,2022-03-24,2022-03-24,Under Surveillance,"Cases reported from Village Periyaaranmanai St,"
+2022,12,West Bengal,South 24 Parganas,Acute Diarrhoeal Disease,35,00,2022-03-26,2022-03-26,Under Surveillance,Cases reported from Village Radhakrishnapur &
+2022,21,Arunachal Pradesh,Kamle,Rickettsial Scrub Typhus,2,0,2022-05-28,2022-05-28,Under Control,Cases reported from District hospital raga Kamle
+2022,21,Arunachal Pradesh,West Kameng,Acute Diarrhoeal Disease,37,0,2022-05-27,2022-05-27,Under Control,Cases reported from PHC Singchung under West
+2022,21,Gujarat,Surat,Food Poisoning,132,00,2022-05-24,2022-05-26,Under Control,Cases reported from Ghanshyam park society
+2022,21,Jammu & Kashmir,Doda,Chickenpox,18,00,2022-05-22,2022-05-23,Under Control,Cases were reported from village Block Ghat.
+2022,21,Jammu & Kashmir,Pulwama,Chickenpox,11,0,2022-05-26,2022-05-27,Under Control,"Cases were reported from Block Tral, PHC"
+2022,21,Jharkhand,Dumka,Chickenpox,18,00,2022-05-23,2022-05-23,Under Control,"Cases reported from Karudih, Saraiyahat, Dumka,"
+2022,21,Jharkhand,Pakur,Measles,07,00,2022-05-21,2022-05-23,Under Control,"Cases reported from Village Dubrajpur (Pali),"
+2022,21,Jharkhand,West Singhbhum,Food Poisoning,15,00,2022-05-27,2022-05-28,Under Surveillance,"Cases reported from AT Kailash Nagar, PS-Gua,"
+2022,21,Jharkhand,West Singhbhum,Dysentery,9,00,2022-05-28,2022-05-28,Under Control,Cases were reported from Gua Hsc in Noamundi
+2022,21,Kerala,Kannur,Food Poisoning,27,00,2022-05-23,2022-05-25,Under Surveillance,"Cases reported form, UPHC Kolassery,"
+2022,21,Kerala,Kozhikode,Acute Diarrhoeal Disease,42,00,2022-05-24,2022-05-26,Under Surveillance,"Cases reported from PHC Choolur, Block"
+2022,21,Kerala,Palakkad,Acute Diarrhoeal Disease,29,00,2022-05-23,2022-05-30,Under Surveillance,"Cases reported from CHC Alanallur, CHC"
+2022,21,Madhya Pradesh,Jabalpur,Leptospirosis,1,1,2022-05-24,2022-05-24,Under Control,"Case reported from Central Jail, Jabalpur. The"
+2022,21,Madhya Pradesh,Neemuch,Chickenpox,4,0,2022-05-24,2022-05-24,Under Control,Cases reported from urban PHC Neemuch. They
+2022,21,Madhya Pradesh,Ratlam,Acute Diarrhoeal Disease,113,00,2022-05-22,2022-05-23,Under Control,"Cases reported from Village Khaspura, Sub"
+2022,21,Maharashtra,Chandrapur,Malaria,13,1,2022-05-25,2022-05-25,Under Control,"Cases reported from Pandharsarad, SC- Pendhari,"
+2022,21,Maharashtra,Latur,Food Poisoning,42,0,2022-05-25,2022-05-25,Under Control,Cases reported from Zari (KH) Village Tq.
+2022,21,Maharashtra,Latur,Food Poisoning,376,0,2022-05-23,2022-05-23,Under Control,Cases reported from Kedarpur Village Tq.
+2022,21,Odisha,Dhenkanal,Acute Diarrhoeal Disease,16,00,2022-05-23,2022-05-25,Under Surveillance,"Cases reported Koriapal Sebaa Ashram School,"
+2022,21,Odisha,Dhenkanal,Acute Diarrhoeal Disease,21,00,2022-05-24,2022-05-25,Under Surveillance,"Cases reported from Kathagada Ashram School,"
+2022,21,Odisha,Jajpur,Dysentery,16,00,2022-05-26,2022-05-27,Under Surveillance,Cases reported from Village Baliguda (Ward
+2022,21,Odisha,Koraput,Rubella,10,00,2022-05-22,2022-05-28,Under Surveillance,"Cases reported from SC Praja Sahi, Kakriguma,"
+2022,21,Odisha,Keonjhar,Acute Diarrhoeal Disease,08,00,2022-05-25,2022-05-26,Under Control,"Cases reported from Villlage Bedhapal, SC Tara,"
+2022,21,Odisha,Sundargarh,Food Poisoning,24,00,2022-05-25,2022-05-28,Under Control,"Cases reported from Hostel Tulsikani U.P school,"
+2022,21,Puducherry,Karaikal,Acute Diarrhoeal Disease,113,00,2022-05-26,2022-08-01,Under Control,"Cases reported from PHC Karaikalmedu, Block"
+2022,21,Puducherry,Karaikal,Cholera,26,00,2022-05-25,2022-05-28,Under Surveillance,"Cases reported from PHC Karaikalmedu, Block"
+2022,21,Punjab,Faridkot,Chickenpox,06,00,2022-05-23,2022-05-24,Under Control,Cases reported from St. Mary Convent School
+2022,21,Tamil Nadu,Tiruchirappalli,Food Poisoning,34,00,2022-05-24,2022-05-25,Under Control,Cases reported from Village Shakthi NEET
+2022,21,Tamil Nadu,Thiruvarur,Food Poisoning,67,00,2022-05-27,2022-05-30,Under Surveillance,"Cases reported from Village Thirupampuram,"
+2022,21,Tamil Nadu,Trichirapalli,Food Poisoning,34,00,2022-05-24,2022-05-25,Under Surveillance,Cases reported from Village Shakthi NEET
+2022,21,Uttar Pradesh,Sant Ravi Das Nagar,Acute Diarrhoeal Disease,21,01,2022-05-21,2022-05-28,Under Surveillance,"Cases reported from Village Naktapur, SC"
+2022,21,Uttarakhand,Almora,Measles,11,00,2022-05-26,2022-05-29,Under Surveillance,"Cases reported from Village Chintauli, PO"
+2022,21,Uttarakhand,Udhamsingh Nagar,Acute Diarrhoeal Disease,10,00,2022-05-29,2022-05-29,Under Surveillance,Cases reported from Ravindra Nagar Ward No 37
+2022,21,West Bengal,Hooghly,Cholera,67,00,2022-05-22,2022-05-23,Under Surveillance,"Cases reported from Village Kankuria, GP"
+2022,21,Jammu & Kashmir,Kathua,Acute Diarrhoeal Disease,18,00,,,Completed,"Cases were reported from village Sohal, Block Hiranagar,"
+2022,21,Jharkhand,East Singhbum,Chickenpox,15,00,,,Completed,"Cases were reported from Tola-Pundungri, Vill-Gohla,"
+2022,21,Karnataka,Chikkamagaluru,Food Poisoning,38,00,,,Under Control,"Cases reported from Taluk Tarikere, District"
+2022,21,Karnataka,Udupi,Dengue,92,00,2022-05-17,,Under Surveillance,"Cases reported from Taluk Kundapura, District Udupi."
+2022,21,Kerala,Palakkad,Dengue,18,00,2022-05-03,,Under Surveillance,"Cases reported from Village Pudussery West, CHC"
+2022,21,Kerala,Thrissur,Acute Diarrhoeal Disease,32,00,2022-05-12,,Under Surveillance,"Cases reported from Block Vilvattom, District Thrissur."
+2022,21,Kerala,Thiruvanantha puram,Brucellosis,01,00,2022-05-04,,Under Surveillance,"Case reported from Vellarada, Mundanad, Anavoor, District"
+2022,21,Madhya Pradesh,Chhindwara,Measles,13,00,2022-04-05,,,Cases reported from Sausar block 13 cases were reported
+2022,21,Meghalaya,West Khasi Hills,Food Poisoning,08,00,2022-05-20,,Under Surveillance,"Cases reported from PHC Nongthliew, District Eastern"
+2022,21,Punjab,Patiala,Acute Diarrhoeal Disease,218,02,2022-11-04,,,"Cases reported from Shamdoo Camp, Block Kalomajra,"
+2022,31,Chhattisgarh,Janjgir - Champa,Acute Diarrhoeal Disease,16,0,2022-07-30,2022-08-01,Under Control,"Cases reported from Sakarra village, Block"
+2022,31,Karnataka,Ballari,Cholera,147,00,2022-08-05,2022-08-05,Under Control,"Cases reported from Malapur Village, Bandri"
+2022,31,Karnataka,Dharwad,Acute Diarrhoeal Disease,17,00,2022-08-03,2022-08-04,Under Control,"Cases reported from Taluk Dharwad, District"
+2022,31,Karnataka,Hassan,Acute Diarrhoeal Disease,25,0,2022-07-25,2022-08-04,Under Control,Cases reported from Kittur Rani Chennamma
+2022,31,Karnataka,Mysuru,Fever of Unknown Origin (PUO),25,00,2022-08-02,2022-08-03,Under Control,Cases reported from Govt Rehabiliation Center
+2022,31,Maharashtra,Akola,Dengue/Malaria,4,0,2022-08-01,2022-08-01,Under Control,"Cases reported from Village Masa, SC"
+2022,31,Mizoram,Aizawl West,Measles,20,00,2022-08-02,2022-08-03,Under Surveillance,"Cases reported from Village Melthum, UPHC"
+2022,31,Odisha,Nabarangpur,Food Poisoning,122,00,2022-07-31,2022-08-01,Under Control,Cases reported from Village Jamarunda UV 13
+2022,31,Odisha,Nabarangpur,Cholera,10,00,2022-07-31,2022-08-04,Under Control,"Cases reported from Village Tulsipadar, SC"
+2022,31,Odisha,Nabarangpur,Food Poisoning,24,00,2022-07-30,2022-07-31,Under Control,"Cases reported from Village Dhansara, SC"
+2022,31,Punjab,S.A.S Nagar,Acute Diarrhoeal Disease,121,0,2022-07-29,2022-08-04,Under Control,Cases reported from Desumajra Colony
+2022,31,Telangana,Medak,Acute Diarrhoeal Disease,22,00,2022-08-01,2022-08-02,Under Control,"Cases reported from Village Kallalal, SC"
+2022,31,Uttarakhand,Uttar Kashi,Jaundice,28,0,2022-07-27,2022-08-04,Under Control,"Cases reported from Village Dunda, Block"
+2022,31,Uttar Pradesh,Kaushambi,Acute Diarrhoeal Disease,22,0,2022-08-01,2022-08-02,Under Control,"Cases reported from Ward 4,5,6,7,8, Nagar"
+2022,31,Uttar Pradesh,Mirzapur,Acute Diarrhoeal Disease,14,0,2022-08-07,2022-08-07,Under Control,"Cases reported from Village Baghi, Block"
+2022,31,Uttar Pradesh,Mirzapur,Acute Diarrhoeal Disease,23,0,2022-08-05,2022-08-05,Under Control,"Cases reported from Nadauli village, Block"
+2022,31,Madhya Pradesh,Hoshangabad,Acute Diarrhoeal Disease,17,0,,,Under Control,"Cases reported from Village Bagratawa, SHC Bagratawa,"
+2022,31,Punjab,S.A.S Nagar,"Hand, Foot and Mouth Disease",9,0,,,Under Control,"Cases reported from private school in phase 7 Mohali,"
+2022,31,Telangana,Medak,Acute Diarrhoeal Disease,8,0,2022-08-02,,Under Control,"Cases reported from Kallakal village, Monoharabad"
+2022,6,Kerala,Palakkad,Food Poisoning,61,00,,2022-02-08,Under Surveillance,Under Surveillance
+2022,6,Kerala,Thrissur,Lyme Disease,01,00,,2022-02-11,Under Surveillance,Under Surveillance
+2022,6,Maharashtra,Gadchiroli,Malaria,01,01,,2022-02-10,Under Surveillance,Under Surveillance
+2022,6,Odisha,Koraput,Acute Diarrhoeal Disease,15,00,,2022-02-12,Under Surveillance,Under Surveillance
+2022,6,Uttar Pradesh,Ballia,Diphtheria,01,00,,2022-02-07,Under Surveillance,Under Surveillance
+2022,6,Uttar Pradesh,Ballia,Pertussis,01,00,2022-01-25,2022-02-07,Under Surveillance,"Case reported from Village Rabka Tola, SC"
+2022,3,Jharkhand,West Singhbhum,Chickenpox,12,00,,2022-01-22,Under Surveillance,Under Surveillance
+2022,3,Jharkhand,Godda,Measles,03,00,,2022-01-22,Under Surveillance,Under Surveillance
+2022,3,Kerala,Idukki,Food Poisoning,16,00,,2022-01-20,Under Control,"Cases reported from DH Thodupuzha, Block"
+2022,3,Kerala,Thrissur,Kala-Azar,01,00,,2022-01-24,Under Surveillance,Under Surveillance
+2022,3,Kerala,Ernakulam,Food Poisoning,02,00,2021-12-20,2021-12-28,Under Surveillance,"Cases reported from Village/PHC Vazhakulam,"
+2022,3,Tamil Nadu,Pudukottai,Acute Diarrhoeal Disease,08,00,2022-01-18,2022-01-19,Under Control,"Cases reported from Village Anna Nagar, PHC"
+2022,3,Gujarat,Patan,Acute Diarrhoeal Disease,07,00,,,Under Surveillance,Under Surveillance
+2022,3,Kerala,Ernakulam,Acute Diarrhoeal Disease,14,00,2021-12-24,,Under Surveillance,"Cases reported from Village Kochi Corporation, PHC"
+2022,41,Gujarat,Dang,Food Poisoning,102,00,2022-10-14,2022-10-15,Under Control,"Case Reported From PHC-Zavda, Ta-Waghai"
+2022,41,Jharkhand,Khunti,Measles,03,00,2022-10-15,2022-10-15,Under Control,"Cases reported from Arki CHC, Khunti with"
+2022,41,Karnataka,Chikkaballapura,Rabies,02,02,2022-06-07,2022-10-13,Under Control,Case reported from Pesalaparthi and
+2022,41,Karnataka,Vijayanagar,Acute Diarrhoeal Disease,43,00,2022-10-10,2022-10-13,Under Control,Cases reported from Dodda Gollara Hatti
+2022,41,Karnataka,Yadgiri,Japanese Encephalitis,02,00,2022-10-10,2022-10-15,Under Control,"Cases reported from Aldal and Bonal Village,"
+2022,41,Kerala,Trivandrum,Acute Diarrhoeal Disease,09,00,2022-10-11,2022-10-12,Under Control,Cases reported from Dr. SMCSI MCH
+2022,41,Madhya Pradesh,Shajapur,Acute Diarrhoeal Disease,24,00,2022-10-04,2022-10-10,Under Control,"Cases Reported from village Mewasa, SHC"
+2022,41,Tamil Nadu,Nagapattinam,Food Poisoning,30,00,2022-10-11,2022-10-12,Under Surveillance,Cases reported from Village Government Nurse
+2022,41,Tamil Nadu,Sivaganga,Food Poisoning,15,00,2022-10-13,2022-10-14,Under Control,"Cases reported from Naveen Hotel, HSC"
+2022,41,Telangana,Kumuram Bheem Asifabad,Acute Diarrhoeal Disease,15,02,2022-10-08,2022-10-13,Under Control,"Cases reported from Murkilanka, Village"
+2022,41,Telangana,Khammam,Dengue,18,00,2022-10-12,2022-10-15,Under Control,"Cases reported from Village Penuballi, PHC"
+2022,41,Telangana,Vikarabad,Acute Diarrhoeal Disease,34,00,2022-10-14,2022-10-16,Under Control,"Cases reported from Village Juntupally, Yalal"
+2022,41,Uttar Pradesh,Farrukhabad,Acute Diarrhoeal Disease,11,00,2022-10-09,2022-10-14,Under Control,"Cases reported from Rathora Mohddinpur,"
+2022,41,Uttarakhand,Haridwar,Dengue,40,00,2022-10-11,2022-10-17,Under Surveillance,"Cases reported from Laksar, Haridwar with"
+2022,41,Karnataka,Dakshina Kannada,Leptospirosis,01,01,,,Under Control,"Case reported from Kedila Village, Bantwal Taluka,"
+2022,41,Kerala,Alappuzha,Food Poisoning,08,00,,,Under Control,"Cases reported from SC Karukayi, PHC Nehruthophy, GH"
+2022,41,Kerala,Malappuram,Viral Hepatitis-A,13,00,,,Under Surveillance,Under Surveillance
+2022,41,Kerala,Thrissur,Viral Hepatitis-A,13,00,,,Under Surveillance,Under Surveillance
+2022,41,Maharashtra,Pune,Dengue,16,00,,,Under Control,"Cases reported from Village-Narhe, PHC- Khadakwasala,"
+2022,41,Uttar Pradesh,Fatehpur,Leptospirosis,08,00,2022-09-25,,Under Control,"Cases reported from vill- Suketi, Block- Bahua with fever"
+2022,52,Karnataka,Chikkaballapura,Fever,15,00,2022-12-24,2022-12-30,Under Control,"Cases reported from Village S Devaganahalli,"
+2022,52,Karnataka,Shivamogga,Food Poisoning,25,00,2022-12-26,2022-12-28,Under Surveillance,Under Surveillance
+2022,52,Karnataka,Tumkur,Fever,25,00,2022-12-26,2022-12-26,Under Surveillance,Cases reported from Village Mahalakshmi
+2022,52,Karnataka,Tumkur,Chickenpox,12,00,2022-12-25,2022-12-29,Under Surveillance,"Cases reported from Village Kote Beedi, SC"
+2022,52,Kerala,Ernakulam,Food Poisoning,16,00,2022-12-26,2022-12-26,Under Control,"Cases reported from Malayidamthuruth,"
+2022,52,Kerala,Pathanamthitta,Food Poisoning,23,00,2022-12-29,2022-01-02,Under Surveillance,"Cases reported from SC Keezhvaipur, Ward"
+2022,52,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,44,2,2021-12-28,2021-12-28,Under Control,"Cases reported from PO- Shindewadi, SC-"
+2022,52,Tamil Nadu,Dindigul,Acute Diarrhoeal Disease,48,0,2021-12-28,2021-12-29,Under Control,"Cases reported from Village – Avarampatti,"
+2022,52,Chhattisgarh,Balod,Rickettsial Scrub Typhus,02,00,,,Under Control,"Cases reported from village Arajpuri and Bhimdo, Block-"
+2022,46,Gujarat,Valsad,Acute Diarrhoeal Disease,34,00,2022-11-19,2022-11-19,Under Control,"Cases reported from Hostel Abrama, BAPS"
+2022,46,Haryana,Palwal,Measles,05,00,2022-11-15,2022-11-23,Under Control,"Cases reported from Village Nangla Ahsanpur,"
+2022,46,Karnataka,Koppal,Food Poisoning,45,00,2022-11-17,2022-11-17,Under Control,Cases reported from Village nearby Town
+2022,46,Karnataka,Yadgiri,Japanese Encephalitis,02,00,2022-11-12,2022-11-15,Under Surveillance,"Cases reported from Village Yavoor, PHC-CHC"
+2022,46,Kerala,Kannur,Food Poisoning,09,00,2022-11-14,2022-11-19,Under Surveillance,"Cases reported from CHC Irivery, FHC"
+2022,46,Kerala,Kasaragod,Food Poisoning,33,00,2022-11-15,2022-11-16,Under Surveillance,"Cases reported from Muliyar, Chengala,"
+2022,46,Kerala,Kottayam,Food Poisoning,20,00,2022-11-14,2022-11-18,Under Surveillance,"Cases reported from Village Vazhappally,"
+2022,46,Kerala,Kottayam,Food Poisoning,11,00,2022-11-14,2022-11-18,Under Surveillance,"Cases reported from Village Perumbaikkadu,"
+2022,46,Maharashtra,Latur,Fever of Unknown Origin (PUO),20,00,2022-11-14,2022-11-14,Under Control,"Cases reported from Latur Corporation area,"
+2022,46,Bihar,Madhubani,Chickenpox,14,00,,,Under Control,"Cases reported from HSC Bhairava, PHC Bisfi, District"
+2022,46,Himachal Pradesh,Una,Acute Diarrhoeal Disease,73,00,,,Under Control,"Cases reported from NAC Santoshgarh, CHC"
+2022,46,Jharkhand,Giridih,Measles,30,00,2022-10-29,,Under Control,"Cases reported from Village Chittardih, Village"
+2022,46,Jharkhand,Giridih,Measles,20,00,2022-10-26,,Under Control,"Cases reported from Village Jharkhi, Pesam Block"
+2022,46,Karnataka,Mysuru,Dengue,13,00,2022-11-10,,Under Control,"Cases reported from Village Chikka Hunsur, SC"
+2022,46,Karnataka,Uttar Kannada,Leptospirosis,01,01,2022-11-04,,Under Control,"Case reported from Village Sirsi, PHC-CHC UPHC"
+2022,46,Kerala,Ernakulam,Dengue,12,00,2022-10-19,,Under Surveillance,"Cases reported from Nettur, CHC Nettur, Maradu,"
+2022,46,Maharashtra,Aurangabad,Fever of Unknown Origin (PUO),24,00,2022-11-11,,Under Control,"Cases reported from PO- Jaangalatanda, Subcentre"
+2022,46,Maharashtra,Aurangabad,Dengue,02,01,2022-11-11,,Under Control,"Cases reported from Bhawaninagar, Municipal"
+2022,46,Maharashtra,Dhule,Dengue,04,01,2022-10-31,,Under Control,Cases reported from PO- Shirpur Warwade (Urban
+2022,46,Maharashtra,Kolhapur,Cholera,233,02,2022-11-10,,Under Control,"Cases reported from PO Jatharwadi, Subcentre Bhuye,"
+2022,46,Maharashtra,Nashik,Cholera,58,00,2022-10-31,,Under Control,"Cases reported from PO Phangulgavan, Taluk Igatpuri,"
+2022,46,Maharashtra,Nashik,Cholera,52,01,2022-10-17,,Under Control,"Cases reported from PO- Taranganpada Pimpri Sado,"
+2022,46,Maharashtra,Parbhani,Chikungunya,76,00,2022-09-29,,Under Control,"Cases reported from Kerwadi Village, Ajamabad"
+2022,46,Maharashtra,Thane,Dengue,01,01,2022-10-28,,Under Control,"Case reported from Motiram Niwas, Gavdevi Mandir"
+2022,46,Rajasthan,Kota,Acute Diarrhoeal Disease,31,00,2022-09-30,,Under Control,"Cases reported from Shreeji Hostel, Jaahar Nagar"
+2022,46,Madhya Pradesh,Mandla,Japanese Encephalitis,05,00,2022-10-22,,Under Control,"Cases reported from Village Kuterwani, District"
+2022,46,Uttar Pradesh,Bhadohi,Dengue,13,00,2022-09-25,,Under Control,"Cases reported from UPHC Bhadohi, District Bhadohi."
+2022,48,Karnataka,Ballari,Rabies,02,02,2022-11-28,2022-11-28,Under Surveillance,Under Surveillance
+2022,48,Karnataka,Bangalore Urban,Acute Diarrhoeal Disease,104,00,2022-11-26,2022-11-29,Under Surveillance,Cases reported from Village/PHC/CHC
+2022,48,Karnataka,Davangere,Japanese Encephalitis,01,00,2022-11-28,2022-11-30,Under Surveillance,"Cases reported from Village Kotehalu,"
+2022,48,Karnataka,Haveri,Japanese Encephalitis,04,01,2022-11-15,2022-12-01,Under Control,"Cases reported from Village Kalvekallapura,"
+2022,48,Karnataka,Koppal,Acute Diarrhoeal Disease,45,00,2022-11-19,2022-12-03,Under Surveillance,"Cases reported from Village Bachanhalli,"
+2022,48,Karnataka,Ramanagara,Acute Diarrhoeal Disease,15,00,2022-11-29,2022-11-30,Under Surveillance,"Cases reported from Village Archakarahalli,"
+2022,48,Karnataka,Tumkur,Acute Diarrhoeal Disease,18,00,2022-12-02,2022-12-03,Under Surveillance,"Cases resported from Village Havnal,"
+2022,48,Kerala,Kannur,Measles,11,00,2022-10-23,2022-11-30,Under Surveillance,"Cases reported from Iritty Municipality,"
+2022,48,Kerala,Malappuram,Viral Hepatitis-A,17,00,2022-09-11,2022-10-07,Under Surveillance,"Cases reported from Mankada,"
+2022,48,Kerala,Thrissur,Dengue,21,00,2022-11-24,2022-12-05,Under Surveillance,Cases reported from CHC Guruvayur
+2022,48,Madhya Pradesh,Neemuch,Chickenpox,11,00,2022-12-03,2022-12-03,Under Control,Cases reported from Village Maheshpuriya
+2022,48,Madhya Pradesh,Shahdol,Measles,15,00,2022-11-23,2022-11-30,Under Control,"Cases presented from Sub centre – Jurgu,"
+2022,48,Mizoram,Aizawl,Acute Diarrhoeal Disease,26,00,2022-11-29,2022-11-29,Under Control,
+2022,48,Odisha,Angul,Food Poisoning,17,00,2022-11-29,2022-12-01,Under Control,"Cases reported from Village Rajadanga, U.P"
+2022,48,Odisha,Bargarh,Food Poisoning,39,00,2022-12-03,2022-12-03,Under Control,Cases reported from Tejabula Govt. UP
+2022,48,Uttar Pradesh,Sonbhadra,Diphtheria,01,01,2022-11-10,2022-11-30,Under Control,"Case reported from village Jaljaliya, block-"
+2022,48,Uttarakhand,Chamoli,Measles,05,00,2022-10-20,2022-12-04,Under Control,"Cases reported from Ravigram, Upper Bazar,"
+2022,48,Madhya Pradesh,Indore,Dengue,05,00,2022-11-19,,Under Control,"Cases reported by ANM of Ward 79 and Uttarasi village,"
+2022,48,Tripura,Sepahijala,Acute Diarrhoeal Disease,09,01,2022-11-17,,Under Control,Cases reported from MBI Brick Kiln area of Bejimara GP
+2022,48,Uttar Pradesh,Mau,Dengue,07,02,2022-11-13,,Under Control,Cases reported from Mathiya tola and Hathi Madari in urban
+2022,48,Uttar Pradesh,Sonbhadra,Dengue,32,00,2022-10-05,,Under Control,"Cases reported from different areas of blocks Myorpur,"
+2022,36,Bihar,Nalanda,Dengue,10,00,2022-09-05,2022-09-06,Under Control,"Cases reported from Rajgir, District Nalanda."
+2022,36,Chhattisgarh,Mahasamund,Acute Diarrhoeal Disease,29,00,2022-09-06,2022-09-07,Under Control,"Cases reported from Village Belsonda, Sub"
+2022,36,Gujarat,Junagadh,Food Poisoning,47,00,2022-09-08,2022-09-08,Under Control,"Cases reported from Village Samadhiyala,"
+2022,36,Jammu & Kashmir,Rajauri,Acute Diarrhoeal Disease,25,00,2022-09-07,2022-09-07,Under Control,"Cases reported from CHC Sunderbani,"
+2022,36,Jharkhand,Sahebganj,Dengue,7,00,2022-09-02,2022-09-06,Under Control,"Case reported from Village Srikund, Subcentre"
+2022,36,Maharashtra,Yavatmal,Acute Diarrhoeal Disease,64,00,2022-09-08,2022-09-09,Under Control,"Cases reported from Village-Marsul, Block-"
+2022,36,Odisha,Mayurbhanj,Acute Diarrhoeal Disease,11,00,2022-09-10,2022-09-13,Under Control,"Cases reported from SC Merdanuagaon, CHC"
+2022,36,Tamil Nadu,Thanjavur,Food Poisoning,48,00,2022-09-09,2022-09-09,Under Control,"Cases reported from Village Vandandi,"
+2022,36,Telangana,Warangal,Food Poisoning,33,00,2022-09-05,2022-09-06,Under Control,Cases reported from TS ST Girls Ashram High
+2022,36,Uttarakhand,Dehradun,Dengue,23,00,2022-09-05,,Under Surveillance,"Cases reported from Chandreshwar Nagar,"
+2022,36,Uttarakhand,Haridwar,Dengue,110,00,2022-09-05,2022-09-05,Under Surveillance,"Cases reported from Shankarpuri, Roorkee,"
+2022,36,Uttar Pradesh,Amroha,Food Poisoning,39,00,2022-09-06,2022-09-08,Under Control,"Cases reported from Village Adalpur Sandhoo,"
+2022,36,Uttar Pradesh,Mirzapur,Acute Diarrhoeal Disease,03,01,2022-09-10,2022-09-10,Under Control,Cases reported from Village Gadwa (Purwa
+2022,36,Kerala,Kozhikode,Food Poisoning,18,00,,,Under Surveillance,Under Surveillance
+2022,22,Andhra Pradesh,Nandyal,Food Poisoning,13,2,2022-05-31,2022-06-02,Under Control,Cases reported from Bairluty Gudem. Cases
+2022,22,Assam,Baksa,Acute Diarrhoeal Disease,15,00,2022-05-31,2022-05-31,Under Control,Cases reported from Nagrijuli Model hospital.
+2022,22,Assam,Bongaigaon,Food Poisoning,20,00,2022-06-04,2022-06-04,Under Control,Cases reported from Abhayapuri CHC. Cases
+2022,22,Assam,Bongaigaon,Food Poisoning,19,00,2022-06-03,2022-06-03,Under Control,Cases reported from Abhaypauri CHC. Cases
+2022,22,Chhattisgarh,Janjgir- Champa,Food Poisoning,53,0,2022-06-02,2022-06-03,Under Control,"Cases reported from CHC Navagarh, PHC"
+2022,22,Gujarat,Chhota Udepur,Acute Diarrhoeal Disease,203,00,2022-06-29,2022-06-04,Under Control,"Cases reported from Urban Health Centre,"
+2022,22,Haryana,Gurugram,Acute Diarrhoeal Disease,06,00,2022-05-30,2022-05-30,Under Surveillance,"Cases reported from UPHC Nathpur, Gurugram,"
+2022,22,Haryana,Nuh,Measles,18,00,2022-05-23,2022-06-06,Under Control,Cases reported from Village Mahu Lalalpur &
+2022,22,Jammu & Kashmir,Shopian,Chickenpox,14,00,2022-05-31,2022-06-01,Under Control,"Cases reported from village Sofipora, CHC"
+2022,22,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,16,00,2022-06-01,2022-06-03,Under Control,"Cases reported from Taluk Chittapur, District"
+2022,22,Karnataka,Mysuru,Acute Diarrhoeal Disease,41,00,2022-05-30,2022-06-02,Under Control,Cases reported from Vikram Nursing College
+2022,22,Karnataka,Raichur,Acute Diarrhoeal Disease,321,03,2022-05-29,2022-05-30,Under Control,"Cases reported from Taluk Raichur, District"
+2022,22,Karnataka,Vijayapura,Chikungunya,13,00,2022-06-01,2022-06-01,Under Control,Cases reported from Golasangi PHC of Bagewadi
+2022,22,Kerala,Alappuzha,Acute Diarrhoeal Disease,09,00,2022-05-27,2022-06-01,Under Control,"Cases reported from Village Chunakkara, PHC"
+2022,22,Kerala,Kasaragod,Food Poisoning,22,00,2022-06-02,2022-02-06,Under Surveillance,"Cases reported from Periye, CHC Periye, FWC"
+2022,22,Kerala,Kottayam,Food Poisoning,11,00,2022-06-05,2022-06-06,Under Surveillance,"Cases reported from CHC Mundankunnu,"
+2022,22,Kerala,Thiruvanantha puram,Acute Diarrhoeal Disease (Norovirus),47,00,2022-05-28,2022-06-02,Under Surveillance,"Cases reported from CHC Vizhinjam,"
+2022,22,Madhya Pradesh,Gwalior,Acute Diarrhoeal Disease,48,00,2022-03-17,2022-06-05,Under Control,Cases reported from village-Chhapra block
+2022,22,Madhya Pradesh,Morena,Acute Diarrhoeal Disease,4,0,2022-05-31,2022-05-31,Under Control,Cases reported from CHC Joura. Cases presented
+2022,22,Madhya Pradesh,Narsinghpur,Acute Diarrhoeal Disease,136,02,2022-05-31,2022-05-31,Under Control,"Cases reported from Village Chandrapura, PHC-"
+2022,22,Madhya Pradesh,Sheopur,Acute Diarrhoeal Disease,56,00,2022-06-04,2022-06-04,Under Control,Cases reported from Ouchapura village. Cases
+2022,22,Maharashtra,Gadchiroli,Malaria,196,0,2022-05-29,2022-05-31,Under Control,"Cases reported from village Mallermal, Subcentre"
+2022,22,Maharashtra,Gadchiroli,Malaria,114,1,2022-05-29,2022-05-30,Under Control,"Cases reported from SC Kunghada, PHC"
+2022,22,Maharashtra,Nagpur,Acute Diarrhoeal Disease,41,00,2022-06-01,2022-06-02,Under Control,Cases reported from Village- kharada
+2022,22,Maharashtra,Pune,Acute Diarrhoeal Disease,97,00,2022-05-20,2022-05-31,Under Control,Cases reported from MCLPK Khadki Cantonment
+2022,22,Maharashtra,Satara,Chikungunya,5,00,2022-05-31,2022-05-31,Under Control,Cases reported from Cases reported from Block -
+2022,22,Nagaland,Tuensang,Filariasis,21,0,2022-05-31,2022-06-01,Under Control,"Cases reported from Tuensang UPHC, Tuensang"
+2022,22,Odisha,Boudh,Food Poisoning,10,00,2022-06-02,2022-06-05,Under Control,"Cases reported from Harabhanga, Purunakatak,"
+2022,22,Odisha,Mayurbhanj,Acute Diarrhoeal Disease,73,00,2022-05-31,2022-06-04,Under Surveillance,Cases reported from Salakhunta Sevashram Girls
+2022,22,Rajasthan,Alwar,Measles,11,00,2022-05-05,2022-05-06,Under Surveillance,"Cases reported from PHC Bhagor, Block Tizara,"
+2022,22,Tamil Nadu,Dharmapuri,Acute Diarrhoeal Disease,24,00,2022-06-03,2022-06-05,Under Surveillance,"Cases reported from Village Noolahalli, Kolavi,"
+2022,22,Tamil Nadu,Kallakurichi,Acute Diarrhoeal Disease,40,00,2022-05-30,2022-05-31,Under Surveillance,"Cases reported from Village Melandal, HSC"
+2022,22,Tamil Nadu,Kallakurichi,Acute Diarrhoeal Disease,40,0,2022-05-30,2022-05-30,Under Control,Cases reported from PHC Manalurpet. Cases
+2022,22,Tamil Nadu,Pudukkottai,Food Poisoning,17,00,2022-05-31,2022-05-31,Under Control,"Cases reported from Village Koothadivayal, HSC"
+2022,22,Tamil Nadu,Pudukkottai,Food Poisoning,28,00,2022-05-31,2022-05-31,Under Control,Cases reported from Village Thondaiman Nagar
+2022,22,Tamil Nadu,Thanjavur,Acute Diarrhoeal Disease,9,0,2022-06-03,2022-06-04,Under Control,"Cases reported from Village-Chitrakudi, HSC-"
+2022,22,Tamil Nadu,Thiruvarur,Food Poisoning,67,0,2022-05-28,2022-06-01,Under Control,"Cases reported from Thirupampuram Village,"
+2022,22,Uttarakhand,Udham Singh Nagar,Acute Diarrhoeal Disease,39,00,2022-05-30,2022-06-03,Under Control,"Cases reported from Village Ravindra Nagar,"
+2022,22,Uttar Pradesh,Lucknow,Chickenpox,5,0,2022-06-01,2022-06-02,Under Control,Cases reported from Vill. Karanpur under PHC
+2022,22,Uttar Pradesh,Siddharth Nagar,Acute Diarrhoeal Disease,30,01,2022-05-31,2022-06-06,Under Control,"Cases reported from Mithwal Ramnagar,"
+2022,22,Andhra Pradesh,Nandyal,Acute Diarrhoeal Disease,16,1,,,Under Control,Cases reported from Village Krishna Nagar. Cases presented
+2022,22,Andhra Pradesh,Nandyal,Acute Diarrhoeal Disease,5,1,,,Under Control,"Cases reported from Narapureddy Kunta (Gudem), PHC"
+2022,22,Arunachal Pradesh,Upper Siang,Malaria,36,0,,,Under Control,Cases reported from Moying village-2. Cases presented with
+2022,22,Chhattisgarh,Janjgir Champa,Acute Diarrhoeal Disease,33,0,2022-05-23,,Under Control,"Cases reported from CHC Navagarh, PHC Salkhan. Cases"
+2022,22,Jharkhand,Ranchi,Acute Diarrhoeal Disease,21,00,2022-05-20,,Under Control,"Cases reported from Muslim Tola1 Simaliya, Kanke CHC,"
+2022,22,Kerala,Thiruvanantha puram,Acute Diarrhoeal Disease,11,00,2022-05-26,,Under Surveillance,"Cases reported from Kalluvetti Sarangi Nagar, Village"
+2022,22,Kerala,Thiruvanantha puram,Acute Diarrhoeal Disease (Norovirus),16,00,2022-05-24,,Under Surveillance,"Cases reported from Panimoola, Thettichira, Village"
+2022,5,Gujarat,Banaskantha,Viral Hepatitis-B,08,00,,2022-02-04,Under Surveillance,Under Surveillance
+2022,5,Kerala,Ernakulam,Enteric Fever,04,00,,2022-02-03,Under Surveillance,Under Surveillance
+2022,5,Kerala,Thrissur,Kala-Azar,01,00,,2022-02-08,Under Surveillance,Under Surveillance
+2022,5,Kerala,Wayanad,Kyasanur Forest Disease,01,00,,2022-02-03,Under Surveillance,Under Surveillance
+2022,5,Kerala,Palakkad,Food Poisoning,61,00,2022-02-02,2022-02-07,Under Control,"Cases reported from Chalissery, Main Centre"
+2022,5,Telangana,Narayanpet,Food Poisoning,91,00,2022-02-06,2022-02-07,Under Control,"Cases reported from GP Setty Faction Hall,"
+2022,5,Uttar Pradesh,Fatehpur,Acute Encephalitis Syndrome,01,00,2022-01-24,2022-02-05,Under Control,Case reported from Village Darota Lalpur
+2022,2,Jharkhand,Pakur,Measles,07,00,,2022-01-16,Under Control,"Cases reported from Village Hathkati, CHC/HSC"
+2022,2,Maharashtra,Gadchiroli,Malaria,07,02,,2022-01-14,Under Surveillance,Under Surveillance
+2022,34,Andhra Pradesh,YSR Kadapa,Dengue,04,00,2022-08-23,2022-08-26,Under Control,Cases reported from AP TIDCO Housing
+2022,34,Chhattisgarh,Balodabazar,Acute Diarrhoeal Disease,32,00,2022-08-25,2022-08-26,Under Control,Cases reported from Village Budena CHC-
+2022,34,Chhattisgarh,Mahasamund,Acute Diarrhoeal Disease,20,00,2022-08-24,2022-08-25,Under Control,Cases reported from Village-Bamhani Sub-
+2022,34,Gujarat,Anand,Acute Diarrhoeal Disease,39,00,2022-08-25,2022-08-25,Under Control,"Cases reported from CHC sojitra, with"
+2022,34,Jammu & Kashmir,Bandipora,Chickenpox,06,00,2022-08-23,2022-08-23,Under Control,"Six cases reported from Village Ajas, Baghat"
+2022,34,Karnataka,Hassan,Acute Diarrhoeal Disease,21,00,2022-08-21,2022-08-22,Under control,"Cases reported from Dyavalapura Village,"
+2022,34,Karnataka,Uttara Kannada,Leptospirosis,01,01,2022-08-26,2022-08-26,Under control,"Cases reported from Kodkani Village, Kumta"
+2022,34,Kerala,Ernakulam,Food Poisoning,16,00,2022-08-21,2022-08-23,Under Control,"Cases reported from Ramamangalam, Piravom"
+2022,34,Kerala,Malappuram,Cutaneous Leishmaniasis,01,00,2022-08-23,2022-08-29,Under Surveillance,"Cases reported from SC Kalkkulam, PHC"
+2022,34,Kerala,Thrissur,Acute Meningoencephalitis (Naegleria fowleri),01,01,2022-08-22,2022-08-30,Under Control,"Case reported from SC Desa, Thrissur"
+2022,34,Madhya Pradesh,Indore,Acute Diarrhoeal Disease,04,02,2022-08-24,2022-08-25,Under Control,ANM reported that three children and their
+2022,34,Madhya Pradesh,Katni,Rickettsial Scrub Typhus,08,00,2022-08-23,2022-08-28,Under Control,"Cases reported to Ghughra CHC, Pahadi,"
+2022,34,Madhya Pradesh,Rajgarh,H1N1,01,01,2022-08-20,2022-08-26,Under Control,Case presented with respiratory problems. All
+2022,34,Madhya Pradesh,Sagar,Acute Diarrhoeal Disease,07,00,2022-08-25,2022-08-25,Under Control,"Seven cases reported from district Sagar, block"
+2022,34,Madhya Pradesh,Satna,Acute Diarrhoeal Disease,35,00,2022-08-22,2022-08-24,Under Control,"Cases reported from village dilha, block"
+2022,34,Madhya Pradesh,Shivpuri,Acute Diarrhoeal Disease,58,00,2022-08-23,2022-08-26,Under Control,"Case reported village -Maklizara, block-pohri"
+2022,34,Maharashtra,Nashik,Cholera,10,02,2022-08-24,2022-08-26,Under Control,Cases reported from Anusayatmaja Matimand
+2022,34,Maharashtra,Yavatmal,Acute Diarrhoeal Disease,12,00,2022-08-25,2022-08-26,Under Control,Cases reported from Villlage Inapur SC
+2022,34,Odisha,Cuttack,Acute Diarrhoeal Disease,16,00,2022-08-22,2022-08-24,Under Control,"Cases reported with vomiting, abdominal pain"
+2022,34,Odisha,Cuttack,Viral Hepatitis-A,13,00,2022-08-23,2022-08-24,Under Control,Cases reported with loose stools at TRW
+2022,34,Odisha,Koraput,Acute Diarrhoeal Disease,07,00,2022-08-21,2022-08-22,Under Control,"Cases reported from Village Bhitardaba,"
+2022,34,Odisha,Keonjhar,Acute Diarrhoeal Disease,43,00,2022-08-23,2022-08-24,Under Control,Cases reported at Raisuan school Raisuan
+2022,34,Punjab,Hoshiarpur,Acute Diarrhoeal Disease,13,00,2022-08-20,2022-08-27,Under Control,"13 cases reported from Phuglana RH, from"
+2022,34,Uttarakhand,Dehradun,Acute Diarrhoeal Disease,19,00,2021-07-29,2022-08-24,Under Control,"Cases were reported from village Khurbura,"
+2022,34,Uttarakhand,Nainital,Measles,06,00,2022-08-22,2022-08-29,Under Control,"Cases reported from Urban Area Haldwani,"
+2022,34,Uttar Pradesh,Chitrakoot,Acute Diarrhoeal Disease,19,02,2022-08-22,2022-08-23,Under Control,"Cases reported from village Choolhi, Block"
+2022,34,Uttar Pradesh,Mirzapur,Acute Diarrhoeal Disease,23,,,,24-08-2022,"Cases reported from village Geruahi, Block"
+2022,34,Uttar Pradesh,Mirzapur,Acute Diarrhoeal Disease,04,,,,24-08-2022,"Cases reported from village Pachokhra Khurd,"
+2022,34,Uttar Pradesh,Mirzapur,Acute Diarrhoeal Disease,15,,,,23-08-2022,"Cases reported from village Bahera, Block"
+2022,34,Uttar Pradesh,Sonbhadra,Diphtheria,01,,,,27-08-2022,"Case reported from village Parsoti, Block"
+2022,34,West Bengal,Howrah,Acute Diarrhoeal Disease,37,,,,28-08-22,"Cases reported from Village Nayachal, GP"
+2022,34,Kerala,Alappuzha,Japanese Encephalitis,13,00,,,Under Control,"Cases reported from SC Aykyabharatham, PHC Aryad,"
+2022,34,Mizoram,Serchhip,Japanese Encephalitis,01,01,,,Under Control,"A case was reported from Thenzawl town, Serchhip district"
+2022,34,Punjab,Gurdaspur,Acute Diarrhoeal Disease,12,00,,,Under Control,"Cases reported from village Sohal, CHC Naushera Majha Singh, Gurdaspur district with vomiting, abdominal pain and loose stools. District RRT investigated the outbreak. Health education was given. ORS satchet were distributed."
+2022,34,Uttar Pradesh,Chitrakoot,Acute Diarrhoeal Disease,43,00,,,Under Control,"43 cases of loose stools, vomiting and pain abdomen"
+2022,27,Chhattisgarh,Raigarh,Acute Diarrhoeal Disease,27,00,2022-07-07,2022-07-10,Completed,"Cases reported from CHC Sarangarh, Raigarh."
+2022,27,Haryana,Kaithal,Viral Hepatitis-A,13,00,2022-07-07,2022-07-13,Under Control,"Cases reported from Pai Gate, Saini Mohalla,"
+2022,27,Haryana,Nuh,Measles,08,00,2022-07-06,2022-07-07,Completed,"Cases reported from Village Nawabgarh, SC"
+2022,27,Jharkhand,West Singhbhum,Measles,5,0,2022-07-07,2022-07-07,Completed,Cases reported from Village-Siringsia HSC-
+2022,27,Karnataka,Bidar,Chikungunya,36,00,2022-07-06,2022-07-07,Completed,"Cases reported from Kherda K Village, Kalkhora"
+2022,27,Karnataka,Chitradurga,Japanese Encephalitis,01,00,2022-07-03,2022-07-05,Completed,"Cases reported from Heggere Village,"
+2022,27,Karnataka,Raichur,Acute Diarrhoeal Disease,42,00,2022-07-03,2022-07-04,Under Surveillance,Cases reported from Valkamdinni and Jukur
+2022,27,Karnataka,Vijayapura,Acute Diarrhoeal Disease,54,00,2022-07-03,2022-07-04,Completed,"Cases reported from Satapur Village,"
+2022,27,Maharashtra,Chandrapur,Acute Diarrhoeal Disease,45,0,2022-07-04,2022-07-05,Completed,"Cases reported from Block – Jivati PHC – Patan,"
+2022,27,Odisha,Subarnapur,Acute Diarrhoeal Disease,24,00,2022-07-04,2022-07-11,Under Control,"Cases reported from Village Sankara, PHC"
+2022,27,Odisha,Sundargarh,Food Poisoning,108,00,2022-07-05,2022-07-06,Under Control,Cases reported from Fatanagar Sebashram
+2022,27,Punjab,Fatehgarh Sahib,Dengue,19,00,2022-07-28,2022-08-04,Completed,Cases reported from Village Machhurai
+2022,27,Telangana,Jogulamba Gadwal,Acute Diarrhoeal Disease,38,00,2022-07-07,2022-07-09,Completed,"Cases reported from Vedanagar, beside"
+2022,27,Telangana,Jogulamba Gadwal,Acute Diarrhoeal Disease,65,00,2022-07-28,2022-08-07,Completed,Cases reported from TSWRS Ghattu Mandal of
+2022,27,Uttarakhand,Rudraprayag,Acute Diarrhoeal Disease,12,00,2022-07-04,2022-07-10,Under Surveillance,"Cases reported from Village Taali, Tehsil"
+2022,27,Uttar Pradesh,Rae Bareli,Chickenpox,25,00,2022-07-02,2022-07-07,Completed,Cases reported from Gandhi Sewa Niketan Chak
+2022,27,Jharkhand,Simdega,Malaria,148,1,,,Completed,"Cases reported from village Nawagaon of HSC Pado, CHC"
+2022,27,Kerala,Ernakulam,Dengue,85,00,,,Under Surveillance,Under Surveillance
+2022,27,Kerala,Thrissur,Dysentery,01,00,,,Under Surveillance,Under Surveillance
+2022,27,Kerala,Kollam,Dengue,42,00,2022-06-16,,Under Surveillance,"Cases reported from Sakthikulangara, Sakthikulangara,"
+2022,27,Madhya Pradesh,Khargone,Acute Diarrhoeal Disease,19,00,2022-07-01,,,"Cases reported from village Bither, PHC Balakwada, Block"
+2022,27,Mizoram,Aizawl,Kala-Azar,1,0,2022-06-01,,,"Cases reported from Sihphir village, Aizawl district. Case"
+2022,27,Mizoram,Aizawl,Acute Diarrhoeal Disease,24,0,2022-06-22,,,"Cases reported from Thingsulthliah village, Aizawl district."
+2022,27,Odisha,Jharsuguda,Acute Diarrhoeal Disease,21,1,2022-01-28,,,"Cases reported from Village Kuhamunda, Lakhanpur"
+2022,27,Tamil Nadu,Thiruvarur,Food Poisoning,12,00,2022-06-25,,,"Cases reported from from Radhanallur Village, Komal"
+2022,27,Telangana,Hyderabad,Acute Diarrhoeal Disease,65,00,2022-06-27,,Under Control,"Cases reported from Ghattutswrs, PHC Ghatu Jogulamba"
+2022,17,Assam,Nagaon,Chickenpox,13,00,,2022-04-30,Under Surveillance,Under Surveillance
+2022,17,Gujarat,Bhavnagar,Crimean-Congo Hemorrhagic Fever,01,01,,2022-04-25,Under Surveillance,Under Surveillance
+2022,17,Jharkhand,Godda,Measles,14,00,,2022-04-28,Under Surveillance,Under Surveillance
+2022,17,Karnataka,Hassan,Acute Diarrhoeal Disease,40,00,2022-04-24,,Under Control,"Cases reported from Taluk Holenarsipura,"
+2022,17,Karnataka,Kodagu,Food Poisoning,50,00,2022-04-28,,Under Control,"Cases reported from Taluk Madikeri, District"
+2022,17,Kerala,Kollam,Acute Diarrhoeal Disease,63,00,2022-04-29,2022-05-04,Under Surveillance,"Cases reported from Kalakkode, Parippally,"
+2022,17,Kerala,Kasaragod,Acute Diarrhoeal Disease,58,01,2022-05-01,2022-05-04,Under Surveillance,"Cases reported from CHC Cheruvathur, District"
+2022,17,Kerala,Kannur,Food Poisoning,26,00,2022-04-24,2022-04-27,Under Surveillance,Cases reported from PHC Kunnothparamba
+2022,17,Odisha,Angul,Food Poisoning,85,00,2022-04-29,2022-05-02,Under Control,"Cases reported from Village Bajapur, SC Tusar,"
+2022,17,Odisha,Gajapati,Chickenpox,25,00,2022-04-29,2022-05-02,Under Control,"Cases reported Village Madda, SC Tumba, Block"
+2022,17,Odisha,Ganjam,Acute Diarrhoeal Disease,29,00,2022-04-26,2022-04-28,Under Control,"Cases reported from Village Badagada, and"
+2022,17,Odisha,Jajpur,Food Poisoning,41,00,2022-05-02,2022-05-03,Under Surveillance,"Cases reported from Village Jhatiapada, SC"
+2022,17,Odisha,Nuapada,Food Poisoning,100,00,2022-04-28,2022-04-29,Under Control,"Cases reported from Litisargi, Boden, District"
+2022,17,Rajasthan,Pali,Food Poisoning,42,00,2022-04-27,2022-04-28,Under Control,"Cases reported from Medical College Pali,"
+2022,17,Rajasthan,Sirohi,Acute Encephalitis Syndrome,12,07,2022-04-22,2022-04-23,Under Control,Cases reported from Village Fulabai Kheda &
+2022,17,Tamil Nadu,Ariyalur,Acute Diarrhoeal Disease,17,00,2022-04-28,2022-05-02,Under Surveillance,"Cases reported from Village Ward 5, HSC KK"
+2022,17,Tamil Nadu,Krishnagiri,Food Poisoning,11,00,2022-04-29,2022-04-30,Under Surveillance,Cases reported from Village Moranahalli (govt.
+2022,17,Tamil Nadu,Madurai,Chickenpox,05,00,2022-04-26,2022-04-29,Under Surveillance,"Cases reported from Village/HSC S. Keelapatti,"
+2022,17,West Bengal,Howrah,Food Poisoning,120,00,2022-05-02,2022-05-03,Under Surveillance,Cases reported from Village Mukundo Dighi
+2022,17,West Bengal,Hooghly,Acute Diarrhoeal Disease,40,00,2022-04-25,2022-04-25,Under Surveillance,"Cases reported from Village Bheotia, Block"
+2022,17,Gujarat,Navsari,Acute Diarrhoeal Disease,21,00,,,Under Surveillance,Under Surveillance
+2022,17,Kerala,Ernakulam,Dengue,16,00,,,Under Surveillance,Under Surveillance
+2022,17,Rajasthan,Sri Ganganagar,Jaundice,28,01,2022-03-25,,Under Control,"Cases reported from PHC Arayan, Ward-3,4,6,16 Block"
+2022,37,Assam,Goalpara,Acute Diarrhoeal Disease,04,00,2022-09-16,2022-09-16,Under Control,Case reported from PHC/Block: Ambari Bazar
+2022,37,Gujarat,Anand,Acute Diarrhoeal Disease,10,00,2022-09-11,2022-09-15,Under Control,Cases with acute diarrhea and vomiting
+2022,37,Haryana,Nuh,Measles,30,00,2022-08-08,2022-09-16,Under Surveillance,Under Surveillance
+2022,37,Jharkhand,Sahebganj,Acute Diarrhoeal Disease,20,00,2022-09-10,2022-09-13,Under Control,Cases reported from Village –Faridpur HSc-
+2022,37,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,67,00,2022-09-10,2022-09-12,Under control,"Cases reported from Mandeval Village,"
+2022,37,Karnataka,Mandya,Food Poisoning,29,00,2022-09-16,2022-09-17,Under control,"Cases reported from Ambrarahalli village,"
+2022,37,Karnataka,Uttara Kannada,Leptospirosis,01,01,2022-09-12,2022-09-15,Under control,"Case reported from Belambar village, Belse"
+2022,37,Karnataka,Uttara Kannada,Leptospirosis,01,01,2022-09-14,2022-09-16,Under control,"Case reported from Apsarakonda village,"
+2022,37,Madhya Pradesh,Khargone,Food Poisoning,12,00,2022-09-11,2022-09-13,Under Control,12 Cases reported from Village Segaon Block
+2022,37,Kerala,Malappuram,Food Poisoning,15,00,2022-09-11,2022-09-20,Under Surveillance,Cases reported from Village/PHC
+2022,37,Madhya Pradesh,Rewa,Acute Diarrhoeal Disease,30,00,2022-09-07,2022-09-12,Under Control,"30 Cases reported from, Village- Dihiya,"
+2022,37,Telangana,Warangal,Acute Diarrhoeal Disease,33,00,2022-09-05,2022-09-12,Under Control,Cases reported from TSST Girls Ashram High
+2022,37,Uttarakhand,Rudra Prayag,Acute Diarrhoeal Disease,12,00,2022-09-08,2022-09-12,Under Control,"12 Cases reported from vill Patala, Block"
+2022,37,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,13,00,2022-09-07,2022-09-12,Under Control,"Cases reported from: Pathror (Karwar Basti),"
+2022,37,Uttar Pradesh,Hardoi,Diphtheria,04,04,2022-09-13,2022-09-15,Under Control,"Case reported from Sandi Road, Nagar"
+2022,37,Chhattisgarh,Gariyaband,Acute Diarrhoeal Disease,11,00,,,Under Control,"Cases presented with Diarrohea from Block Mainpur,"
+2022,37,Chhattisgarh,Rajnandgaon,Acute Diarrhoeal Disease,11,00,,,Under Control,"Cases reported from CHC –Khairagarh PHC-Atariya,"
+2022,37,Chhattisgarh,Rajnandgaon,Acute Diarrhoeal Disease,22,00,,,Under Control,"Cases reported from CHC-Mohla, PHC-Gotatola,"
+2022,37,Haryana,Nuh,Measles,19,00,,,Under Surveillance,Under Surveillance
+2022,37,Haryana,Nuh,Measles,05,00,,,Under Surveillance,Under Surveillance
+2022,37,Karnataka,Dakshina Kannada,H3N2,230,00,2022-09-07,,Under control,"Cases reported from Kinigoli village, Kateel PHC,"
+2022,37,Karnataka,Dakshina Kannada,Fever With Rash (Enterovirus),11,00,2022-09-08,,Under control,"Cases reported from Valachil Village, Adyar PHC,"
+2022,37,Kerala,Malappuram,Food Poisoning,09,00,2022-09-04,,Under Surveillance,"Cases reported from Village Kondotty, SC Kaloth, PHC"
+2022,37,Mizoram,Aizawl,Acute Diarrhoeal Disease,16,00,2022-09-01,,Under Control,"Cases reported from Sihphir village, Aizwal District. 16"
+2022,37,Rajasthan,Dausa,Acute Diarrhoeal Disease,115,00,2022-05-10,,Under Control,Cases reported from - DH Dausa with symptoms of pain
+2022,37,Rajasthan,Dausa,Acute Diarrhoeal Disease,22,00,2022-05-07,,Under Control,"Cases reported from BCMO Dausa with pain abdomen,"
+2022,38,Andaman and Nicobar Islands,South Andaman,Acute Diarrhoeal Disease,23,00,2022-09-17,2022-09-20,Under Control,"Cases reported to G.B. Pant Hospital, Port"
+2022,38,Bihar,Nalanda,Dengue,39,00,2022-09-20,2022-09-24,Under Control,Cases reported from PHC Rajgir with
+2022,38,Bihar,Purbi Champaran,Acute Diarrhoeal Disease,72,00,2022-09-24,2022-09-25,Under Control,Cases reported to Kesariya PHC with loose
+2022,38,Chhattisgarh,Mahasamund,Acute Diarrhoeal Disease,22,00,2022-09-20,2022-09-23,Under Control,Cases reported from Village- Barekel Khurd
+2022,38,Jharkhand,Jamtara,Measles,04,00,2022-08-24,2022-09-22,Under Control,Case Reported from village- Ringo-Chingo
+2022,38,Jharkhand,West Singhbhum,Malaria,11,00,2022-09-24,2022-09-25,Under Control,Cases reported from village Kenjara HSC
+2022,38,Karnataka,Hassan,Acute Diarrhoeal Disease,12,00,2022-09-22,2022-09-22,Under Control,"Cases reported from Taluk Hassan, District"
+2022,38,Karnataka,Kalaburagi,Cholera,07,00,2022-09-17,2022-09-19,Under Control,"Cases reported from Taluk Chincholi, District"
+2022,38,Karnataka,Kalaburagi,Leptospirosis,07,00,2022-09-18,2022-09-20,Under Control,"Case reported from Taluk Kalaburagi, District"
+2022,38,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,12,00,2022-09-21,2022-09-23,Under Control,"Cases reported from Taluk Jewargi, District"
+2022,38,Karnataka,Tumkur,Food Poisoning,16,00,2022-09-19,2022-09-20,Under Control,"Cases reported from Taluk Tumkur, District"
+2022,38,Madhya Pradesh,Mandla,Measles,05,00,2022-09-23,2022-09-23,Under Control,Cases presented with symptoms of fever and
+2022,38,Madhya Pradesh,Mandla,Rickettsial Scrub Typhus,06,00,2022-09-23,2022-09-23,Under Control,Cases presented with symptoms of fever and
+2022,38,Madhya Pradesh,Mandla,Acute Diarrhoeal Disease,05,00,2022-09-19,2022-09-19,Under Control,Cases reported from village Khodakhudra Sec.
+2022,38,Madhya Pradesh,Rewa,Acute Diarrhoeal Disease,32,02,2022-09-24,2022-09-24,Under Control,"Cases reported from Village- Salaiya, Block –"
+2022,38,Maharashtra,Bhandara,"Hand, Foot and Mouth Disease",19,00,2022-09-20,2022-09-20,Under Control,"Cases reported by Medical Officer, Ordinance"
+2022,38,Maharashtra,Chandrapur,Dengue,17,00,2022-09-19,2022-09-24,Under Control,"Cases Reported from Village Kolari, Sub"
+2022,38,Maharashtra,Chandrapur,Malaria,14,01,2022-09-22,2022-09-24,Under Control,"Cases Reported from Heti Ward, Sub Centre"
+2022,38,Maharashtra,Nanded,Acute Diarrhoeal Disease,56,00,2022-09-20,2022-09-21,Under Control,"Cases Reported from Ashram school, Jaldhara"
+2022,38,Meghalaya,East Khasi Hills,Acute Diarrhoeal Disease,142,00,2022-09-20,2022-09-20,Under Control,
+2022,38,Odisha,Nabarangpur,Acute Diarrhoeal Disease,10,00,2022-09-19,2022-09-22,Under Control,Cases reported from Village Bhatisalguda
+2022,38,Tamil Nadu,Thanjavur,Typhoid,29,00,2022-09-23,2022-09-23,Under Control,Cases reported from Koviladi & Sukkambar
+2022,38,Telangana,Kumuram Bheem Asifabad,Acute Diarrhoeal Disease,70,00,2022-09-19,2022-09-22,Under Control,Cases reported from Telangana Minority
+2022,38,Uttar Pradesh,Fatehpur,Rickettsial Scrub Typhus,11,00,2022-09-21,2022-09-25,Under Control,Cases presented with fever and rash. Out of 11
+2022,38,Uttar Pradesh,Hardoi,Fever,31,00,2022-09-23,2022-09-23,Under Control,"Cases reported from: vill-Jagdishpur, Block-"
+2022,38,Uttar Pradesh,Hardoi,Acute Diarrhoeal Disease,35,00,2022-09-18,2022-09-19,Under Control,Cases reported from: Kastoorbha gandhi
+2022,38,Assam,Goalpara,Japanese Encephalitis,03,00,,,Under Control,"Cases reported from PHC/Block: Dalgoma SD/ Matia, Chunari SD/ Lakhipur and Jaypur SHC/ Agia with complaints of Fever with Altered Sensorium. One CSF sample tested for IgM ELISA test at DPHL, Civil Hospital, Goalpara. District RRT Deployed, Fogging done in the village. Health education was given."
+2022,38,Assam,Kamrup,Food Poisoning,34,00,2022-09-14,,Under Control,Students of Puthimari Solamara ME School under
+2022,38,Jharkhand,Jamtara,Measles,03,00,2022-08-27,,Under Control,Cases reported from village- Sabanpur Under HSC
+2022,38,Kerala,Palakkad,Chickenpox,07,00,2022-09-14,,Under Surveillance,"Cases reported from Sabari School, PHC Thenkurissi,"
+2022,38,Rajasthan,Sikar,Food Poisoning,10,00,2022-09-10,,Under Control,"Cases of diarrhea, vomiting, Nausea, abdominal pain"
+2022,30,Chhattisgarh,Baloda Bazar,Food Poisoning,03,01,2022-07-29,2022-07-29,Under Control,"Cases reported from village Khursipar, CHC"
+2022,30,Chhattisgarh,Baloda Bazar,Acute Diarrhoeal Disease,12,00,2022-07-24,2022-07-26,Under Control,"Cases reported from PHC Dhansir, District"
+2022,30,Chhattisgarh,Baloda Bazar,Acute Diarrhoeal Disease,31,00,2022-07-22,2022-07-26,Under Control,"Cases reported from- PHC Pawni, District"
+2022,30,Chhattisgarh,Mahasamund,Acute Diarrhoeal Disease,20,00,2022-07-26,2022-07-28,Under Control,"Cases reported from Village-Bijemal, Sub-"
+2022,30,Chhattisgarh,Mahasamund,Acute Diarrhoeal Disease,29,00,2022-07-25,2022-07-25,Under Control,Cases reported from Village Village-Konda
+2022,30,Chhattisgarh,Raigarh,Acute Diarrhoeal Disease,49,00,2022-07-26,2022-07-27,Under Control,"Cases reported from CHC Sarangarh, District"
+2022,30,Jharkhand,East Singhbum,Chickenpox,22,00,2022-07-23,2022-07-25,Under Control,"Cases reported from Village Goglo, HSC-"
+2022,30,Karnataka,Ballari,Acute Diarrhoeal Disease,44,01,2022-07-23,2022-07-25,Under Control,"Cases reported from Gonal Village, SRR Pura"
+2022,30,Karnataka,Chitradunga,Acute Diarrhoeal Disease,29,00,2022-07-29,2022-07-29,Under Control,"Cases reported from Holalkere Moraji School,"
+2022,30,Karnataka,Mysuru,Fever of Unknown Origin (PUO),60,00,2022-07-29,2022-07-30,Under Control,Cases reported from Moraji Desai Residential
+2022,30,Madhya Pradesh,Damoh,Acute Diarrhoeal Disease,56,00,2022-07-27,2022-07-28,Under Control,Cases reported from Village Chorai (sector
+2022,30,Madhya Pradesh,Shivpuri,Acute Diarrhoeal Disease,14,00,2022-07-28,2022-07-29,Under Control,"Cases reported from village Sarvura, SHC"
+2022,30,Maharashtra,Washim,Cholera,02,00,2022-07-26,2022-07-28,Under Control,"Cases reported from Village Manoli, SC"
+2022,30,Mizoram,Serchhip,Food Poisoning,26,00,2022-07-28,2022-07-28,Under Control,"Cases reported from Kanan Venh locality,"
+2022,30,Odisha,Cuttack,Acute Diarrhoeal Disease,12,00,2022-07-27,2022-07-27,Under Control,"Cases reported from Village Gopamathura, SC"
+2022,30,Odisha,Balasore,Food Poisoning,12,00,2022-07-31,2022-08-01,Under Control,"Cases reported from Village Daruha, SC"
+2022,30,Odisha,Koraput,Acute Diarrhoeal Disease,08,00,2022-07-28,2022-07-31,Under Surveillance,"Cases reported from Village Tankua, SC"
+2022,30,Odisha,Nuapada,Cholera,35,00,2022-07-25,2022-07-26,Under Surveillance,"Cases reported from Village Jatgarh, GP"
+2022,30,Odisha,Subarnapur,Acute Diarrhoeal Disease,13,00,2022-07-23,2022-07-26,Under Control,"Cases reported from PHC Digsira, CHC"
+2022,30,Odisha,Subarnapur,Acute Diarrhoeal Disease,51,01,2022-07-22,2022-07-26,Under Control,"Cases reported from Village Suryamunda, SC"
+2022,30,Tamil Nadu,Nagapatinam,Food Poisoning,24,00,2022-07-28,2022-08-02,Under Control,"Cases reported from Village Urban, HSC"
+2022,30,Uttar Pradesh,Fatehpur,Dengue,09,00,2022-07-28,2022-07-28,Under Control,"Cases reported from Village Mugariyapur, PS-"
+2022,30,Uttar Pradesh,Kaushambi,Acute Diarrhoeal Disease,12,00,2022-07-28,2022-07-28,Under Control,"Cases reported from village Jathi, CHC kanaili,"
+2022,30,Chhattisgarh,Baloda Bazar,Acute Diarrhoeal Disease,19,00,,,Under Control,"Cases reported from- PHC Lahod, District Baloda Bazar."
+2022,30,Chhattisgarh,Mahasamund,Malaria,09,01,,,Under Control,"Cases reported from Village Ramsagar, Sub-Center-Raitum,"
+2022,30,Jharkhand,Jamtara,Chickenpox,06,00,,,Under Control,"Cases reported from Tetuliyatar, HSC Madnadih,"
+2022,30,Punjab,S.A.S Nagar,Acute Diarrhoeal Disease,90,00,2022-07-16,,Under Control,"Cases reported from Ranjit Nagar, Block Kharar, District"
+2022,30,Rajasthan,Pratapgarh,Dengue,11,00,2022-07-16,,Under Control,"Cases reported from Village-Sakthal, SC- Kachotiya, PHC-"
+2022,7,Gujarat,Ahmedabad,Acute Diarrhoeal Disease,67,00,,2022-02-17,Under Surveillance,Under Surveillance
+2022,7,Gujarat,Anand,Food Poisoning,53,00,,2022-02-18,Under Surveillance,Under Surveillance
+2022,7,Kerala,Wayanad,Mumps,30,00,,2022-02-16,Under Surveillance,Under Surveillance
+2022,7,West Bengal,Bardhaman,Acute Diarrhoeal Disease,89,00,2022-02-17,2022-02-18,Under Surveillance,Cases reported from Purba
+2022,7,Kerala,Trivandrum,Acute Diarrhoeal Disease,05,00,2022-02-14,,Under Surveillance,"Cases reported from UPHC Chaikottukonam, District"
+2022,7,West Bengal,Howrah,Viral Hepatitis-A,44,00,2022-02-02,,Under Surveillance,"Cases reported from Bhujanga Dhar Lane, Satyasadhan"
+2022,29,Bihar,Pashchim Champaran,Food Poisoning,14,0,2022-07-19,2022-07-19,Under Control,"Cases reported from APHC Bhairoganj, Sub"
+2022,29,Chhattisgarh,Janjgir Champa,Acute Diarrhoeal Disease,22,0,2022-07-16,2022-07-20,Under Control,"Cases reported from Village Madhuwa, Sub"
+2022,29,Karnataka,Chamarajanagar,Food Poisoning,12,00,2022-07-19,2022-07-20,Under Control,"Cases reported from Arepalya Village,"
+2022,29,Karnataka,Chitradurga,Food Poisoning,58,00,2022-07-21,2022-07-21,Under Control,"Cases reported from Taluk Chitradurga,"
+2022,29,Karnataka,Gadag,Chikungunya,21,00,2022-07-19,2022-07-21,Under Control,"Cases reported from Taluk Shirahatti, District"
+2022,29,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,33,00,2022-07-16,2022-07-18,Under Control,"Cases reported from Gopichand Tanda,"
+2022,29,Karnataka,Uttara Kannada,Food Poisoning,21,00,2022-07-18,2022-07-19,Under Control,"Cases reported from Haliyal Village, Taluk"
+2022,29,Madhya Pradesh,Sagar,Measles,5,0,2022-07-19,2022-07-19,Under Control,"Cases reported from Kesli Block, Village"
+2022,29,Madhya Pradesh,Sagar,Acute Diarrhoeal Disease,23,0,2022-07-18,2022-07-18,Under Control,"Cases reported from village – Talpura, PHC –"
+2022,29,Madhya Pradesh,Sehore,Acute Diarrhoeal Disease,15,0,2022-07-20,2022-07-20,Under Control,"Cases reported from CHC Budhni, PHC"
+2022,29,Odisha,Bargarh,Acute Diarrhoeal Disease,14,00,2022-07-20,2022-07-22,Under Control,"Cases reported from Village Sulsulia, SC"
+2022,29,Odisha,Nabarangpur,Acute Diarrhoeal Disease,8,00,2022-07-15,2022-07-21,Under Control,"Cases reported from Village Dalabeda, CHC"
+2022,29,Odisha,Mayurbhanj,Acute Diarrhoeal Disease,20,00,2022-07-16,,Under Control,"Cases reported from SC Chitadihi Dahikuti,"
+2022,29,Punjab,Mansa,Food Poisoning,13,00,2022-07-18,2022-07-18,Under Control,"Cases reported from village Bajewala, District"
+2022,29,Tamil Nadu,Kanyakumari,Food Poisoning,25,00,2022-07-21,2022-07-22,Under Control,Cases reported from Village Govt Kavimani
+2022,29,Tamil Nadu,Madurai,Measles,06,01,2022-07-21,2022-07-21,Under Control,"Cases reported from Village Vadukapatti, HSC"
+2022,29,Uttar Pradesh,Mirzapur,Acute Diarrhoeal Disease,26,1,2022-07-17,2022-07-18,Under Control,"Cases reported from village Kolha, Block"
+2022,29,Kerala,Palakkad,Chickenpox,10,00,,,Under Control,Cases reported from CHC Agali (EMRS Hostel Kila
+2022,29,Madhya Pradesh,Umaria,Acute Diarrhoeal Disease,07,01,2022-07-03,,Under Control,"Cases reported from Village Post Khaloundh, Block"
+2022,29,Telangana,Nirmal,Food Poisoning,106,00,2021-08-25,,Under Control,"Cases reported from PHC Basar, District Nirmal. Cases"
+2022,28,Jharkhand,Latehar,Measles,15,00,2022-07-12,2022-07-12,Under Control,Cases reported from Chandwa Block at
+2022,28,Karnataka,Hassan,Rabies,01,01,2022-07-11,2022-07-12,Under Control,"Case reported from Bhoovanahalli, Hasan"
+2022,28,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,13,00,2022-07-11,2022-07-13,Under Control,"Cases reported from Taluk Chincholi, District"
+2022,28,Karnataka,Uttar Kannada,Leptospirosis,01,01,2022-07-07,2022-07-13,Under Control,"Case reported from Belekeri Village, Taluk Ankola, District Uttar Kannada. Case presented with fever, malaise and headache. One blood sample was sent to KMC Manipal and tested positive for Leptospirosis by IgM ELISA. The deceased case was a 35 years old female. District RRT investigated the outbreak. Active case search and mass fever survey was carried out. Health education was given regarding the importance of rodent control measures and proper disposal of wastes."
+2022,28,Kerala,Kannur,Monkeypox,01,00,2022-07-14,2022-07-14,,Cases reported from various districts of Kerala –
+2022,28,Madhya Pradesh,Hoshangabad,Acute Diarrhoeal Disease,00,,,,"Cases reported from Village Kandrakhadi, Block","Cases reported from Village Kandrakhadi, Block"
+2022,28,Madhya Pradesh,Sagar,Acute Diarrhoeal Disease,00,,,,"Cases reported from Block Banda, District Sagar.","Cases reported from Block Banda, District Sagar."
+2022,28,Maharashtra,Chandrapur,Malaria,00,,,,Cases reported from Pahami Village in Kolsa SC,Cases reported from Pahami Village in Kolsa SC
+2022,28,Odisha,Bargarh,Acute Diarrhoeal Disease,05,00,2022-07-15,2022-07-18,Under Control,"Cases reported from Village Kendugudia, SC"
+2022,28,Tamil Nadu,Virudhunagar- Sivakasi,Dengue/Rickettsial Scrub Typhus,09,00,2022-07-16,2022-07-18,Under Control,"Cases reported from Village – Sanarpatti,"
+2022,28,Telangana,Nirmal,Food Poisoning,10,00,2022-07-15,2022-07-16,Under Control,"Cases reported from IIIT Basar, District Nirmal."
+2022,28,Uttar Pradesh,Mathura,Acute Diarrhoeal Disease,27,00,2022-07-09,2022-07-14,Under Control,"Cases reported from village Parkham, Sub"
+2022,28,Uttar Pradesh,Pratapgarh,Food Poisoning,48,00,2022-07-15,2022-07-15,Under Control,"Cases reported from Village Takiya Barista, PHC"
+2022,28,Uttarakhand,Udhamsingh Nagar,Acute Diarrhoeal Disease,39,00,2022-07-15,2022-07-17,Under Surveillance,Cases reported from Village Pipaliya 01 and
+2022,28,Jammu & Kashmir,Baramulla,Chickenpox,22,00,,,Under Control,"Cases reported from Government Primary School, Pathgam,"
+2022,28,Maharashtra,Pune,Dengue/Chikungunya,06,00,,,Under Control,Cases reported from Malegan BK village under Malegaon
+2022,28,Odisha,Angul,Acute Diarrhoeal Disease,85,00,,,Under Control,"Cases reported from Village Bajapur, Madhupur Block."
+2022,44,Jharkhand,Bokaro,Acute Diarrhoeal Disease,05,01,2022-11-04,2022-11-05,Under Control,"Cases reported from Village Bhaski, Sub district"
+2022,44,Karnataka,Dakshin Kannad,Viral Hepatitis-A,10,00,2022-11-03,2022-11-03,Under Control,"Cases reported from Village Montepadav, PHC"
+2022,44,Karnataka,Koppal,Chikungunya,45,00,2022-11-01,2022-11-06,Under Surveillance,Under Surveillance
+2022,44,Karnataka,Tumkur,Chickenpox,24,00,2022-10-31,2022-11-05,Under Surveillance,"Cases reported from Village Melekotte,"
+2022,44,Karnataka,Vijayanagara,Acute Diarrhoeal Disease,83,00,2022-11-01,2022-11-01,Under Control,"Cases reported from Vijayanagara H B Halli,"
+2022,44,Kerala,Ernakulam,Food Poisoning,22,00,2022-11-01,2022-11-07,Under Surveillance,"Cases reported from PHC Thuravur, Block"
+2022,44,Kerala,Malappuram,Food Poisoning,16,00,2022-10-29,2022-11-01,Under Surveillance,"Cases reported from PHC Chelembra, Block"
+2022,44,Kerala,Malappuram,Food Poisoning,70,00,2022-10-29,2022-11-01,Under Surveillance,"Cases reported from PHC/Block Vengara,"
+2022,44,Maharashtra,Pune,Dengue,07,01,2022-09-26,2022-11-01,Under Control,"Cases reported from Village Malegaon Bk,"
+2022,44,Maharashtra,Sangli,Dengue,36,01,2022-10-29,2022-10-31,Under Control,"Cases reported from A/P Waddi Taluka, District"
+2022,44,Tamil Nadu,Salem,Food Poisoning,29,00,2022-11-04,2022-11-05,Under Surveillance,Cases reported from Village Kamalapuram
+2022,44,Uttar Pradesh,Fatehpur,Leptospirosis,01,00,2022-11-03,2022-11-04,Under Control,"Cases reported from Village Chaudhrana,"
+2022,44,Andhra Pradesh,Srikakulam,Rickettsial Scrub Typhus,14,00,,,Under Control,"Cases reported from Appapuram village, PHC Laveru,"
+2022,44,Tamil Nadu,Coimbatore,Food Poisoning,13,00,2022-09-20,,Under Control,"Cases reported from Village Selakarachal, Subcentre"
+2022,44,Uttar Pradesh,Fatehpur,Dengue,06,01,2022-10-29,,Under Control,"Cases reported from Village Galatha, PS Aung Block-"
+2022,44,Uttarakhand,Dehradun,Dengue,24,00,2022-10-13,,Under Surveillance,"Cases reported from Dhakrani, Block Vikasnagar,"
+2022,16,Gujarat,Junagadh,Food Poisoning,64,00,,2022-04-18,Under Surveillance,Under Surveillance
+2022,16,Haryana,Panipat,Acute Diarrhoeal Disease,06,00,,2022-04-25,Under Control,"Cases reported from Village Deshraj Colony,"
+2022,16,Jharkhand,Godda,Measles,20,00,,2022-04-22,Under Surveillance,Under Surveillance
+2022,16,Jharkhand,Godda,Measles,14,00,2022-04-24,2022-04-28,Under Surveillance,"Cases reported from Thakurgangi, Malmandro,"
+2022,16,Kerala,Kannur,Food Poisoning,53,00,2022-04-22,2022-04-23,Under Surveillance,"Cases reported from Village Pazhassy, HSC"
+2022,16,Kerala,Kollam,Acute Diarrhoeal Disease,61,00,2022-04-24,2022-04-25,Under Surveillance,"Cases reported from Village Neendakara,"
+2022,16,Kerala,Trivandrum,Acute Diarrhoeal Disease,06,00,2022-04-19,2022-04-22,Under Surveillance,"Cases reported from Village Ulloor,"
+2022,16,Maharashtra,Solapur,Food Poisoning,31,00,2022-04-17,2022-04-19,Under Control,"Cases reported from SC Ranzani, PHC Alegaon,"
+2022,16,Odisha,Kandhamal,Acute Diarrhoeal Disease,11,00,2022-04-18,2022-04-22,Under Control,"Cases reported from Salpajodi Ashram School,"
+2022,16,Odisha,Sundargarh,Food Poisoning,26,00,2022-04-17,2022-04-18,Under Control,"Cases reported from Village Madhupur,"
+2022,16,Odisha,Ganjam,Cholera,23,00,2022-04-21,2022-04-24,Under Surveillance,"Cases reported from Village Padmapur, GP/SC"
+2022,16,Telangana,Nalgonda,Food Poisoning,60,00,2022-04-17,2022-04-18,Under Control,"Cases reported from Damaracherla, Tribal"
+2022,16,Tamil Nadu,Ariyalur,Measles,09,00,2022-04-18,2022-04-25,Under Control,Cases reported from Village Padugla St.
+2022,16,Tamil Nadu,Thiruvarur,Food Poisoning,41,00,2022-04-23,2022-04-26,Under Surveillance,Cases reported from Village Kandiyur
+2022,16,Tamil Nadu,Thanjavur,Food Poisoning,11,00,2022-04-22,2022-04-23,Under Surveillance,Cases reported from Village Orathandu TP-1
+2022,16,Uttarakhand,Dehradun,Viral Hepatitis-A,05,00,2022-04-21,2022-04-25,Under Surveillance,"Cases reported from AIIMS Rishikesh Dehradun,"
+2022,16,West Bengal,South 24 Parganas,Acute Diarrhoeal Disease,71,00,2022-04-19,2022-04-20,Under Surveillance,"Cases reported from Village Saradana,"
+2022,16,West Bengal,Bardhaman,Acute Diarrhoeal Disease,91,00,2022-04-18,2022-04-19,Under Surveillance,"Cases reported from Jamlpur, Bishnubati."
+2022,16,West Bengal,Howrah,Cholera,53,00,2022-04-17,2022-04-17,Under Control,"Cases reported from Village Sarda Doluipara, GP"
+2022,16,Jharkhand,Godda,Chickenpox,08,00,,,Under Surveillance,Under Surveillance
+2022,16,Kerala,Malappuram,Viral Hepatitis-A,20,00,,,Under Control,"Cases reported from Village Aliparamba, HSC Pariyapuram, Anamagad, PHC Alipparamba, Block Melattur, District Malappuram. Cases presented with loose stools, vomiting and abdominal pain. Five blood samples were sent to GMCH Manjeri. Of these, two samples were found positive for Hepatitis A by IgM ELISA. District RRT investigated the outbreak. Symptomatic treatment was given to all the cases. Chlorine tablets were distributed. Health education was given regarding importance of safe drinking water."
+2022,16,Meghalaya,East Khasi Hills,H1N1,129,00,2022-04-05,,Under Surveillance,"Cases reported from PHC Laitkynsew, District East Khasi"
+2022,16,Odisha,Bhadrak,Food Poisoning,37,00,2022-04-22,,Under Control,"Cases reported from Village Astaka, Dham nagar,"
+2022,4,Jharkhand,Godda,Measles,01,00,,2022-01-28,Under Surveillance,Under Surveillance
+2022,4,Jharkhand,Godda,Measles,16,00,,2022-01-30,Under Surveillance,Under Surveillance
+2022,4,Jharkhand,Hazaribagh,Japanese Encephalitis,01,00,,2022-01-25,Under Control,"Case reported from Village Birbir Bhuiya Tola,"
+2022,4,Jharkhand,Pakur,Measles,06,00,,2022-01-25,Under Surveillance,Under Surveillance
+2022,35,Bihar,Nalanda,Dengue,14,00,2022-09-01,2022-09-03,Under Control,"Cases reported from PHC Rajgir, Subdistrict-"
+2022,35,Karnataka,Koppal,Diphtheria,01,00,2022-09-02,2022-09-03,Under Control,"Case reported from Vanigeri village, Yalaburga"
+2022,35,Karnataka,Kalaburagi,Dengue,13,00,2022-09-01,2022-09-03,Under Control,Cases reported from Morarji Desai Minority
+2022,35,Karnataka,Shivamogga,Diphtheria,01,00,2022-08-28,2022-08-30,Under Control,"Case reported from Nagappa Keri, Gandhi"
+2022,35,Karnataka,Uttara Kannada,Leptospirosis,01,01,2022-08-31,2022-09-03,Under Control,"Case reported from Bisalcoppa Village, SIRSI"
+2022,35,Madhya Pradesh,Mandla,Acute Diarrhoeal Disease,06,00,2022-08-30,2022-08-30,Under Control,"Cases reported from Village Bahurpani,"
+2022,35,Odisha,Kalahandi,Cholera,17,01,2022-09-02,2022-09-04,Under Surveillance,Cases reported from Village Simelpadar
+2022,35,Odisha,Mayurbhanj,Acute Diarrhoeal Disease,13,00,2022-09-01,2022-09-05,Under Surveillance,"Cases reported from Madhuban, W.No-09,"
+2022,35,Uttarakhand,Dehradun,Viral Hepatitis,05,00,2022-08-26,2022-08-26,Under Control,Cases reported from Suraj Basti Chander Rd
+2022,35,Uttarakhand,Nainital,Measles,10,00,2022-08-30,2022-08-30,Under Control,Cases reported from Himalayan Academy
+2022,35,Uttarakhand,Udhamsingh Nagar,Chemical Gas Poisoning,38,00,2022-08-31,2022-08-31,Under Control,Cases reported from Scrap Godown in Azad
+2022,35,Uttarakhand,Udhamsingh Nagar,Measles,04,00,2022-08-29,2022-08-31,Under Control,"Cases reported from Rudrapur Kheda, District"
+2022,35,Uttar Pradesh,Ghaziabad,Food Poisoning,29,00,2022-09-01,2022-09-03,Under Control,"Cases reported from Kasba road, Muradnagar,"
+2022,35,Uttar Pradesh,Mirzapur,Acute Diarrhoeal Disease,04,02,2022-08-30,2022-08-31,Under Control,"Cases reported from Village Barbakpur, Block"
+2022,35,Uttar Pradesh,Mirzapur,Acute Diarrhoeal Disease,09,00,2022-08-31,2022-08-31,Under Control,"Cases reported from Dherhi, Subdistrict"
+2022,35,Uttar Pradesh,Mirzapur,Dengue,04,00,2022-08-20,2022-08-30,Under Control,"Cases reported from Surakhapuram Colony,"
+2022,35,Uttar Pradesh,Sitapur,Malaria,205,00,2022-08-27,2022-08-30,Under Control,"Cases reported from Village Narhi and Devipur,"
+2022,35,Uttar Pradesh,Sonbhadra,Acute Diarrhoeal Disease,13,00,2022-08-27,2022-09-01,Under Control,"Cases reported from Khaliyari, Madhupur,"
+2022,35,Jharkhand,Sahebganj,Dengue,01,00,,,Under Control,"Case reported from Barhait Bazar, CHC Barhait, District"
+2022,35,Maharashtra,Ahmednagar,Dengue,03,00,,,Under Control,"Cases reported from Vitha TR, Sub-district Akola, District"
+2022,35,Maharashtra,Ahmednagar,Dengue/Chikungunya,04,00,,,Under Control,"Cases reported from Baradgaon Sudrik, Sub- district Karjat,"
+2022,35,Uttarakhand,Nainital,Measles,06,00,,,Under Control,"Cases reported from UPHC Banboolpura, Subdistrict"
+2022,35,Uttarakhand,Pauri Garhwal,Acute Respiratory Infection,110,00,2022-08-25,,Under Control,"Cases reported from Tilla, Paithani, District Pauri Garhwal."
+2023,8,Gujarat,Navsari,Food Poisoning,18,00,2023-02-20,2023-02-21,Under Control,"Cases reported from Village Vanzna, Ahirvash"
+2023,8,Jammu & Kashmir,Badgam,Jaundice,08,00,2023-02-22,2023-02-25,Under Control,"Cases reported from village Chewdara, block"
+2023,8,Jammu & Kashmir,Badgam,Viral Hepatitis-A,09,00,2023-02-20,2023-02-23,Under Control,"Cases reported from Village Gondipora, block"
+2023,8,Kerala,Kannur,Food Poisoning,182,00,2023-02-24,2023-02-27,Under Surveillance,"Cases reported from Village Kanichar, SC"
+2023,8,Kerala,Kottayam,Monkeypox,01,00,2023-02-20,2023-02-20,Under Surveillance,"Cases reported from PHC Kanakkary, Block"
+2023,8,Karnataka,Bagalkote,Chickenpox,10,00,2023-02-21,2023-02-23,Under Surveillance,"Cases reported from Village Timmasagar,"
+2023,8,Karnataka,Yadgir,Chikungunya,13,00,2023-02-21,2023-02-22,Under Surveillance,"Cases reported from Village Vajjala,"
+2023,8,Madhya Pradesh,Betul,Acute Diarrhoeal Disease,31,00,2023-02-23,2023-02-24,Under Control,Cases reported from primary school in Village
+2023,8,Madhya Pradesh,Khargone,Acute Diarrhoeal Disease,46,00,2023-02-26,2023-02-26,Under Control,"Cases reported at New housing board colony,"
+2023,8,Odisha,Bargarh,Food Poisoning,14,00,2023-02-23,2023-02-23,Under Control,Cases reported from Village Bishipali under
+2023,8,Telangana,Narayanpet,Acute Diarrhoeal Disease,64,00,2023-02-21,2023-02-21,Under Control,"Cases reported from Village Mominapur, PHC"
+2023,8,Uttarakhand,Pithoragarh,Viral Hepatitis-A,56,00,2023-02-21,2023-02-26,Under Control,"Cases reported from PHC Egyardevi, District"
+2023,8,Assam,Lakhimpur,Acute Diarrhoeal Disease,28,00,,,Under Control,"Cases reported from Chawldhowaghat MPHC, Subdistrict"
+2023,8,Bihar,Patna,Measles,17,00,,,Under Control,"Cases reported from village Mahajee Paswan, Tola Gyaspur"
+2023,8,Jharkhand,Jamtara,Measles & Rubella,05,00,,,Under Control,"Cases reported from Health facility-Narayanpur, District"
+2023,8,Kerala,Malappuram,Acute Diarrhoeal Disease,20,00,2023-01-21,,Under Surveillance,"Cases reported from Village Angadippuram, SC Eranthod,"
+2023,8,Karnataka,Dakshin Kannada,Leptospirosis,01,01,2023-02-01,,Under Control,"Cases reported from Village Navoor, PHC/CHC Indabettu,"
+2023,8,Karnataka,Dakshin Kannada,Acute Diarrhoeal Disease,254,00,2023-02-06,,Under Control,"Cases reported from Village Padavu West, Subdistrict"
+2023,8,Karnataka,Hassan,Chickenpox,19,00,2023-02-06,,Under Control,"Cases reported from Mosale Hosahalli-CHC, District Hassan."
+2023,8,Karnataka,Raichur,Chikungunya,42,00,2023-02-16,,Under Surveillance,"Cases reported from Village Hosur Siddapur, PHC/CHC"
+2023,8,Madhya Pradesh,Shivpuri,Food Poisoning,111,00,2023-01-20,,Under Control,Cases reported from ward no-15 Fatehpur Someshwar
+2023,8,Maharashtra,Pune,Acute Diarrhoeal Disease,49,00,2023-02-09,,Under Control,"Cases reported from Village- Rajgurunagar, PHC –"
+2023,8,Tamil Nadu,Erode,Food Poisoning,102,00,2023-02-10,,Under Control,Cases reported from Karattur Middle School after Mid-day
+2023,8,Uttar Pradesh,Pratapgarh,Measles,06,00,2023-02-06,,Under Control,"Cases reported from Village Kutiliya, Block Mandhata, District"
+2023,8,Uttar Pradesh,Pratapgarh,Measles,05,00,2023-02-06,,Under Control,"Cases reported from Village Barista, Subdistrict Pratapgarh,"
+2022,26,Arunachal Pradesh,Kra Daadi,Acute Diarrhoeal Disease,20,0,2022-07-01,2022-07-02,Under Control,Cases reported from Government Residential
+2022,26,Chhattisgarh,Kabirdham,Food Poisoning,9,0,2022-06-27,2022-06-29,Under Control,"Cases reported from Block Kabirdham, Village"
+2022,26,Jharkhand,Giridih,Measles,02,00,2022-06-24,2022-06-29,Under Control,"Cases reported from Village Dhuraita, Jamua."
+2022,26,Karnataka,Bagalkote,Acute Diarrhoeal Disease,25,00,2022-07-01,2022-07-02,Under Control,"Cases reported from Taluk Badamii, District"
+2022,26,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,19,00,2022-06-26,2022-06-28,Under Control,"Cases reported from Taluk Sedam, District"
+2022,26,Karnataka,Mandya,Rabies,01,01,2022-06-24,2022-06-29,Under Control,"Case reported from Taluk S.R. Patna, District"
+2022,26,Madhya Pradesh,Bhopal,Chickenpox,03,00,2022-06-27,2022-06-28,Under Control,Cases reported from Health Facility Civil
+2022,26,Madhya Pradesh,Narsinghpur,Acute Diarrhoeal Disease,20,00,2022-06-30,2022-06-30,Under Control,"Cases reported from village- Naktua, block-"
+2022,26,Madhya Pradesh,Seoni,Acute Diarrhoeal Disease,35,00,2022-06-27,2022-07-01,Under Control,"Cases reported from Agariyakala village,"
+2022,26,Nagaland,Kiphire,Acute Diarrhoeal Disease,76,00,2022-07-02,2022-07-03,Under Control,"Cases reported from Village Semphure, Kiphire"
+2022,26,Odisha,Bargarh,Food Poisoning,95,00,2022-06-28,2022-06-29,Under Control,Cases reported from Khaliapali Sevashram
+2022,26,Tamil Nadu,Villupuram,Acute Diarrhoeal Disease,08,00,2022-06-28,2022-06-28,Under Control,"Cases reported from Village Marangayur, Mettu"
+2022,26,Telangana,Siddipet,Food Poisoning,132,00,2022-06-26,2022-06-27,Under Control,"Cases reported from Girls Hostel, Telangana"
+2022,26,Haryana,Nuh,Measles,18,00,,,Under Control,"Cases reported from Village Mahu Jalalpur khanpur Nuh, Santawari, Bhadas, SC Kankar Kheri, Mandikhere, Bhadas, PHC Nagina, CHC FP Jhirka. Cases presented with rashes, cough, conjunctivitis and coryza. District RRT investigated the outbreak. Five samples were sent to Maharishi Valmiki Infectious Hospital, Delhi and four samples were found positive for Measles by IgM ELISA. District RRT investigated the outbreak and all cases were given symptomatic treatment. Isolation of the cases was done and health education was given on the importance of immunization."
+2022,26,Kerala,Palakkad,Viral Hepatitis-A,05,00,,,Under Surveillance,Under Surveillance
+2022,26,Madhya Pradesh,Dhar,Malaria,10,00,2022-06-23,,Under Control,Cases reported from Gram Desh Waliya. Cases presented
+2022,26,Maharashtra,Chandrapur,Malaria,02,00,2022-06-06,,Under Surveillance,"Cases reported from Village Palebarsa, SC Pendhari, PHC"
+2022,26,Maharashtra,Sindhudurg (Kudal),Dengue,07,00,2022-06-15,,Under Surveillance,"Cases reported from Talkat Devulwadi, Taluk Dodamarg,"
+2022,26,Uttar Pradesh,Ghazipur,Acute Diarrhoeal Disease,03,01,2022-05-17,,Under Control,"Cases reported from Village Salarpur, SC Gosendepur,"
+2022,26,Uttar Pradesh,Ghazipur,Chickenpox,03,00,2022-04-13,,Under Control,"Cases reported from Village Nakhas, Ghazipur, SC"
+2022,26,Uttar Pradesh,Ghazipur,Chickenpox,05,00,2022-05-14,,Under Control,"Cases reported from Village Jivanchak, Ghazipur, SC"
+2022,26,Uttar Pradesh,Ghazipur,Chickenpox,15,00,2022-05-12,,Under Control,"Cases reported from Village Jauharpur, Post Bhurkura, SC"
+2022,26,Uttar Pradesh,Lucknow,Food Poisoning,6,0,2022-06-29,,Under Control,"Cases reported from CHC Mall Village, Raipur. Cases"

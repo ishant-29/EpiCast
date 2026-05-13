@@ -1,0 +1,56 @@
+<style>
+    @keyframes ringDraw { from { stroke-dashoffset: 283; } }
+    @keyframes fadeInUp { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+    .ring-label { animation: fadeInUp 0.5s ease both; }
+    .ring-label:nth-child(1) { animation-delay: 0.3s; }
+    .ring-label:nth-child(2) { animation-delay: 0.45s; }
+    .ring-label:nth-child(3) { animation-delay: 0.6s; }
+</style>
+<div style="padding: 24px; display: flex; flex-direction: column; align-items: center;">
+    <svg width="140" height="140" viewBox="0 0 100 100">
+        <!-- Background Track -->
+        <circle cx="50" cy="50" r="45" fill="none" stroke="var(--border-color)" stroke-width="2" />
+        
+        <!-- Low Risk -->
+        <circle cx="50" cy="50" r="45" fill="none" stroke="#6C7A5D" stroke-width="2.5" 
+                stroke-dasharray="[[ARC_L]] [[CIRC]]" stroke-dashoffset="-[[OFF_L]]" 
+                stroke-linecap="round" style="animation: ringDraw 1.2s cubic-bezier(0.19,1,0.22,1) both; animation-delay: 0.4s;" />
+        
+        <!-- Medium Risk -->
+        <circle cx="50" cy="50" r="45" fill="none" stroke="#BD883E" stroke-width="2.5" 
+                stroke-dasharray="[[ARC_M]] [[CIRC]]" stroke-dashoffset="-[[OFF_M]]" 
+                stroke-linecap="round" style="animation: ringDraw 1s cubic-bezier(0.19,1,0.22,1) both; animation-delay: 0.2s;" />
+                
+        <!-- High Risk -->
+        <circle cx="50" cy="50" r="45" fill="none" stroke="#AF4B3A" stroke-width="2.5" 
+                stroke-dasharray="[[ARC_H]] [[CIRC_MINUS_ARC_H]]" stroke-dashoffset="0" 
+                stroke-linecap="round" style="animation: ringDraw 0.8s cubic-bezier(0.19,1,0.22,1) both;" />
+
+        <text x="50" y="45" text-anchor="middle" font-family="'Fraunces', serif" font-size="16" fill="var(--text-main)" font-weight="500">[[N_TOTAL]]</text>
+        <text x="50" y="60" text-anchor="middle" font-family="'Inter', sans-serif" font-size="6" fill="var(--text-label)" text-transform="uppercase" letter-spacing="1">Districts</text>
+    </svg>
+    
+    <div style="width: 100%; margin-top: 24px; display: flex; flex-direction: column; gap: 8px;">
+        <div class="ring-label" style="display: flex; justify-content: space-between; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <div style="width: 8px; height: 3px; background: #AF4B3A; border-radius: 1px;"></div>
+                <span style="font-family: 'Inter', sans-serif; font-size: 0.72rem; color: var(--text-label); text-transform: uppercase;">Critical</span>
+            </div>
+            <span style="font-family: 'Fraunces', serif; font-size: 0.9rem; color: #AF4B3A;">[[N_HIGH]]</span>
+        </div>
+        <div class="ring-label" style="display: flex; justify-content: space-between; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <div style="width: 8px; height: 3px; background: #BD883E; border-radius: 1px;"></div>
+                <span style="font-family: 'Inter', sans-serif; font-size: 0.72rem; color: var(--text-label); text-transform: uppercase;">Elevated</span>
+            </div>
+            <span style="font-family: 'Fraunces', serif; font-size: 0.9rem; color: #BD883E;">[[N_MED]]</span>
+        </div>
+        <div class="ring-label" style="display: flex; justify-content: space-between; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <div style="width: 8px; height: 3px; background: #6C7A5D; border-radius: 1px;"></div>
+                <span style="font-family: 'Inter', sans-serif; font-size: 0.72rem; color: var(--text-label); text-transform: uppercase;">Nominal</span>
+            </div>
+            <span style="font-family: 'Fraunces', serif; font-size: 0.9rem; color: #6C7A5D;">[[N_LOW]]</span>
+        </div>
+    </div>
+</div>

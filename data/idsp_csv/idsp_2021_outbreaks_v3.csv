@@ -1,0 +1,742 @@
+year,week,state,district,disease,cases,deaths,start_date,report_date,status,comments
+2021,22,Gujarat,Navsari,Acute Diarrhoeal Disease,15,00,,2021-06-07,Under Surveillance,Under Surveillance
+2021,22,Gujarat,Sabarkantha,Jaundice,11,00,,2021-05-31,Under Surveillance,Under Surveillance
+2021,22,Gujarat,Surat,Acute Diarrhoeal Disease,108,06,,2021-05-31,Under Surveillance,Under Surveillance
+2021,22,Maharashtra,Bhandara,Acute Diarrhoeal Disease,108,00,,2021-06-04,Under Surveillance,Under Surveillance
+2021,22,Maharashtra,Pune,Chikungunya,06,00,,2021-06-06,Under Surveillance,Under Surveillance
+2021,22,West Bengal,Purba Bardhaman,Cholera,29,,,,31-02-21,"Cases reported from Village Tangeberia, Jougram, Jamalpur. Block and district RRT investigated the outbreak. 03 rectal swabs were sent to BMCH and growth of V. Cholera was found in all the samples. District RRT investigated the outbreak. Health Education was given."
+2021,22,West Bengal,Birbhum,Acute Diarrhoeal Disease,51,,,,01-06-21,Under Surveillance
+2021,22,Kerala,Ernakulam,Dengue,24,01,,,Under Surveillance,Under Surveillance
+2021,22,Kerala,Malappuram,Dengue,20,00,,,Under Surveillance,Under Surveillance
+2021,22,Meghalaya,West Khasi Hills,Food Poisoning,08,05,,,Under Surveillance,Under Surveillance
+2021,41,Assam,Nagaon,Leptospirosis,02,01,,2021-10-11,Under Surveillance,Under Surveillance
+2021,41,Karnataka,Ballari,Acute Diarrhoeal Disease,11,00,,2021-10-16,Under Control,"Cases reported from Taluk HB Halli, District"
+2021,41,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,15,00,,2021-10-11,Under Control,"Cases reported from Taluk Chittapur, District"
+2021,41,Karnataka,Kalaburagi,Cholera,05,00,2021-10-11,2021-10-11,Under Control,"Cases reported from Taluk Aland, District"
+2021,41,Maharashtra,Beed,Dengue,06,00,2021-10-13,2021-10-14,Under Surveillance,"Cases reported from PHC Kabadgalli, Taluk"
+2021,41,Punjab,SAS Nagar,Acute Diarrhoeal Disease,26,00,2021-10-17,2021-10-18,Under Surveillance,"Cases reported from Village Gulabgarh Road,"
+2021,41,Uttar Pradesh,Lucknow,Acute Diarrhoeal Disease,12,00,2021-10-11,2021-10-12,Under Surveillance,Case reported from Village Kashiram Colony
+2021,41,Uttarakhand,Haridwar,Dengue,172,00,2021-10-16,2021-10-18,Under Control,"Cases reported from Village Gadhrona, Block"
+2021,41,West Bengal,Purulia,Cholera,22,00,2021-10-13,2021-10-14,Under Control,"Cases reported from Village Tilagara, SC"
+2021,41,Assam,Darrang (Mangaldoi),Leptospirosis,02,01,,,Under Surveillance,Under Surveillance
+2021,41,Assam,Darrang (Mangaldoi),Rickettsial Scrub Typhus,01,01,,,Under Surveillance,Under Surveillance
+2021,41,Gujarat,Banaskantha,Epidemic Dropsy,07,03,,,Under Control,"Cases reported from Village/SC Kundi, Block Dhanera,"
+2021,41,Uttar Pradesh,Ghazipur,Dengue,12,00,,,Under Control,"Cases reported from Village Badaura, Malethi,"
+2021,41,Uttar Pradesh,Ghazipur,Food Poisoning,12,00,2021-09-18,,Under Control,"Case reported from Village /SC Bhikepur, Block Devkali."
+2021,41,Uttar Pradesh,Jhansi,Leptospirosis,08,00,2021-09-15,,Under Control,"Cases reported from Village Simraha, Block Badagaon,"
+2021,41,Uttar Pradesh,Kaushambi,Acute Diarrhoeal Disease,10,00,2021-09-27,,Under Control,"Cases reported from Village Fatehsah ka Purwa,"
+2021,41,West Bengal,North 24 Parganas,Cholera,1027,01,2021-09-07,,Under Control,Cases reported from Village Kamarhati Municipality/Ward
+2021,43,Arunachal Pradesh,Tawang,Chickenpox,12,00,,2021-10-27,Under Control,"Cases reported from Govt. Residential School,"
+2021,43,Karnataka,Tumakuru,Food Poisoning,29,00,,2021-10-29,Under Surveillance,Under Surveillance
+2021,43,Karnataka,Vijayapura,Acute Diarrhoeal Disease,17,00,,2021-10-25,Under Surveillance,Under Surveillance
+2021,43,Kerala,Kozhikode,Food Poisoning,21,00,,2021-10-26,Under Surveillance,Under Surveillance
+2021,43,Maharashtra,Beed,Fever,06,01,,2021-10-30,Under Surveillance,Under Surveillance
+2021,43,Maharashtra,Gadchiroli,Malaria,10,01,,2021-10-27,Under Surveillance,Under Surveillance
+2021,43,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,103,,,,26-10-21,"Cases reported from Village AP Top, SC Top,"
+2021,43,Odisha,Sundargarh,Acute Diarrhoeal Disease,16,,,,22-10-21,"Cases reported from Ward No.18, Patrapada, SC"
+2021,43,Tamil Nadu,Dindigul,Dengue,05,,,,25-10-21,"Cases reported from Village Amma Nagar W 10,"
+2021,43,Telangana,Kamareddy,Food Poisoning,136,,,,27-10-21,"Cases reported from Govt. Primary School,"
+2021,43,Uttar Pradesh,Ghazipur,Acute Diarrhoeal Disease,10,,,,23-10-21,"Cases reported from Village Khutan Bhabnauli, Block Devkali, District Ghazipur. District RRT investigated the outbreak. Health education was given."
+2021,43,Uttar Pradesh,Lucknow,Acute Diarrhoeal Disease,20,,,,26-10-21,"Cases reported from Nagar Panchayat Ward No. 2,3,6,7,10, CHC Itaunja, District Lucknow. District RRT investigated the outbreak. Health education was given."
+2021,43,Uttar Pradesh,Maharajganj,Food Poisoning,24,00,2021-10-25,2021-10-29,Under Surveillance,"Cases reported from Nagar Palika Nautanwa,"
+2021,43,Uttar Pradesh,Siddharth Nagar,Acute Diarrhoeal Disease,24,00,2021-10-26,2021-10-27,Under Control,"Cases reported from SC Hata Khas, PHC"
+2021,43,Assam,Darrang (Mangaldoi),Rickettsial Scrub Typhus,02,00,,,Under Surveillance,Under Surveillance
+2021,43,Maharashtra,Thane,Dengue,05,01,,,Under Surveillance,Under Surveillance
+2021,43,Uttar Pradesh,Auraiya,Fever,150,00,,,Under Surveillance,Under Surveillance
+2021,43,Uttar Pradesh,Ghazipur,Dengue,12,00,2021-10-05,,Under Surveillance,"Cases reported from Village Navavganj, SC Urban"
+2021,43,Uttar Pradesh,Muzaffarnagar,Measles,04,00,2021-07-12,,Under Control,"Cases reported from Village Kulheri, Nona, Block"
+2021,38,Assam,Lakhimpur,Measles,02,00,,2021-09-22,Under Surveillance,Under Surveillance
+2021,38,Gujarat,Surat,Cholera,28,00,,2021-09-27,Under Control,"Cases reported from Village Sayan, SC Sayan 2,"
+2021,38,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,66,00,,2021-09-26,Under Surveillance,Under Surveillance
+2021,38,Karnataka,Mysuru,Dengue,13,00,,2021-09-21,Under Control,Cases reported from Village Mysuru HD Kote
+2021,38,Maharashtra,Aurangabad,Fever of Unknown Origin (PUO),14,01,2021-09-19,2021-09-22,Under Control,
+2021,38,Maharashtra,Jalgaon,Fever of Unknown Origin (PUO),12,00,2021-09-18,2021-09-21,Under Surveillance,
+2021,38,Maharashtra,Nandurbar,Fever of Unknown Origin (PUO),17,01,2021-09-21,2021-09-23,Under Surveillance,
+2021,38,Punjab,Sangrur,Acute Diarrhoeal Disease,14,00,2021-09-24,2021-09-24,Under Control,
+2021,38,Tamil Nadu,Cuddalore,Food Poisoning,17,00,2021-09-20,2021-09-22,Under Control,
+2021,38,Tamil Nadu,Virudhunagar,Leptospirosis,13,00,2021-09-25,2021-09-29,Under Control,
+2021,38,Uttar Pradesh,Bareilly,Dengue,158,05,2021-09-23,2021-09-23,Under Control,Cases reported from Block Bhojipura & Urban
+2021,38,Assam,Lakhimpur,Leptospirosis,02,00,,,Under Surveillance,Under Surveillance
+2021,38,Maharashtra,Gadchiroli,Rickettsial Scrub Typhus,18,01,,,Under Control,"Cases reported from Village/SC Khursa, PHC Amirza, Block/District Gadchiroli. 18 Serum samples were sent to IGMC Nagpur for further lab analysis, out of which seven samples were found to be positive for Scrub Typhus by IgM ELISA. The deceased case was a 41 year old female. District RRT investigated the outbreak. Health education was given."
+2021,38,Meghalaya,East Garo Hills,Dengue,03,00,,,Under Surveillance,Under Surveillance
+2021,38,Uttar Pradesh,Hardoi,Fever of Unknown Origin (PUO),11,00,2021-09-12,,Under Surveillance,"Cases reported from Village Gajhadarpur, SC Teni, Block"
+2021,38,Uttar Pradesh,Hardoi,Fever of Unknown Origin (PUO),23,00,2021-09-12,,Under Surveillance,"Cases reported from Village/SC Aatdanpur, Block"
+2021,38,Uttar Pradesh,Kannauj,Dengue,20,00,2021-09-10,,Under Surveillance,"Cases reported from Village Teramallu, CHC & Block"
+2021,38,Uttar Pradesh,Kannauj,Dengue,22,00,2021-09-07,,Under Surveillance,"Cases reported from Village Mohallla Kajipur Teela,"
+2021,26,Assam,Bongaigaon,Japanese Encephalitis,01,01,,2021-07-03,Under Control,"Case reported from Village Kakoijana, SC"
+2021,26,Assam,Cachar,Japanese Encephalitis,01,01,,2021-07-03,Under Control,Case reported from Village Baijainpur pt 3 (Merua
+2021,26,Gujarat,Gandhi Nagar,Acute Diarrhoeal Disease,12,00,,2021-06-30,Under Surveillance,Under Surveillance
+2021,26,Gujarat,Kheda,Cholera,10,00,,2021-06-29,Under Control,"Cases reported from SC Kanipura, UHC Haridas,"
+2021,26,Jharkhand,Ranchi,Acute Diarrhoeal Disease,08,00,2021-06-28,2020-07-01,Under Surveillance,"Cases reported from Angara, Kanshitar. Cases"
+2021,26,Madhya Pradesh,Badwani,Acute Diarrhoeal Disease,17,00,2021-07-02,2021-07-03,Under surveillance,"Cases reported from PHC Anjad Ward NO-7,"
+2021,26,Kerala,Ernakulam,Food Poisoning,128,00,2021-06-30,2021-07-06,Under Control,"Cases reported from Pallarimangalam, PHC"
+2021,26,Kerala,Alappuzha,Food Poisoning,616,00,2021-06-28,2021-07-01,Under Surveillance,Cases reported from Municipality Alappuzha
+2021,26,Karnataka,Chitradurga,Food Poisoning,32,00,2021-06-28,2021-06-30,Under Control,Cases reported from Village Singenahalli
+2021,26,Karnataka,Davanagere,Acute Diarrhoeal Disease,31,00,2021-06-29,2021-06-29,Under Surveillance,"Cases reported from Village Lokikere, PHC/CHC"
+2021,26,Punjab,Patiala,Acute Diarrhoeal Disease,20,01,2021-06-29,2021-07-04,Under Surveillance,Cases reported from Village Pehar Kalan/ Pehar
+2021,26,West Bengal,Purulia,Acute Diarrhoeal Disease,37,00,2021-07-04,2021-07-04,Under Surveillance,"Cases reported from Village Bansagram, SC Bero,"
+2021,26,West Bengal,Jhargram,Food Poisoning,34,00,2021-07-01,2021-07-01,Under Surveillance,"Cases reported from Village Nagdi, SC Kapasita,"
+2021,26,Andhra Pradesh,Visakhapatnam,Food Poisoning,18,00,,,Under Surveillance,Under Surveillance
+2021,26,Assam,Dhemaji,Rickettsial Scrub Typhus,01,00,,,Under Control,"Cases reported from Village Pathalial, SC/PHC"
+2021,26,Assam,Lakhimpur,Japanese Encephalitis,01,00,,,Under Control,"Cases reported from Village Kutukai, SC/BPHC"
+2021,26,Assam,Lakhimpur,Japanese Encephalitis,01,01,,,Under Control,"Cases reported from Village Chutiakari, SC Chutiakari,"
+2021,26,Maharashtra,Aurangabad,Dengue,05,01,,,Under Control,"Cases reported from Village/SC Jaitpur, PHC Hatbur,"
+2021,26,Maharashtra,Nandurbar,Acute Diarrhoeal Disease,07,00,2021-06-19,,Under Control,"Cases reported from Village Pada Chandsaili, SC"
+2021,26,Maharashtra,Pune,Dengue,06,00,2021-06-24,,Under Surveillance,"Cases reported from Purandar, Village Supe Khurda, SC"
+2021,26,Kerala,Palakkad,Dengue,09,00,2021-06-10,,Under Surveillance,Cases reported from Village FWC Kuthirampatta and FWC
+2021,26,Kerala,Palakkad,Dengue,08,00,2021-06-10,,Under Surveillance,"Cases reported from SC Pokkanthoc, Venthapalayam,"
+2021,25,Bihar,Jahanabad,Japanese Encephalitis,01,01,,2021-06-24,Under Surveillance,Under Surveillance
+2021,25,Bihar,Jahanabad,Food Poisoning,19,00,,2021-06-24,Under Control,"Cases reported from Village–Amarpur, PHC–"
+2021,25,Madhya Pradesh,Khargon,Acute Diarrhoeal Disease,174,00,,2021-06-25,Under Control,"Cases reported from Village–Umariya, Block –"
+2021,25,Maharashtra,Nandurbar,Acute Diarrhoeal Disease,36,00,,2021-06-23,Under Control,"Cases reported from Ambedkar Colony, Prakasha"
+2021,25,Maharashtra,Sindhudurg (Kudal),Dengue,21,00,,2021-06-25,Under Control,"Cases reported from Village–Dodamarg, Talkat,"
+2021,25,Maharashtra,Sindhudurg (Kudal),Dengue,41,00,2021-06-24,2021-06-25,Under Control,"Cases reported from Village–Sawantwadi, Banda,"
+2021,25,Odisha,Balasore,Food Poisoning,12,00,2021-06-27,2021-06-28,Under Control,"Cases reported from Village - Basulia, SC/GP –"
+2021,25,Uttar Pradesh,Farrukhabad,Dengue,07,00,2021-06-26,2021-06-26,Under Control,"Cases reported from Village–Bahorikpur,"
+2021,25,Kerala,Kollam,Dengue,22,00,2021-06-07,,Under Surveillance,"Cases reported from Village – Kollam Corporation, HSC –"
+2021,25,Kerala,Palakkad,Dengue,16,00,2021-05-24,,Under Surveillance,"Cases reported from Village – Alanallur, HSC – Main"
+2021,25,Kerala,Thiruvananthap uram,Chikungunya,16,00,2021-06-15,,Under Control,Cases reported from Village – Keshavadasapuram Ward
+2021,25,Maharashtra,Kolhapur,Dengue,05,03,2021-06-15,,Under Control,"Cases reported from City–Ichalkaranji, UPHC–Tambemal,"
+2021,25,Maharashtra,Pune,Chikungunya,05,00,2021-06-14,,Under Surveillance,"Cases reported from Jejuri Urban Tal Purandar, Pune. 06"
+2021,25,West Bengal,Birbhum,Acute Diarrhoeal Disease,35,00,2021-06-17,,Under Surveillance,"Cases reported from Village–Beledanga, SC–Kanaipur,"
+2021,25,West Bengal,Birbhum,Cholera,51,00,2021-06-17,,Under Surveillance,"Cases reported from Village–Amazola (Majpara), SC–"
+2021,10,Assam,Dima Hasao,Rabies,01,01,,2021-03-10,Under Surveillance,Under Surveillance
+2021,10,Bihar,Jahanabad,Chickenpox,13,00,,2021-03-12,Under Control,"Cases reported from Village Birrah, SC Tilkai,"
+2021,10,Maharashtra,Kolhapur,Chikungunya,06,00,,2021-03-10,Under Control,"Cases reported from AP Sangwadewadi, SC"
+2021,10,Tamil Nadu,Madurai,Diphtheria,01,01,,2021-03-09,Under Control,The deceased was a 45 year old female who
+2021,10,West Bengal,Hooghly,Cholera,09,00,,2021-03-08,Under Surveillance,Under Surveillance
+2021,10,West Bengal,Hooghly,Acute Diarrhoeal Disease,43,00,2021-03-08,2021-03-10,Under Surveillance,
+2021,10,West Bengal,Purba Medinipur,Food Poisoning,95,00,2021-03-12,2021-03-12,Under Control,
+2021,10,West Bengal,Purba Medinipur,Food Poisoning,186,00,2021-03-10,2021-03-10,Under Control,
+2021,10,Assam,Darrang (Mangaldoi),Leptospirosis,01,00,,,Under Surveillance,Under Surveillance
+2021,52,Jharkhand,Pakur,Measles,12,00,,2021-12-29,Under Surveillance,Under Surveillance
+2021,52,Maharashtra,Jalgaon,Fever,13,00,,2021-12-31,Under Surveillance,Under Surveillance
+2021,46,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,12,00,,2021-11-17,Under Surveillance,Under Surveillance
+2021,46,Kerala,Kozhikode,Food Poisoning,14,00,,2021-11-22,Under Surveillance,Under Surveillance
+2021,46,Kerala,Wayanad,Food Poisoning,81,00,,2021-11-16,Under Surveillance,Under Surveillance
+2021,46,Maharashtra,Kolhapur,Cholera,03,00,2021-11-12,2021-11-17,Under Surveillance,"Cases reported from Village AP/SC Shiye, PHC"
+2021,46,Maharashtra,Raigad,Malaria,19,00,2021-11-11,2021-11-17,Under Surveillance,"Cases reported from Village at Talegoan, PHC"
+2021,46,Odisha,Sundargarh,Food Poisoning,98,00,2021-11-21,2021-11-26,Under Control,"Cases reported from Village/SC Kopanda, GP"
+2021,46,Odisha,Bargarh,Acute Diarrhoeal Disease,28,00,2021-11-21,2021-11-22,Under Control,"Cases reported from Village Kebad, SC"
+2021,46,Tamil Nadu,Thanjavur,Typhoid,19,00,2021-11-17,2021-11-18,Under Control,Cases reported from Govt Veterinary College
+2021,46,Tamil Nadu,Thirupathur,Food Poisoning,13,00,2021-11-16,2021-11-17,Under Control,"Cases reported from Village Somalapuram,"
+2021,46,Uttar Pradesh,Auraiya,Dengue,43,00,2021-11-18,2021-11-20,Under Surveillance,"Cases reported from Village Jaura Purwa, SC"
+2021,46,Uttar Pradesh,Ambedkar Nagar,Measles & Rubella,06,00,2021-11-11,2021-11-17,Under Surveillance,"Cases reported from Village Haidarabad, SC"
+2021,46,Uttar Pradesh,Kanpur,Zika Virus Disease,142,00,2021-10-23,2021-11-15,Under Surveillance,"Cases reported from Village Air Force Station,"
+2021,46,West Bengal,Murshidabd,Food Poisoning,152,00,2021-11-22,2021-11-23,Under Control,"Cases reported from Village Amlai, Bhaluipara,"
+2021,46,Jharkhand,Dhanbad,Acute Diarrhoeal Disease,31,00,,,Under Control,"Cases reported from Village Pandra, Bagti Nichetola, Polkera, Block Nirsa, District Dhanbad. Cases presented with loose stools. Water sample collected and sent to District Water Treatment Lab. The sample showed no growth. District RRT investigated the outbreak. Symptomatic treatment was given to all the cases. Chlorine tablets were distributed. Health education was given regarding importance of safe drinking water."
+2021,46,Uttarakhand,Uttarkashi,Viral Hepatitis,30,00,2021-11-20,,Under Surveillance,"Cases reported from Village Tikochi, GIC Tikochi, Block"
+2021,45,Gujarat,Navsari,Acute Diarrhoeal Disease,12,00,,2021-11-23,Under Control,"Cases reported from Village Gali Mantodi, SC"
+2021,45,Jharkhand,East Singhbhum,Acute Diarrhoeal Disease,23,00,,2021-11-13,Under Surveillance,Under Surveillance
+2021,45,Kerala,Kozhikode,Food Poisoning,21,01,,2021-11-13,Under Surveillance,Under Surveillance
+2021,45,Maharashtra,Kolhapur,Cholera,66,00,2021-11-08,2021-11-11,Under Surveillance,Cases reported from Village AP/SC Sawarde
+2021,45,Maharashtra,Satara,Chikungunya,05,00,2021-11-07,2021-11-12,Under Surveillance,"Cases reported from Village/SC/PHC Mhaswad,"
+2021,45,Odisha,Nabarangpur,Rickettsial Scrub Typhus,07,00,2021-11-10,2021-11-12,Under Control,"Cases reported from Village Dhodipani, Sahi,"
+2021,45,Punjab,SBS Nagar,Acute Diarrhoeal Disease,73,00,2021-11-09,2021-11-10,Under Control,"Cases reported from Village Pojewal, Block"
+2021,45,Punjab,Patiala,Food Poisoning,09,00,2021-11-11,2021-11-13,Under Control,Cases reported from Govt. Primary School
+2021,45,Tamil Nadu,Thanjavur,Leptospirosis,13,00,2021-11-10,2021-11-11,Under Control,"Cases reported from Village Devanodai, PHC"
+2021,45,Telangana,Kamareddy,Food Poisoning,31,00,2021-11-06,2021-11-08,Under Control,"Cases reported from Govt. Primary School,"
+2021,45,Telangana,Nirmal,Food Poisoning,60,00,2021-11-09,2021-11-10,Under Control,Cases reported from Village Morripeta SC
+2021,45,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,24,01,2021-11-05,2021-11-09,Under Control,Cases reported from Village Chhitampur
+2021,45,Uttar Pradesh,Ghazipur,Acute Diarrhoeal Disease,09,01,2021-11-09,2021-11-11,Under Surveillance,"Cases reported from Village Budhanpur, SC"
+2021,45,Uttar Pradesh,Kannauj,Zika Virus Disease,01,00,2021-11-10,2021-11-10,Under Surveillance,"Cases reported from Village Kapoorapur,"
+2021,45,Uttar Pradesh,Lucknow,Zika Virus Disease,06,00,2021-11-11,2021-11-12,Under Surveillance,"Cases reported from Village Phoolbagh, UCHC"
+2021,45,West Bengal,South 24 Parganas,Food Poisoning,192,00,2021-11-13,2021-11-14,Under Control,"Cases reported from Village Choto Kala Hazra,"
+2021,45,Jharkhand,Dhanbad,Acute Diarrhoeal Disease,15,00,,,Under Control,"Cases reported from Village Kharmo, Phuljhar, Maharajgunj, Panchayat Kataniya, Block Tundi, District Dhanbad. Cases presented with loose watery stools. Water sample was collected and sent to District Water Treatment Lab. No growth of any organism was found. District RRT investigated the outbreak. Symptomatic treatment was given to all the cases. Chlorine tablets were distributed. Health education was given regarding importance of safe drinking water."
+2021,45,Maharashtra,Satara,Dengue,14,00,,,Under Surveillance,Under Surveillance
+2021,45,Uttar Pradesh,Ballia,Acute Diarrhoeal Disease,14,00,2021-10-30,,Under Control,"Cases reported from Village Haripur, PHC Ratsar, Block"
+2021,45,Uttar Pradesh,Fatehpur,Measles,01,01,2021-07-29,,Under Control,"Cases reported from Village Meuna, PHC/Block Khajuha,"
+2021,45,Uttar Pradesh,Firozabad,Rubella,01,00,2021-09-03,,Under Control,"Case reported from Village Ambedkar Park Sector-3,"
+2021,45,Uttar Pradesh,Firozabad,Measles,07,00,2021-09-21,,Under Control,Cases reported from Village Nagla Bhau & Indrapuri
+2021,45,Uttar Pradesh,Gorakhpur,Measles & Rubella,67,00,2021-07-01,,Under Surveillance,"Cases reported from Village Khajani, District Gorakhpur."
+2021,45,West Bengal,Howrah,Dengue,290,00,2021-10-17,,Under Control,"Cases reported from Village Badebalia, GP Pantihal, Block"
+2021,24,Assam,Nagaon,Japanese Encephalitis,01,00,,2021-06-18,Under Control,"Case reported from Village Haidubi, PHC"
+2021,24,Gujarat,Banaskantha,Epidemic Dropsy,07,02,,2021-06-18,Under Surveillance,Under Surveillance
+2021,24,Gujarat,Morbi,Acute Diarrhoeal Disease,44,00,,2021-06-16,Under Control,"Cases reported from Halvad, Mathak,"
+2021,24,Odisha,Mayurbhanj,Acute Diarrhoeal Disease,18,00,,2021-06-26,Under Control,"Cases reported from Village Betnoti, Purunia,"
+2021,24,West Bengal,Burdhaman,Acute Diarrhoeal Disease,29,00,2021-06-17,2021-06-23,Under Surveillance,Under Surveillance
+2021,24,Kerala,Kozhikode,Dengue,24,00,,,Under Surveillance,Under Surveillance
+2021,24,Maharashtra,Karad,Dengue,13,00,,,Under Surveillance,Under Surveillance
+2021,24,Maharashtra,Satara,Dengue,15,00,,,Under Surveillance,Under Surveillance
+2021,24,Maharashtra,Satara,Dengue,11,00,2021-06-08,,Under Surveillance,"Cases reported from Village Dhanagarwadi, SC Kodoli,"
+2021,7,Assam,Barpeta,Measles,01,00,,2021-02-17,Under Surveillance,Under Surveillance
+2021,7,Assam,Dibrugarh,Rickettsial Scrub Typhus,03,01,,2021-02-20,Under Surveillance,Under Surveillance
+2021,7,Assam,Dhemaji,Rickettsial Scrub Typhus,01,00,,2021-02-20,,"Cases reported from Village Khalihamari, SC"
+2021,7,Assam,Golaghat,Rabies,01,01,,2021-02-20,Under Control,The deceased was a 4 year old female who
+2021,7,Karnataka,Bidar,Chikungunya,30,00,,2021-02-24,Under Control,"Cases reported from Village Gundur SC,"
+2021,7,Karnataka,Chikkaballapura,Rabies,01,01,,2021-02-25,,Case reported from Village Devasatanada
+2021,7,Kerala,Kasaragod,Leptospirosis,26,02,,2021-02-22,Under Surveillance,Under Surveillance
+2021,7,Odisha,Bhadrak,Food Poisoning,42,00,2021-02-18,2021-02-19,Under Control,"Cases reported from Village Beherasahi, CHC"
+2021,7,Odisha,Kendrapara,Food Poisoning,47,00,2021-02-21,2021-02-22,Under Control,Cases reported from Village Nimapur & Matia
+2021,7,Tamil Nadu,Madurai,Diphtheria,01,00,2021-02-16,2021-02-17,Under Surveillance,"Case reported from Village & HSC Thirunagar,"
+2021,7,Uttarakhand,Pauri Garhwal,Viral Hepatitis-A,05,00,2021-01-20,,Under Control,Cases reported from Village Uppar Chopra. 05
+2021,7,Karnataka,Mysuru,Diphtheria,01,01,,,Under Control,The deceased was a 15 year female who reported from
+2021,7,Maharashtra,Satara,Dengue,19,00,2020-12-16,,Under Control,"Cases reported from Village & SC Aatake, PHC Kale, Block"
+2021,5,Andhra Pradesh,Prakasam,Dog Bite,01,01,,2021-02-02,Under Control,The deceased was a 55 year old female who
+2021,5,Assam,Karbianglog (Diphu),Food Poisoning,202,00,,2021-02-03,Under Control,"Cases reported from Village Diphu Urban, DMCH"
+2021,5,Bihar,Supaul,Food Poisoning,40,00,,2021-02-08,Under Control,"Cases reported from Village Triveniganj, Pratapur"
+2021,5,Himachal Pradesh,Bilaspur,Acute Diarrhoeal Disease,309,00,,,Under Surveillance,Under Surveillance
+2021,5,Karnataka,Chamarajanagara,Chikungunya,15,00,,2021-02-06,Under Surveillance,Under Surveillance
+2021,5,Karnataka,Hassan,Acute Diarrhoeal Disease,14,00,,2021-02-03,Under Control,Cases reported from Village M. Hunasinakere
+2021,5,Karnataka,Mandya,Acute Diarrhoeal Disease,26,,,,04-02-21,"Cases reported from Nagamangala, Bindiganavile,"
+2021,5,Karnataka,Raichur,Acute Diarrhoeal Disease,18,,,,05-02-21,"Cases reported from Village Karigudda,"
+2021,5,Maharashtra,Satara,Chikungunya,20,,,,25-01-21,"Cases reported from Village & SC Wathar, PHC"
+2021,5,Maharashtra,Thane,Malaria,02,,,,06-01-21,"Cases reported from Village Aazminagar UHP,"
+2021,5,Meghalaya,East Khasi Hills,Acute Diarrhoeal Disease,05,,,,27-01-21,Cases reported from Village Mawlai Motsyiar. District RRT investigated the outbreak. Health education was given.
+2021,5,Meghalaya,South Garo Hills,Acute Diarrhoeal Disease,15,,,,07-01-21,"Cases reported from Village Upper Nekora,"
+2021,5,Odisha,Bolangir,Chikungunya,05,,,,30-01-21,"Cases reported from Village Nagaon-A, SC"
+2021,5,Odisha,Balangir,Chickenpox,05,,,,30-01-21,"Cases reported from Village Nagaon-A, SC"
+2021,5,Odisha,Jajpur,Acute Diarrhoeal Disease,35,,,,04-02-21,"Cases reported from Village Babalpur, SC Chandipur, Block Dasarathapur. District RRT investigated the outbreak. Health education given on proper hand-washing and personal hygiene."
+2021,5,Odisha,Puri,Acute Diarrhoeal Disease,350,,,,06-02-21,"Cases reported from Village Sahana, GP/SC &"
+2021,5,Uttar Pradesh,Amethi,Chickenpox,18,,,,30-01-21,"Cases reported from Village & SC Pure Pahalwan,"
+2021,5,Assam,Goalpara,Acute Diarrhoeal Disease,13,00,,,Under Surveillance,Under Surveillance
+2021,5,Maharashtra,Satara,Dysentery,35,00,,,Under Surveillance,Under Surveillance
+2021,5,Maharashtra,Satara,Dysentery,44,00,2021-01-10,,Under Surveillance,"Cases reported from Village, SC Korivale, PHC Indoli, Block"
+2021,51,Assam,Nagaon,Leptospirosis,01,01,,2021-12-23,Under Surveillance,Under Surveillance
+2021,51,Assam,Nagaon,Dengue,01,00,,2021-12-22,Under Surveillance,Under Surveillance
+2021,51,Jharkhand,Godda,Measles,02,00,,2021-12-25,Under Control,"Cases reported from Village Ratanpur, SC"
+2021,51,Jharkhand,Ranchi,Measles,02,00,2021-12-22,2021-12-22,Under Control,"Cases reported from Village Malgo, CHC/Block"
+2021,51,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,12,01,2021-12-20,2021-12-22,Under Surveillance,"Cases reported from AP/PHC Abdullat, SC Alat,"
+2021,51,Tamil Nadu,Kallakurichi,Acute Diarrhoeal Disease,19,00,2021-12-20,2021-12-20,Under Surveillance,Cases reported from Village/HSC
+2021,51,Tamil Nadu,Tiruchirappalli,Fever,16,00,2021-12-20,2021-12-21,Under Control,Cases reported from Village Visuvambal
+2021,51,Telangana,Nalgonda,Dengue,08,00,2021-12-20,2021-12-23,Under Control,"Cases reported from Khajira, Maram,"
+2021,51,Uttar Pradesh,Fatehpur,Jatropha Poisoning,35,00,2021-12-20,2021-12-21,Under Control,CaseS reported from Village Mandraon
+2021,51,Tamil Nadu,Tiruvallur,Acute Diarrhoeal Disease,13,00,,,Under Surveillance,Under Surveillance
+2021,51,Uttar Pradesh,Pilibhit,Chickenpox,29,00,,,Under Control,"Case reported from Village Kishni, Block Bisalpur, District Pilibhit. Cases presented with fever and maculopapular rash. The diagnosis was made clinically. Most of the affected were children under 10 years of age. District RRT investigated the outbreak. Health education was given and all the cases were isolated at home to contain the spread."
+2021,29,Andhra Pradesh,Kurnool,Acute Diarrhoeal Disease,41,03,,,Under Control,"Cases reported from Kodumur (M), Village/SC"
+2021,29,Assam,Nagaon,Japanese Encephalitis,01,00,,2021-07-20,Under Surveillance,Under Surveillance
+2021,29,Gujarat,Navsari,Acute Diarrhoeal Disease,31,00,,2021-07-25,Under Control,"Cases reported from Jalalpore Vesma, Dabhel."
+2021,29,Karnataka,Bellary,Leptospirosis,11,00,,2021-07-24,Under Control,"Cases reported from Village Hirehegdal,"
+2021,29,Karnataka,Mandya,Acute Diarrhoeal Disease,26,00,2021-07-26,2021-07-28,Under Control,"Cases reported from village T. Kagepura, PHC/CHC Talagavadi, Taluk Malavalli, District Mandya. One food sample and four water samples were sent to CCPA, PHI Bangalore for further lab analysis, the result is awaited. District RRT investigated the outbreak. Health education was given."
+2021,29,Punjab,Sangrur,Acute Diarrhoeal Disease,20,00,2020-07-24,2020-07-24,Under Surveillance,Under Surveillance
+2021,29,Assam,Bongaigaon,Japanese Encephalitis,02,00,,,Under Control,"Case reported from Village/SC Mulbari, BPHC Rangapani,"
+2021,29,Assam,Lakhimpur,Japanese Encephalitis,02,00,,,Under Surveillance,Under Surveillance
+2021,29,Haryana,Panchkula,Cholera,511,,,,13-07-21,Cases reported from Village Abheypur. 85 water samples
+2021,29,Jharkhand,Godda,Acute Diarrhoeal Disease,08,,,,14-07-21,"Cases reported from Maherma, Choura, Shantinagar. Cases presented with loose watery stool and low-grade fever. District RRT investigated the outbreak. Health education was given."
+2021,29,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,09,,,,21-07-21,"Cases reported from Village Sinbiya, CHC Sadar Chaibasa,"
+2021,29,Kerala,Palakkad,Dengue,11,,,,13-06-21,"Cases reported from Village Kottathara, SC Kottathara,"
+2021,29,Kerala,Ernakulam,Zika Virus Disease,01,,,,14-07-21,"Case reported from Malayidamthuruth, Vazhakkulam,"
+2021,29,Maharashtra,Chandrapur,Dengue,58,,,,03-07-21,"Cases reported from Village Ukharda, SC Nagari, PHC"
+2021,29,Maharashtra,Nagpur,Dengue,04,01,2021-07-10,,Under Surveillance,"Cases reported from Village Village Vihirgaon, (Kharbi),"
+2021,29,Andhra Pradesh,Kurnool,Acute Diarrhoeal Disease,41,03,,,Under Control,"Cases reported from Kodumur (M), Village/SC"
+2021,29,Assam,Nagaon,Japanese Encephalitis,01,00,,2021-07-20,Under Surveillance,Under Surveillance
+2021,29,Gujarat,Navsari,Acute Diarrhoeal Disease,31,00,,2021-07-25,Under Control,"Cases reported from Jalalpore Vesma, Dabhel."
+2021,29,Karnataka,Bellary,Leptospirosis,11,00,,2021-07-24,Under Control,"Cases reported from Village Hirehegdal,"
+2021,29,Karnataka,Mandya,Acute Diarrhoeal Disease,26,00,2021-07-26,2021-07-28,Under Control,"Cases reported from village T. Kagepura, PHC/CHC Talagavadi, Taluk Malavalli, District Mandya. One food sample and four water samples were sent to CCPA, PHI Bangalore for further lab analysis, the result is awaited. District RRT investigated the outbreak. Health education was given."
+2021,29,Punjab,Sangrur,Acute Diarrhoeal Disease,20,00,2020-07-24,2020-07-24,Under Surveillance,Under Surveillance
+2021,29,Assam,Bongaigaon,Japanese Encephalitis,02,00,,,Under Control,"Case reported from Village/SC Mulbari, BPHC Rangapani,"
+2021,29,Assam,Lakhimpur,Japanese Encephalitis,02,00,,,Under Surveillance,Under Surveillance
+2021,29,Haryana,Panchkula,Cholera,511,,,,13-07-21,Cases reported from Village Abheypur. 85 water samples
+2021,29,Jharkhand,Godda,Acute Diarrhoeal Disease,08,,,,14-07-21,"Cases reported from Maherma, Choura, Shantinagar. Cases presented with loose watery stool and low-grade fever. District RRT investigated the outbreak. Health education was given."
+2021,29,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,09,,,,21-07-21,"Cases reported from Village Sinbiya, CHC Sadar Chaibasa,"
+2021,29,Kerala,Palakkad,Dengue,11,,,,13-06-21,"Cases reported from Village Kottathara, SC Kottathara,"
+2021,29,Kerala,Ernakulam,Zika Virus Disease,01,,,,14-07-21,"Case reported from Malayidamthuruth, Vazhakkulam,"
+2021,29,Maharashtra,Chandrapur,Dengue,58,,,,03-07-21,"Cases reported from Village Ukharda, SC Nagari, PHC"
+2021,29,Maharashtra,Nagpur,Dengue,04,01,2021-07-10,,Under Surveillance,"Cases reported from Village Village Vihirgaon, (Kharbi),"
+2021,29,Andhra Pradesh,Kurnool,Acute Diarrhoeal Disease,41,03,,,Under Control,"Cases reported from Kodumur (M), Village/SC"
+2021,29,Assam,Nagaon,Japanese Encephalitis,01,00,,2021-07-20,Under Surveillance,Under Surveillance
+2021,29,Gujarat,Navsari,Acute Diarrhoeal Disease,31,00,,2021-07-25,Under Control,"Cases reported from Jalalpore Vesma, Dabhel."
+2021,29,Karnataka,Bellary,Leptospirosis,11,00,,2021-07-24,Under Control,"Cases reported from Village Hirehegdal,"
+2021,29,Karnataka,Mandya,Acute Diarrhoeal Disease,26,00,2021-07-26,2021-07-28,Under Control,"Cases reported from village T. Kagepura, PHC/CHC Talagavadi, Taluk Malavalli, District Mandya. One food sample and four water samples were sent to CCPA, PHI Bangalore for further lab analysis, the result is awaited. District RRT investigated the outbreak. Health education was given."
+2021,29,Punjab,Sangrur,Acute Diarrhoeal Disease,20,00,2020-07-24,2020-07-24,Under Surveillance,Under Surveillance
+2021,29,Assam,Bongaigaon,Japanese Encephalitis,02,00,,,Under Control,"Case reported from Village/SC Mulbari, BPHC Rangapani,"
+2021,29,Assam,Lakhimpur,Japanese Encephalitis,02,00,,,Under Surveillance,Under Surveillance
+2021,29,Haryana,Panchkula,Cholera,511,,,,13-07-21,Cases reported from Village Abheypur. 85 water samples
+2021,29,Jharkhand,Godda,Acute Diarrhoeal Disease,08,,,,14-07-21,"Cases reported from Maherma, Choura, Shantinagar. Cases presented with loose watery stool and low-grade fever. District RRT investigated the outbreak. Health education was given."
+2021,29,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,09,,,,21-07-21,"Cases reported from Village Sinbiya, CHC Sadar Chaibasa,"
+2021,29,Kerala,Palakkad,Dengue,11,,,,13-06-21,"Cases reported from Village Kottathara, SC Kottathara,"
+2021,29,Kerala,Ernakulam,Zika Virus Disease,01,,,,14-07-21,"Case reported from Malayidamthuruth, Vazhakkulam,"
+2021,29,Maharashtra,Chandrapur,Dengue,58,,,,03-07-21,"Cases reported from Village Ukharda, SC Nagari, PHC"
+2021,29,Maharashtra,Nagpur,Dengue,04,01,2021-07-10,,Under Surveillance,"Cases reported from Village Village Vihirgaon, (Kharbi),"
+2021,44,Kerala,Wayanad,Food Poisoning,48,00,,2021-11-08,Under Surveillance,Under Surveillance
+2021,44,Maharashtra,Gadchiroli,Malaria,01,01,,2021-11-02,Under Control,"Case reported from Village Bodankheda, SC"
+2021,44,Maharashtra,Thane,Dengue,01,01,,2021-11-03,Under Control,"Case reported from Village Jetha Compund,"
+2021,44,Punjab,Patiala,Acute Diarrhoeal Disease,49,06,,2021-11-05,Under Control,"Cases reported from Village Dheha Basti, SC"
+2021,44,Tamil Nadu,Ramanathapur am,Dengue,05,00,2021-10-30,2021-11-08,Under Surveillance,"Cases reported from Village Bharathi Nagar,"
+2021,44,West Bengal,Purulia,Acute Diarrhoeal Disease,25,00,2021-11-02,,Under Surveillance,"Cases reported from Village Mahulbera, SC"
+2021,44,Gujarat,Sabarkantha,Crimean-Congo Hemorrhagic Fever,01,00,,,Under Surveillance,Under Surveillance
+2021,44,Uttar Pradesh,Lalitpur,Measles,06,00,,,Under Surveillance,Under Surveillance
+2021,44,Uttar Pradesh,Mirzapur,Measles,23,00,2021-07-08,,Under Surveillance,"Case reported from Village Mavayia, Kamasin, Chandlik,"
+2021,44,Uttar Pradesh,Pratapgarh,Measles,05,00,,,Under Control,"Cases reported from Village Rampur Khajoor,"
+2021,44,Uttar Pradesh,Pratapgarh,Measles,05,00,2021-08-26,,Under Control,"Cases reported from Village Manehu, Sarai Raja,"
+2021,44,Uttar Pradesh,Pratapgarh,Measles,06,00,2021-07-05,,Under,"Cases reported from Village Bhadari Khas, SC Bhadari,"
+2021,28,Arunachal Pradesh,Lohit,Acute Diarrhoeal Disease,04,00,,2021-07-13,Under Control,"Cases reported from Village–Wakro, CHC–Wakro."
+2021,28,Assam,Darrang (Mangaldoi),Rickettsial Scrub Typhus,01,00,,2021-07-17,Under Surveillance,Under Surveillance
+2021,28,Bihar,Jahanabad,Food Poisoning,46,00,,2021-07-15,Under Control,Cases reported from Village–Sukiyawan (Mahadalit
+2021,28,Daman & Diu,Daman,Enteric Fever,11,00,,2021-07-16,Under Surveillance,Under Surveillance
+2021,28,Gujarat,Navsari,Acute Diarrhoeal Disease,12,00,,2021-07-17,Under Surveillance,Under Surveillance
+2021,28,Haryana,Yamuna Nagar,Acute Diarrhoeal Disease,13,00,2021-07-14,2021-07-19,Under Control,Cases reported from Village–Sawania Mohalla Near
+2021,28,Haryana,Panchkula,Cholera,440,01,2021-07-13,2021-07-19,Under Control,Cases reported from Village– Abheypur. Cases
+2021,28,Himachal Pradesh,Mandi,Acute Diarrhoeal Disease,65,00,2021-07-16,2021-07-21,Under Control,"Cases reported from Villages– Barin & Khallin,"
+2021,28,Jharkhand,Godda,Acute Diarrhoeal Disease,08,00,2021-07-14,2021-07-16,Under Surveillance,"Cases reported from Village–Shantinagar, SC–"
+2021,28,Madhya Pradesh,Khargon,Acute Diarrhoeal Disease,138,00,2021-07-13,2021-07-14,Under Control,"Cases reported from Village- Selda, PHC- Bamnala,"
+2021,28,Maharashtra,Akola,Malaria,21,00,2021-07-16,2021-07-16,Under Control,"Cases reported from Village-Wari (Bhairavgad),"
+2021,28,Maharashtra,Amravati,Dengue,05,00,2021-07-12,2021-07-13,Under Surveillance,"Cases reported from Village-Chamak, PHC-"
+2021,28,Maharashtra,Amravati,Food Poisoning,04,01,2021-07-11,2021-07-16,Under Surveillance,"Cases reported from Village-Rani Tamboli, SC-"
+2021,28,Maharashtra,Beed,Dysentery,135,00,2021-07-16,2021-07-18,Under Surveillance,"Cases reported from Village-Chinchala, PHC"
+2021,28,Maharashtra,Bhandara,Dengue,07,01,2021-06-26,2021-07-14,Under Control,"Cases reported from Village-Kharadi, SC-Kharabi,"
+2021,28,Maharashtra,Washim,Fever,10,00,2021-07-16,2021-07-16,Under Surveillance,Cases reported from Bendarwadi Pathanpura. 08
+2021,28,Odisha,Bhadrak,Food Poisoning,17,00,2021-07-15,2021-07-16,Under Control,"Cases reported from Chandabali, Aradi, Sundarpur."
+2021,28,Assam,Bongaigaon,Leptospirosis,01,00,,,Under Control,"Case reported from Village–Fulkumari (Riverine Area),"
+2021,28,Assam,Cachar,Japanese Encephalitis,01,00,,,Under Surveillance,Under Surveillance
+2021,28,Assam,Darrang (Mangaldoi),Food Poisoning,58,00,,,Under Control,"Cases reported from Village– Sarabari Barampur, SC–"
+2021,28,Assam,Nalbari,Japanese Encephalitis,01,00,,,Under Control,"Case reported from Village– Bajali Udaypur, PO–Barbari,"
+2021,28,Assam,Nalbari,Japanese Encephalitis,01,00,,,Under Control,"Cases reported from Ward No-11, PO–Nalbari Town,"
+2021,28,Kerala,Trivandrum,Zika Virus Disease,17,00,2021-07-07,,Under Surveillance,Cases reported from Karamana (Ward No:-45); Fort (Ward
+2021,28,Maharashtra,Nagpur,Dengue,09,00,2021-06-21,,Under Surveillance,"Cases reported from Village-Kalandri, SC-Borgaon, PHC-"
+2021,28,Maharashtra,Nagpur,Dengue,06,01,2021-06-25,,Under Surveillance,The deceased was a 14-year-old female who reported from
+2021,28,West Bengal,Birbhum,Cholera,43,00,2021-06-17,,Under Control,"Cases reported from Village– Beledanga, SC–Kanaipur,"
+2021,4,Karnataka,Ballari,Acute Diarrhoeal Disease,14,00,,2021-01-27,Under Control,"Cases reported from Sanjivarayana Kote. 07 water samples sent for testing, Water found unfit for drinking purpose. District RRT investigated the outbreak. Health education was given."
+2021,4,Karnataka,Hassan,Rabies,01,01,,2021-01-29,,The deceased reported from Village
+2021,4,Kerala,Ernakulam,Acute Diarrhoeal Disease,23,00,,2021-02-02,Under Surveillance,Under Surveillance
+2021,4,Madhya Pradesh,Nimach,Food Poisoning,16,00,,2021-01-25,Under Surveillance,Under Surveillance
+2021,4,Maharashtra,Gadchiroli,Malaria,10,01,,2021-01-27,Under Surveillance,Under Surveillance
+2021,4,Maharashtra,Kolhapur,"Hand, Foot and Mouth Disease",12,00,,2021-01-30,Under Surveillance,Under Surveillance
+2021,4,Puducherry,Puducherry,Dengue,13,,,,25-01-21,Cases reported from Puducherry district.
+2021,4,Tamil Nadu,Virudhunagar- Sivakasi,Dengue,07,,,,25-01-21,"Cases reported from Village Thulukkapatti, HSC"
+2021,4,Andhra Pradesh,Visakhapatnam,Acute Diarrhoeal Disease,07,00,,,Under Surveillance,Under Surveillance
+2021,4,Assam,Goalpara,Chickenpox,22,00,,,Under Surveillance,Under Surveillance
+2021,4,Karnataka,Raichur,Acute Diarrhoeal Disease,13,,,,20-01-21,"Cases reported from Village Belaguraki, PHC/CHC Badarali,"
+2021,4,Kerala,Thrissur,Melioidosis,01,,,,22-06-20,"Case reported from Village Paralam, HSC Mulhakara, PHC"
+2021,4,Tamil Nadu,Tirunelveli,Acute Diarrhoeal Disease,01,,,,19-01-21,"Cases reported from Village Anna Nagar-Ward 21, PHC"
+2021,42,Gujarat,Navsari,Acute Diarrhoeal Disease,05,00,,2021-10-21,Under Control,"Cases reported from Village Ward No. 4, SC"
+2021,42,Haryana,Kaithal,Acute Diarrhoeal Disease,38,00,,2021-10-25,Under Surveillance,Under Surveillance
+2021,42,Jharkhand,East Singhbhum,Acute Diarrhoeal Disease,04,00,,2021-10-19,Under Control,"Cases reported from Village Shankarda, CHC"
+2021,42,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,24,00,,2021-10-22,Under Surveillance,Under Surveillance
+2021,42,Karnataka,Gadag,Fever,09,00,,2021-10-18,Under Surveillance,Under Surveillance
+2021,42,Karnataka,Bengaluru Urban,Acute Diarrhoeal Disease,171,00,,2021-10-19,Under Control,"Cases reported from Village Hoovinayakanahalli,"
+2021,42,Karnataka,Mandya,Food Poisoning,152,,,,16-10-21,"Cases reported from Village/Taluk Mandya,"
+2021,42,Kerala,Kozhikode,Food Poisoning,21,,,,21-10-21,Cases reported from Village FHC Perumanna
+2021,42,Maharashtra,Beed,Fever,10,,,,19-10-21,"Cases reported from Village Sant Namdevnagar,"
+2021,42,Nagaland,Mon,Measles,04,,,,16-10-21,"Cases reported from Village Jakphang, Block"
+2021,42,Odisha,Koraput,Anthrax,03,,,,20-10-21,"Cases reported from Village Tukum, CHC"
+2021,42,Punjab,Kapurthala,Acute Diarrhoeal Disease,120,,,,18-10-21,"Cases reported from Village Sham Nagr, Shiv"
+2021,42,Telangana,Hyderabad,Food Poisoning,30,00,2021-10-20,2021-10-24,Under Surveillance,Cases reported from Village Govt Primary
+2021,42,Tamil Nadu,Pudukottai,Dengue,20,00,2021-10-21,2021-10-22,Under Surveillance,Cases reported from Village Ward No. 21(West
+2021,42,Tamil Nadu,Madurai,Acute Diarrhoeal Disease,21,00,,,Under Surveillance,"Cases reported from Village Kathapatti, PHC"
+2021,42,Tamil Nadu,Vellore,Acute Diarrhoeal Disease,28,00,2021-10-21,2021-10-22,Under Surveillance,"Cases reported from Village Mettukudisai,"
+2021,42,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,38,00,2021-10-21,2021-10-22,Under Surveillance,"Cases reported from Village Mushar Basti, Aloo"
+2021,42,Uttar Pradesh,Ghazipur,Acute Diarrhoeal Disease,43,00,2021-10-14,2021-10-22,Under Control,"Cases reported from Village Pah Saiyad Raja,"
+2021,42,Uttar Pradesh,Muzaffarnagar,Dengue,140,00,2021-08-31,2021-10-18,Under Surveillance,"Cases reported from Village Baghra, Budhana,"
+2021,42,Uttar Pradesh,Pratapgarh,Food Poisoning,11,00,2021-10-19,2021-10-20,Under Surveillance,Cases reported from Village Kajipur
+2021,42,Uttar Pradesh,Siddharth Nagar,Food Poisoning,12,01,2021-10-23,2021-10-23,Under Control,"Cases reported from Village Bansi Gonahadeeh,"
+2021,42,West Bengal,Birbhum,Acute Diarrhoeal Disease,38,00,,,Under Surveillance,"Cases reported from Village Kharikabad, SC/GP"
+2021,42,Jharkhand,Garhwa,Dengue,04,00,,,Under Surveillance,Under Surveillance
+2021,42,Kerala,Wayanad,Acute Diarrhoeal Disease,28,00,2021-10-10,,Under Surveillance,"Cases reported from Village Vythiri, SC Pookode, CHC"
+2021,42,Maharashtra,Thane,Dengue,05,01,2021-10-01,,Under Surveillance,"Cases reported from Village/SC Tembhivali, PHC"
+2021,42,Uttar Pradesh,Agra,Dengue,43,01,2021-09-09,,Under Surveillance,"Cases reported from Block Pinahat, Etmadpur & Khandoli,"
+2021,42,Uttar Pradesh,Auraiya,Fever,48,00,2021-10-04,,Under Surveillance,"Cases reported from Village Sonasi, SC Anantram,"
+2021,15,Meghalaya,East Garo Hills,Acute Diarrhoeal Disease,24,00,,2021-04-12,Under Control,Cases reported from Village Williamnagar Civil
+2021,15,West Bengal,South 24 Parganas,Acute Diarrhoeal Disease,120,01,,2021-04-04,Under Surveillance,Under Surveillance
+2021,15,West Bengal,South 24 Parganas,Acute Diarrhoeal Disease,55,00,,2021-04-23,Under Surveillance,Under Surveillance
+2021,16,Maharashtra,Satara,Dengue,07,00,,2021-04-24,Under Surveillance,Under Surveillance
+2021,16,West Bengal,South 24 Parganas,Acute Diarrhoeal Disease,146,00,,2021-04-18,Under Surveillance,Under Surveillance
+2021,16,Kerala,Kottayam,Dengue,19,00,,,Under Surveillance,"Cases reported from Village Elamkadu, HSC Ward 6 & 7, PHC CHC Kootickel, Block CHC Erumeli. Blood sample was sent for lab analysis to CHC Kootikel and was found to be positve for Dengue by IgM ELISA. District RRT investigated the outbreak. Heath education was given."
+2021,16,Maharashtra,Ahmednagar,Chikungunya,03,01,,,Under Control,"Cases reported from Village Lonimavla, PHC Alkuti, Taluka"
+2021,16,Maharashtra,Ahmednagar,Chikungunya,13,00,,,Under Surveillance,Under Surveillance
+2021,16,Maharashtra,Satara,Dengue,31,01,,,,"Cases reported from Village & SC Kasar Shirambe, PHC"
+2021,17,Odisha,Koraput,Acute Diarrhoeal Disease,09,00,,2021-05-05,Under Control,"Cases reported from Village Kaliajhola, SC"
+2021,17,Odisha,Nayagarh,Acute Diarrhoeal Disease,31,01,,2021-05-01,Under Control,"Cases reported from Village & SC K. Bankatara,"
+2021,30,Assam,Cachar,Japanese Encephalitis,01,,2021-07-20,2021-07-29,Under Surveillance,Under Surveillance
+2021,30,Assam,Darrang (Mangaldoi),Acute Encephalitis Syndrome,01,,2021-07-15,2021-07-28,Under Surveillance,Under Surveillance
+2021,30,Assam,Lakhimpur,Acute Encephalitis Syndrome,01,,2021-07-22,2021-07-31,Under Control,"Case reported from Village-Da-Dhora Amguri,"
+2021,30,Assam,Nagaon,Japanese Encephalitis,01,00,2021-07-30,2021-07-31,Under Surveillance,"Case reported from Village- Putoni Hatigaon,"
+2021,30,Assam,Udalguri,Japanese Encephalitis,01,00,2021-07-27,2021-07-29,Under Control,"Case reported from Village- Dhunsiri Tea Estate,"
+2021,30,Assam,Udalguri,Acute Encephalitis Syndrome,01,01,2021-07-25,2021-07-29,Under Control,"Case reported from Village- Kolbari, Sastrapra,"
+2021,30,Gujarat,Kheda,Food Poisoning,24,00,2021-07-29,2021-07-29,Under Surveillance,"Cases reported from Village-Mirzapur, SC-"
+2021,30,Gujarat,Panchmahal,Acute Encephalitis Syndrome,01,01,2021-07-31,2021-08-02,Under Surveillance,"Case reported from Village-Bhakhar ni Muvadi,"
+2021,30,Haryana,Panchkula,Cholera,521,01,2021-07-13,2021-08-04,Under Surveillance,"Cases reported from Village– Abheypur,"
+2021,30,Haryana,Yamuna Nagar,Acute Diarrhoeal Disease,31,00,2021-07-31,2021-08-02,Under Control,"Cases reported from Village–Azizpur Kalan, SC-"
+2021,30,Jammu & Kashmir,Ramban,Food Poisoning,95,01,2021-07-27,2021-08-02,Under Surveillance,"Cases reported from NTPHC Kaskoot, SC-"
+2021,30,Jharkhand,Godda,Acute Diarrhoeal Disease,12,00,2021-07-31,2021-08-01,Under Surveillance,"Cases reported from Village- Dhankunda,"
+2021,30,Kerala,Ernakulam,Zika Virus Disease,01,00,2021-07-24,2021-08-02,Under Control,"Case reported from Malayidamthuruth, THQH"
+2021,30,Maharashtra,Ahmednagar,Fever,07,00,2021-07-26,2021-07-26,Under Surveillance,"Cases reported from Village-Sirasgaon,"
+2021,30,Maharashtra,Bhandara,Fever,06,00,2021-07-19,2021-07-30,Under Surveillance,"Cases reported from Village & SC-Mangali,"
+2021,30,Maharashtra,Buldhana,Dengue,07,00,2021-07-01,2021-07-28,Under Control,Cases reported from Village-Amdapur ward no.4
+2021,30,Maharashtra,Chandrapur,Fever,69,02,2021-07-19,2021-07-30,Under Surveillance,"Cases reported from Village-Nanda, SC-Bibi,"
+2021,30,Maharashtra,Gadchiroli,Malaria,04,01,2021-07-24,2021-07-26,Under Surveillance,"Cases reported from Village-Gangnur, SC-"
+2021,30,Maharashtra,Jalgaon,Fever,12,00,2021-07-20,2021-07-27,Under Surveillance,"Cases reported from Village- Kajgaon, PHC-"
+2021,30,Maharashtra,Nasik,Chikungunya,53,00,2021-06-18,2021-07-29,Under Surveillance,Under Surveillance
+2021,30,Maharashtra,Osmanabad,Dengue,04,00,2021-07-23,2021-07-28,Under Surveillance,Under Surveillance
+2021,30,Maharashtra,Pune,Chikungunya,05,00,2021-07-22,2021-07-29,Under Surveillance,Under Surveillance
+2021,30,Punjab,Mansa,Chickenpox,04,00,2021-08-02,2021-08-02,Under Control,"Cases reported from Village-Ralli, Budhlada,"
+2021,21,Haryana,Faridabad,Measles,05,00,,,Under Control,"Cases reported from Village – Bhadkhal, PHC Anangpur."
+2021,21,Kerala,Ernakulam,,09,00,,,Under Surveillance,Under Surveillance
+2021,21,Kerala,Kozhikode,Dengue,64,00,,,Under Surveillance,Under Surveillance
+2021,1,Kerala,Ernakulam,Acute Diarrhoeal Disease,92,00,,2021-01-06,Under Control,"Cases reported from Village/PHC Thrikkakara,"
+2021,1,Maharashtra,Ahmednagar,Food Poisoning,104,01,,2021-01-04,Under Control,"Cases reported from Village Taklimiya, Block"
+2021,1,Tamil Nadu,Dharmapuri,Acute Diarrhoeal Disease,17,00,,2021-01-07,Under Control,"Cases reported from Villages Belarahalli,"
+2021,1,West Bengal,Howrah,Food Poisoning,47,00,,2021-01-07,Under Control,Cases reported from urban area Makardah city &
+2021,12,Assam,Cachar,Rabies,02,02,,2021-03-25,Under Control,The deceased were a 31 year old male who
+2021,12,Assam,Golaghat,Rabies,02,02,,2021-03-26,Under Surveillance,Under Surveillance
+2021,12,Maharashtra,Satara,Acute Diarrhoeal Disease,80,00,,2021-03-24,Under Surveillance,Under Surveillance
+2021,12,Meghalaya,Ri Bhoi,Acute Diarrhoeal Disease,32,00,,2021-03-22,Under Control,Cases reported from Hostel (Gram Tarang
+2021,12,Odisha,Kalahandi,Acute Diarrhoeal Disease,12,00,,2021-03-27,Under Surveillance,"Cases reported from Village Padampur, SC GP Rengsapali, Golamunda. Cases presented with vomiting. District RRT investigated the outbreak. Health Education was given."
+2021,12,Odisha,Nawarangpur,Chickenpox,05,00,2021-03-25,2021-03-27,,"Cases reported from Village Rajamatu, SC"
+2021,12,Odisha,Angul,Food Poisoning,127,00,2021-03-24,2021-03-25,Under Control,"Cases reported from Village Rodasingha, GP/SC"
+2021,12,West Bengal,South 24 Parganas,Acute Diarrhoeal Disease,57,00,2021-03-25,2021-03-31,Under Surveillance,"Cases reported from PLB Bhata, SONA Bhata,"
+2021,12,West Bengal,Purba Medinipur,Food Poisoning,503,00,2021-03-24,2021-03-25,Under Control,"Cases reported from Area Kumarchak Jana,"
+2021,12,West Bengal,South 24 Parganas,Acute Diarrhoeal Disease,32,00,2021-03-22,2021-03-25,Under Surveillance,Cases reported from Villages Katra Monohorpur
+2021,12,West Bengal,North 24 Parganas,Acute Diarrhoeal Disease,93,,,,19-03-21,"Cases were reported from Village Kamalpur, GP"
+2021,12,Jharkhand,Pakur,Measles,11,00,,,Under Surveillance,Under Surveillance
+2021,12,Karnataka,Raichur,Acute Diarrhoeal Disease,11,00,,,Under Control,"Cases reported from Village Belaguraki, PHC & SC Badarali,"
+2021,32,Assam,Dima Hasao,Acute Encephalitis Syndrome,01,01,,2021-08-11,Under Control,"Case reported from Village – Kana Basti, PHC –"
+2021,32,Gujarat,Sabarkantha,Typhoid,34,00,,2021-08-13,Under Surveillance,Under Surveillance
+2021,32,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,215,00,,2021-08-13,Under Surveillance,Under Surveillance
+2021,32,Maharashtra,Thane,Chikungunya,06,00,,2021-08-13,Under Control,"Cases reported from Ramdev Park, UPHC- Ideal"
+2021,32,Tamil Nadu,Mayiladuthurai,Food Poisoning,54,00,2021-08-15,2021-08-16,Under Surveillance,"Cases reported from Village- Sethur, HSC-"
+2021,32,Uttar Pradesh,Lucknow,Cholera,138,01,2021-08-09,2021-08-12,Under Control,"Cases presented with Vomiting, Loose motions,"
+2021,32,Uttar Pradesh,Pratapgarh,Food Poisoning,09,00,2021-08-14,2021-08-14,Under Surveillance,"Cases reported from Village- Biraipur, SC, CHC"
+2021,32,Assam,Bongaigaon,Japanese Encephalitis,01,00,,,Under Control,"Case reported from Village-Paulpara, SC- Khudra Narikola, HI-Abhayapuri SD, PHC-Srijangram BPHC, District- Bongaigaon. Case presented with vomiting, headache and mild fever. CSF Sample was collected and found to be positive for Japanese Encephalitis by IgM ELISA. District RRT investigated the outbreak. Health education was given."
+2021,32,Karnataka,Ballari,Dengue,25,00,2021-08-04,,Under Control,"Cases were reported from Village- Basarkodu, PHC/CHC-"
+2021,32,Karnataka,Davanagere,Acute Diarrhoeal Disease,30,00,2021-08-09,,Under Surveillance,Cases were reported from Village & PHC/CHC-
+2021,32,Karnataka,Haveri,Acute Diarrhoeal Disease,48,00,2021-08-13,,Under Control,"Cases reported from Village & PHC/CHC- Hosaveerapur,"
+2021,32,Maharashtra,Osmanabad,Dengue,03,00,2021-07-20,,Under Surveillance,"Cases reported from Washi, Para, Pimpalgaon Lingi,"
+2021,32,Maharashtra,Satara,Dengue,10,00,2021-07-27,,Under Surveillance,"Cases reported from Village & SC- Kshetra Mahuli, PHC-"
+2021,32,Maharashtra,Raigad,Leptospirosis,06,00,2021-08-03,,Under,"Cases reported from Poladpur City, Tal- Poladpur, District- Raigad. District RRT investigated the outbreak. Health education was given."
+2021,32,Maharashtra,Raigad,Leptospirosis,05,00,2021-08-03,,Under Surveillance,"Cases reported from Village – Kaliwada, PHC –"
+2021,32,Madhya Pradesh,Burhanpur,Dengue,15,00,2021-08-12,,Under Control,"Cases reported from Urban Nepanagar (Ward No 10, 19)"
+2021,32,Tamil Nadu,Tirunelveli,Viral Hepatitis-A,74,00,2021-08-13,,Under Surveillance,"Cases reported from Village- Chidambarapuram,"
+2021,6,Andhra Pradesh,Anantapur,Food Poisoning,53,00,,2021-02-11,Under Control,Cases reported from Vivekananda Junior College
+2021,6,Assam,Nagaon,Chickenpox,41,00,,2021-02-13,Under Surveillance,Under Surveillance
+2021,6,Jammu & Kashmir,Doda,Enteric Fever,130,00,,2021-02-13,Under Surveillance,Under Surveillance
+2021,6,Jharkhand,East Singhbhum,Chickenpox,10,00,,2021-02-08,Under Surveillance,Under Surveillance
+2021,6,Jharkhand,Simdega,Chickenpox,22,00,,2021-02-13,Under Surveillance,Under Surveillance
+2021,6,Karnataka,Dharwad,Dengue,03,00,2021-02-09,2021-02-09,Under Control,"Cases reported from Village Mandihal, PHC"
+2021,6,Karnataka,Davanagere,Leptospirosis,01,00,2021-02-09,2021-02-09,,"Case reported from Village & SC Khatalagere,"
+2021,6,Maharashtra,Satara,Chikungunya,19,00,2021-02-05,2021-02-11,Under Control,"Cases reported from Village & SC Mundhe, PHC"
+2021,6,Maharashtra,Thane,Chikungunya,02,00,2021-01-30,2021-02-08,Under Surveillance,"Cases reported from Village Vadarwadi, Ravaji"
+2021,6,Puducherry,Puducherry,Food Poisoning,36,00,2021-02-16,2021-02-16,Under Surveillance,"Cases reported from Village Govindapent, Senthil"
+2021,6,West Bengal,Hooghly,Cholera,97,00,2021-02-06,2021-02-07,Under Surveillance,"Cases reported from Ward No-29, Municipality"
+2021,6,West Bengal,Purulia,Acute Diarrhoeal Disease,25,,,,08-02-21,Under Surveillance
+2021,6,Odisha,Subarnapur,Chickenpox,16,00,,,,"Cases reported from Village Babupalli, Block Ullunda, SC"
+2021,49,Gujarat,Jamnagar,Food Poisoning,48,01,,2021-12-03,Under Surveillance,Under Surveillance
+2021,49,Gujarat,Surat,Acute Diarrhoeal Disease,22,00,,2021-12-11,Under Surveillance,Under Surveillance
+2021,49,Jharkhand,Sahibganj,Measles,04,00,,2021-12-08,Under Surveillance,Under Surveillance
+2021,49,Kerala,Ernakulam,Acute Diarrhoeal Disease,15,00,2021-12-09,2021-12-06,Under Surveillance,"Cases reported from UPHC Thammanam,"
+2021,49,Kerala,Kozhikode,Cholera,01,00,2021-12-08,2021-12-09,Under Surveillance,Case reported from Kozhikode Corpration (Ward
+2021,49,Maharashtra,Akola,Chikungunya,10,00,2021-12-07,2021-12-07,Under Control,"Cases reported from Village June Gopalkhed, SC"
+2021,49,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,29,00,2021-12-08,2021-12-11,Under Surveillance,"Cases reported from AP Lotewadi, SC/PHC"
+2021,49,Odisha,Rayagada,Acute Diarrhoeal Disease,11,00,2021-12-05,2021-12-08,Under Surveillance,"Cases reported from Village Bada Matakabadi,"
+2021,49,Tamil Nadu,Tiruvallur,Acute Diarrhoeal Disease,147,00,2021-12-03,2021-12-08,Under Surveillance,"Cases reported from Village/HSC Perandur, PHC"
+2021,49,Tamil Nadu,Tiruvallur,Acute Diarrhoeal Disease,06,00,2021-12-07,2021-12-07,Under Surveillance,Cases reported from Village/HSC/PHC
+2021,49,Tamil Nadu,Thanjavur,Fever,45,00,2021-12-11,2021-12-11,Under Surveillance,Cases reported from Village Usulampatti – RSV
+2021,49,West Bengal,Burdwan,Acute Diarrhoeal Disease,89,00,2021-12-09,2021-12-10,Under Control,"Cases reported from Village Pilkhuri, Block"
+2021,49,Chhattisgarh,Balodabazar,Acute Diarrhoeal Disease,26,00,,,Under Control,"Cases reported from Village Piparchhedi, SC Putpura, PHC Arjuni, Block Kasdol, District Balodabazar. The cases presented with loose motion and vomiting. District RRT investigated the outbreak. Health education was given."
+2021,49,Kerala,Palakkad,Kala-Azar,01,01,,,Under Surveillance,Under Surveillance
+2021,2,Andhra Pradesh,West Godavari,Convulsions of Unknown Cause,29,00,,2021-01-17,Under Control,"Cases reported from Village Pulla, PHC Pulla,"
+2021,2,Puducherry,Puducherry,Dengue,06,00,,2021-01-11,Under Surveillance,Under Surveillance
+2021,2,Bihar,West Champaran (Bettiah),Measles,33,00,,,Under Surveillance,Under Surveillance
+2021,2,Kerala,Cannanore (Kannur),Kala-Azar,01,00,2020-10-25,,Under Control,"Cases reported from Keezhpally, Aralam Farm. Cases"
+2021,2,Kerala,Cannanore (Kannur),Acute Diarrhoeal Disease,16,00,2020-12-09,,Under Control,"Cases reported from Panoor, PHC Thripangottur And PHC"
+2021,2,Maharashtra,Gondia,Acute Diarrhoeal Disease,194,00,2021-01-07,,Under Control,"Cases reported from Arjunimorgaon Channabakti, Bondgaon"
+2021,2,Maharashtra,Satara,Dengue,08,00,2020-12-28,,Under Surveillance,"Cases reported from Village/SC Enkul, PHC Katarkhatav,"
+2021,2,Tamil Nadu,Thiruvallur,Diphtheria,01,00,2021-01-04,,Under Surveillance,"Cases reported from Village Pondhavakkam Colony, HSC"
+2021,35,Assam,Udalguri,Acute Diarrhoeal Disease,34,00,,2021-09-02,Under Surveillance,Under Surveillance
+2021,35,Assam,Udalguri,Leptospirosis,01,00,,2021-09-03,Under Control,"Cases reported from Village Panikhaity,"
+2021,35,Haryana,Kurukshetra,Acute Diarrhoeal Disease,16,00,,2021-09-06,Under Surveillance,Under Surveillance
+2021,35,Maharashtra,Akola,Dengue,03,00,,2021-08-31,Under Control,"Cases reported from Village Vizora, SC"
+2021,35,Tamil Nadu,Thanjavur,Food Poisoning,04,01,,2021-09-03,Under Control,"Cases reported from Village Thopu Street, Block"
+2021,35,Uttarakhand,Haridwar,Japanese Encephalitis,01,00,2021-08-31,2021-09-05,Under Surveillance,"Cases reported from Village Bijhauli, PO Milap"
+2021,35,Uttar Pradesh,Firozabad,Dengue,05,05,2021-09-02,2021-09-02,Under Control,Cases reported from entire Urban blocks of
+2021,35,Uttar Pradesh,Farrukhabad,Malaria,20,00,2021-08-28,2021-09-01,Under Control,"Cases reported from Village Wahidpur, Baron,"
+2021,35,Uttar Pradesh,Farrukhabad,Malaria,66,00,2021-08-29,2021-09-01,Under Control,"Cases reported from Village Kothi Kamalganj,"
+2021,35,Uttar Pradesh,Farrukhabad,Fever,22,00,2021-08-29,2021-09-01,Under Control,"Cases reported from Musakhiriya Kamalganj,"
+2021,35,Uttar Pradesh,Kannauj,Dengue,09,00,2021-08-31,2021-09-03,Under Surveillance,"Cases reported from Village Daipur, Block &"
+2021,35,Uttar Pradesh,Kaushambi,Acute Diarrhoeal Disease,10,,,,23-08-21,Cases reported from Village Tufan Ali ka Pura
+2021,35,Uttar Pradesh,Saharanpur,Dengue,05,,,,04-09-21,"Cases reported from Village Tapri Kala, Block"
+2021,35,West Bengal,Howrah,Acute Diarrhoeal Disease,42,,,,07-09-21,Cases reported from Village Uttar & Dakshin
+2021,35,West Bengal,North 24 parganas,Acute Diarrhoeal Disease,94,,,,07-09-21,Cases reported from N 24 PGS/Kamarhati
+2021,35,Karnataka,Davanagere,Acute Diarrhoeal Disease,96,00,,,Under Control,"Cases reported from Village Bennihalli, PHC Kalledevapura, Taluka Jagaluru, District Davanagere. Cases presented with vomiting and loose stools. Three blood samples were sent for culture and sensitivity test. One stool sample was sent to DPH Lab DVG. Three water samples were found fit for drinking whereas one water sample was found to be unfit for drinking. District RRT investigated the outbreak. Health education was given."
+2021,35,Maharashtra,Amravati,Food Poisoning,18,03,2021-08-25,,Under Control,"Cases reported from Village/SC Doma, PHC Katkunbh,"
+2021,35,Maharashtra,Pune,Dengue,23,00,2021-06-07,,Under Control,"Cases reported from Village Boripardhi Gaonthan, Dehu"
+2021,35,Maharashtra,Pune,Chikungunya,42,00,2021-06-07,,Under Control,"Cases reported from Village Varodi Bk, Mhalhwad,"
+2021,50,Gujarat,Surat,Acute Diarrhoeal Disease,10,00,,2021-12-13,Under Surveillance,Under Surveillance
+2021,50,Karnataka,Davanagere,Acute Diarrhoeal Disease,41,00,,2021-12-17,Under Control,"Cases reported from Village Jagalur Town,"
+2021,50,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,14,00,,2021-12-18,Under Control,"Cases reported from Village Kaddaragi,"
+2021,50,Kerala,Ernakulam,Acute Diarrhoeal Disease,24,00,2021-12-15,2021-12-17,Under Surveillance,"Cases reported from Village HMT, PHC"
+2021,50,Maharashtra,Kolhapur,Chikungunya,06,00,2021-12-17,,Under Surveillance,"Cases reported from AP Shittur Tarf Warun,"
+2021,50,Telangana,Hyderabad,Food Poisoning,69,00,2021-12-14,2021-12-16,Under Control,Cases reported from TS womens Residential
+2021,50,Tamil Nadu,Thiruvallur - Poonamallee,Food Poisoning,350,00,2021-12-15,2021-12-16,Under Surveillance,"Cases reported from Village IMA Hostel,"
+2021,50,Tamil Nadu,Dindigul,Fever of Unknown Origin (PUO),14,00,2021-12-18,2021-12-20,Under Surveillance,"Cases reported from Village/HSC Nallur, PHC"
+2021,50,Karnataka,Mandya,Rabies,01,01,,,Under Control,"Case reported from Taluk Maddur, District Mandya. The"
+2021,50,Maharashtra,Satara,Dengue,10,00,,,Under Control,"Cases reported from SC/PHC/ Block Pthltan, District"
+2021,50,Maharashtra,Satara,Chikungunya,08,00,,,Under Control,"Cases reported from Village Mazeri, SC Vidani, PHC"
+2021,50,Maharashtra,Satara,Dengue,03,00,,,Under Control,"Cases reported from Village Wathar Ki, SC Pimpari, PHC"
+2021,50,Maharashtra,Satara,Dengue,05,00,2021-10-26,,Under Control,"Cases reported from Village Hanbarwadi, SC Nigadi, PHC"
+2021,37,Assam,Dima Hasao,Leptospirosis,01,00,,2021-09-18,Under Surveillance,Under Surveillance
+2021,37,Gujarat,Valsad,Acute Diarrhoeal Disease,10,00,,2021-09-14,Under Surveillance,Under Surveillance
+2021,37,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,22,00,,2021-09-18,Under Surveillance,Under Surveillance
+2021,37,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,08,00,,2021-09-19,Under Surveillance,Under Surveillance
+2021,37,Karnataka,Bagalkot,Acute Diarrhoeal Disease,10,00,2021-09-11,2021-09-13,Under Surveillance,"Cases reported from Taluk Bagalkot, District"
+2021,37,Karnataka,Yadgir,Acute Diarrhoeal Disease,40,00,2021-09-14,2021-09-14,Under Surveillance,"Cases reported from Taluk Yadgir, District"
+2021,37,Meghalaya,Ri Bhoi,Acute Diarrhoeal Disease,30,00,2021-09-18,2021-09-19,Under Surveillance,"Cases reported from Village 13 Mile Byrnihat,"
+2021,37,Nagaland,Mon,Measles,01,00,2021-09-13,2021-09-18,Under Surveillance,"Cases reported from Village Mon Town, Thmnan"
+2021,37,Uttarakhand,Haridwar,Acute Encephalitis Syndrome,01,01,2021-09-14,2021-09-19,Under Surveillance,"Cases reported from Village Aneki Ehtampur,"
+2021,37,West Bengal,Murshidabad,Food Poisoning,179,00,2021-09-14,2021-09-15,Under Control,"Cases reported from Village Anandanagar,"
+2021,37,Assam,Darrang (Mangaldoi),Japanese Encephalitis,01,00,,,Under Surveillance,Under Surveillance
+2021,37,Chandigarh,Chandigarh,Cholera,11,00,2021-08-01,,Under Surveillance,"Cases reported from Village Bapudham-1, SC"
+2021,37,Haryana,Nuh,Dengue,06,00,2021-09-03,,Under Control,"Cases reported from Village Khanpur Ghati, SC"
+2021,37,Haryana,Nuh,Dengue,13,00,2021-09-09,,Under Control,"Cases reported from Village Kiranj Meo, SC Manuwass,"
+2021,37,Karnataka,Tumkur,Chikungunya,63,00,2021-08-18,,Under Control,"Cases reported from Taluk Sira, District Tumkur Yadgir."
+2021,37,Uttar Pradesh,Farrukhabad,Fever,163,01,2021-09-01,,Under Control,"Cases reported from Village Barhpur, Kamalganj, SC"
+2021,37,Uttar Pradesh,Kannauj,Dengue,11,00,2021-08-31,,Under Surveillance,"Cases reported from Village Tikhwa, CHC & Block"
+2021,9,Andhra Pradesh,Ananthapur,Acute Diarrhoeal Disease,30,00,,,Under Control,"Cases reported from Village Neerajampalli (V),"
+2021,9,Kerala,Wayanad,Food Poisoning,11,00,,2021-03-04,Under Surveillance,Under Surveillance
+2021,9,Odisha,Balasore,Food Poisoning,40,00,,2021-03-06,Under Control,"Cases reported from Village Gilajodi, SC"
+2021,9,Odisha,Nawarangpur,Food Poisoning,81,00,,2021-03-04,Under Surveillance,Under Surveillance
+2021,9,Puducherry,Puducherry,Dengue,11,00,,2021-03-01,Under Surveillance,Under Surveillance
+2021,9,Tamil Nadu,Peramballur,Acute Diarrhoeal Disease,14,00,,2021-03-06,Under Surveillance,Under Surveillance
+2021,9,West Bengal,Hooghly,Acute Diarrhoeal Disease,29,00,2021-03-06,2021-03-08,Under Surveillance,"Cases reported from Village Parbatipur,"
+2021,9,Assam,Barpeta,Acute Flaccid Paralysis,01,00,,,Under Surveillance,Under Surveillance
+2021,9,Assam,Barpeta,Acute Diarrhoeal Disease,01,00,,,Under Control,"Cases reported from Village Bagona, SC Hatinapur, PHC"
+2021,9,Assam,Lakhimpur,Measles,01,00,,,,"Case reported from Village Kothalguri, SC Uriamguri, BPHC"
+2021,9,Kerala,Ernakulam,Acute Diarrhoeal Disease,26,00,,,Under Surveillance,Under Surveillance
+2021,9,Kerala,Ernakulam,Dysentery,03,00,2021-02-24,,Under Surveillance,"Cases reported from Village, PHC & Block Kalady. Cases"
+2021,9,Kerala,Kozhikode,Dysentery,03,00,2021-02-26,,Under Surveillance,"Cases reported from Village, HSC, PHC Kayana, Block"
+2021,9,Kerala,Cannanore (Kannur),Viral Hepatitis-A,12,00,2021-02-09,,Under Surveillance,"Cases reported from Village Purathekad, FWC Palayam, FHC"
+2021,9,West Bengal,Hooghly,Cholera,51,00,2021-02-26,,Under Surveillance,"Cases reported from Village Bhumijpara, Rashpur,"
+2021,33,Assam,Darrang (Mangaldoi),Food Poisoning,51,00,,2021-08-19,Under Surveillance,Under Surveillance
+2021,33,Assam,Nagaon,Acute Encephalitis Syndrome,01,01,,2021-08-16,Under Surveillance,Under Surveillance
+2021,33,Haryana,Karnal,Acute Diarrhoeal Disease,26,00,,2021-08-22,Under Control,"Cases reported from Subhash Gate, Ashok Nagar"
+2021,33,Jharkhand,Godda,Acute Diarrhoeal Disease,38,00,,2021-08-20,Under Surveillance,Under Surveillance
+2021,33,Maharashtra,Chandrapur,Malaria,07,03,,2021-08-17,Under Surveillance,Under Surveillance
+2021,33,Maharashtra,Satara,Viral Hepatitis-A,19,00,2021-08-10,2021-08-17,Under Surveillance,"Cases reported from Village Hingnole, SC"
+2021,33,Maharashtra,Thane,Dengue,05,00,2021-08-17,2021-08-20,Under Surveillance,"Cases reported from Rai Gaav, UPHC Uttan,"
+2021,33,Maharashtra,Yavatmal,Food Poisoning,40,00,2021-08-16,2021-08-18,Under Control,"Cases reported from Village Anji Naik, SC"
+2021,33,Uttar Pradesh,Hardoi,Rubella,02,00,2021-06-27,2021-08-19,Under Surveillance,"Cases reported from Village Mahbobpurwa,"
+2021,33,Uttar Pradesh,Lucknow,Acute Diarrhoeal Disease,73,00,2021-08-16,2021-08-17,Under Control,"Cases reported from Natkhera,Telibagh, District"
+2021,33,Uttar Pradesh,Panchsheel Nagar,Acute Encephalitis Syndrome,03,00,2021-08-17,2021-08-19,Under Surveillance,"Cases reported from Dhaulana, PHC Shapur"
+2021,33,West Bengal,Basirhat,Acute Diarrhoeal Disease,37,00,2021-08-17,2021-08-18,Under Surveillance,"Cases reported from Village Gunarajpur,"
+2021,23,Assam,Lakhimpur,Rickettsial Scrub Typhus,01,00,,2021-06-11,Under Control,"Case was reported from Village Dolohat Bazar, SC"
+2021,23,Maharashtra,Osmanabad,Dengue,07,01,,2021-06-09,Under Surveillance,Under Surveillance
+2021,23,Punjab,Sahibzada Ajit Singh Nagar,Acute Diarrhoeal Disease,337,00,,2021-06-09,Under Control,Cases were reported from Village Badala &
+2021,23,Punjab,Sahibzada Ajit Singh Nagar,Acute Diarrhoeal Disease,07,00,,2021-06-09,Under Control,Cases were reported from Ward No 11 Kurali. 02
+2021,23,Tamil Nadu,Dindigul Palani,Diphtheria,01,00,,2021-06-14,Under Surveillance,Under Surveillance
+2021,23,Gujarat,Anand,Acute Diarrhoeal Disease,15,00,,,Under Surveillance,Under Surveillance
+2021,23,Kerala,Kozhikode,Dengue,64,00,,,Under Surveillance,Under Surveillance
+2021,23,Kerala,Trivandrum,Chikungunya,10,00,,,Under Control,Cases reported from Block DMH Peroorkada. 07 serum
+2021,23,Kerala,Palakkad,Dengue,08,00,,,Under Surveillance,Under Surveillance
+2021,23,West Bengal,Diamond Harbour Health District,Acute Diarrhoeal Disease,289,00,,,Under Control,"Cases reported from Village Sarishapara, Uttarbishnupur,"
+2021,18,Punjab,Shahid Bhagat Singh Nagar,Acute Diarrhoeal Disease,19,00,,2021-05-10,Under Surveillance,Under Surveillance
+2021,31,Assam,"Multiple Districts: Bongaigaon, Darrang, Lakhimpur, Marigaon, Nagaon, Udalguri",Japanese Encephalitis,10,02,,2021-08-02,Under Control,Cases reported from various districts of
+2021,31,Chandigarh,Chandigarh,Cholera,08,00,,2021-08-09,Under Surveillance,Under Surveillance
+2021,31,Gujarat,Vadodara,Cholera,03,00,,2021-08-09,Under Control,"Case reported from Village Bhumasiya, SC"
+2021,31,Haryana,Karnal,Acute Diarrhoeal Disease,36,00,2021-08-09,2021-08-16,Under Control,"Cases reported from Ward No. 1, 13, Block"
+2021,31,Haryana,Yamuna Nagar,Cholera,21,00,2021-08-03,2021-08-09,Under Control,"Cases reported from Rajeev Garden, Bank"
+2021,31,Haryana,Yamuna Nagar,Acute Diarrhoeal Disease,21,00,2021-08-03,2021-08-09,Under Control,"Cases reported from Village Ramgarh MAJRRA,"
+2021,31,Jharkhand,Latehar,Rickettsial Scrub Typhus,08,00,2021-08-02,2021-08-02,Under Control,"Cases reported from Barwadih, District Latehar."
+2021,31,Jharkhand,West Singhbhum,Viral Fever,64,00,2021-08-02,2021-08-04,Under Control,"Cases reported from Village Sukripada, HSC"
+2021,31,Maharashtra,Amravati,Dengue,13,02,2021-07-11,2021-08-02,Under Surveillance,"Cases reported from Area Ramaji Baba Nagr,"
+2021,31,Maharashtra,Beed,Chikungunya,07,00,2021-08-02,2021-08-03,Under Surveillance,"Cases reported from Pimpalgaon Ghat, PHC"
+2021,31,Maharashtra,Chandrapur,Malaria,01,01,2021-08-03,2021-08-07,Under Surveillance,"Case reported from Village/SC/PHC Wadhona,"
+2021,31,Maharashtra,Chandrapur,Japanese Encephalitis,01,00,2021-07-16,2021-08-04,Under Control,"Case reported from Village Watrana, SC Gojoli,"
+2021,31,Maharashtra,Gadchiroli,Malaria,28,01,2021-07-31,2021-08-02,Under Control,"Cases reported from Village Yelchil, Navegaon,"
+2021,31,Maharashtra,Kolhapur,Chikungunya,06,00,2021-08-02,2021-08-04,Under Surveillance,"Cases reported from Yadrav, PHC Nandani,"
+2021,31,Maharashtra,Raigad,Leptospirosis,29,00,2021-08-02,2021-08-04,Under Surveillance,Cases reported from Village Bhorav and
+2021,31,Maharashtra,Thane,Leptospirosis,02,02,2021-06-28,2021-08-05,Under Control,"Cases reported from Village Anandvihar Society,"
+2021,31,Punjab,Sangrur,Acute Diarrhoeal Disease,68,00,2021-08-13,2021-08-14,Under Control,"Cases reported from Roa, Guru Teg Bahadur"
+2021,31,West Bengal,Purulia,Acute Diarrhoeal Disease,22,00,2021-08-06,2021-08-06,Under Surveillance,Cases reported from Village Chinpina Hamlet-
+2021,31,West Bengal,South 24 Parganas,Acute Diarrhoeal Disease,51,00,2021-07-24,2021-07-25,Under Surveillance,"Cases reported from Village Nahazari (CT),"
+2021,31,Assam,Darrang (Mangaldoi),Leptospirosis,01,00,,,Under Surveillance,Under Surveillance
+2021,31,Assam,Lakhimpur,Rickettsial Scrub Typhus,01,00,,,Under Control,"Case reported from Village Karunabari No-1, SC Laluk"
+2021,31,Maharashtra,Chandrapur,Dengue,04,00,,,Under Control,"Cases reported from MNC, Zone 7, Tukum, Chandrapur,"
+2021,31,Maharashtra,Raigad,Dengue,18,00,,,Under Control,"Cases reported from Village Chinchoti, PHC Revdanda,"
+2021,31,Maharashtra,Satara,Chikungunya,20,00,,,Under Surveillance,Under Surveillance
+2021,31,Maharashtra,Satara,Dengue,06,00,2021-07-16,,Under Surveillance,"Cases reported from Village Pembar, SC Pembar, PHC"
+2021,31,Maharashtra,Wardha,Dengue,04,00,2021-06-07,,Under Control,"Cases reported from Village Sindhi (Rly), Vallabh"
+2021,3,Karnataka,Gadag,H3N2,93,00,,2021-01-20,Under Control,"Cases reported from Village Arahunasi, SC"
+2021,3,Karnataka,Tumkur,H3N2,15,00,,2020-01-21,Under Control,"Cases reported from Village Thannenahalli,"
+2021,3,Karnataka,Raichur,Acute Diarrhoeal Disease,13,00,,2020-01-21,Under Control,"Cases reported from Village Belaguraki,"
+2021,3,Karnataka,Chickaballapura,Acute Diarrhoeal Disease,61,00,,2021-01-24,Under Control,Cases reported from Villages Byappanahalli &
+2021,3,Karnataka,Bagalkot,Chikungunya,18,00,2021-01-17,2021-01-18,Under Control,"Cases reported from Village Somalapur,"
+2021,3,Karnataka,Ballari,Acute Diarrhoeal Disease,18,01,2021-01-20,2021-01-21,Under Control,"Cases reported from urban area - Ward No-16,"
+2021,3,Karnataka,Ballari,Acute Diarrhoeal Disease,19,00,2021-01-24,2021-01-24,Under Control,Cases reported from Village Mincheri Kurubara
+2021,3,Kerala,Trivandrum,Food Poisoning,28,00,2021-01-18,2021-01-24,Under Control,"Cases reported from Govt. Nursing College,"
+2021,3,Maharashtra,Gadchiroli,Malaria,02,01,2021-01-20,2021-01-21,Under Control,"Cases reported from Village Gumadi, SC"
+2021,3,Punjab,Patiala,Acute Diarrhoeal Disease,41,00,2021-01-18,2021-01-19,Under Control,"Cases reported from Star Enclave & Urban Estate,"
+2021,3,West Bengal,North 24 Parganas,Acute Diarrhoeal Disease,62,00,2021-01-18,2021-01-20,Under Control,"Cases reported from Ward No-25, Barasat"
+2021,11,Andhra Pradesh,Ananthapur,Food Poisoning,05,00,,2021-03-16,Under Control,"Cases reported from Nyamaddala (V),"
+2021,11,Haryana,Panipat,Diphtheria,01,00,,2021-03-22,Under Control,"Cases reported from Village Jurasi Khasa, PHC"
+2021,11,Haryana,Faridabad,Chickenpox,05,00,,2021-03-22,Under Control,"Cases reported from PHC Bhadkhal, CHC"
+2021,11,Jharkhand,West Singhbhum,Chickenpox,14,00,,2021-03-16,Under Surveillance,Under Surveillance
+2021,11,Jharkhand,West Singhbhum,Chickenpox,08,00,,2021-03-19,Under Surveillance,Under Surveillance
+2021,11,Maharashtra,Bhandara,Food Poisoning,88,01,2021-03-15,2021-03-18,Under Control,"Cases reported from Village Bhendala, SC"
+2021,11,Meghalaya,West Khasi Hills,Acute Diarrhoeal Disease,37,00,2021-03-12,2021-03-17,Under Surveillance,"Cases reported from Village Teihnongbah,"
+2021,11,West Bengal,Puruliya,Acute Diarrhoeal Disease,255,00,2021-03-16,2021-03-17,Under Surveillance,"Cases reported from Village Kalsa, Kashipur, SC"
+2021,11,Odisha,Dhenkanal,Food Poisoning,21,02,,,Under Surveillance,Under Surveillance
+2021,11,West Bengal,South 24 Paraganas,Acute Diarrhoeal Disease,122,00,2021-03-09,,Under Surveillance,"Cases reported from Village Nandarampur and Balarampur,"
+2021,11,Karnataka,Bidar,Chikungunya,44,00,,,Under Surveillance,"Cases reported from Basavakalyan Manthala, Gunduru. 11 blood samples were sent for lab analysis and all tested positive for Chikungunya by IgM ELISA. District RRT investigated the outbreak. Health education was given."
+2021,20,Kerala,Trivandrum,Zika Virus Disease,65,00,,2021-05-20,Under Surveillance,Under Surveillance
+2021,20,Maharashtra,Nashik,Chikungunya,06,00,,2021-05-21,Under Surveillance,Under Surveillance
+2021,20,Kerala,Kannur,Dengue,32,00,,,Under Surveillance,Under Surveillance
+2021,20,Kerala,Malappuram,Dengue,37,00,,,Under Surveillance,Under Surveillance
+2021,20,Maharashtra,Nashik,Chikungunya,03,00,,,Under Surveillance,Under Surveillance
+2021,20,Maharashtra,Nashik,Chikungunya,05,00,,,Under Control,"Cases reported from Village Jategaon bk, SC Saraste, PHC"
+2021,20,Maharashtra,Nashik,Chikungunya,03,00,,,Under Control,"Cases reported from Village Shirsathe, SC Madale, PHC"
+2021,20,Maharashtra,Pune,Chikungunya,04,00,,,Under Control,"Cases reported from Village Rajbag, SC Supa-2, PHC"
+2021,20,Maharashtra,Pune,Chikungunya,07,00,2021-02-04,,Under Control,"Cases reported from Village Mandavgan, SC Tanali, PHC"
+2021,20,Maharashtra,Pune,Dengue,04,00,2021-01-08,,Under Control,"Cases reported from Indrapur, SC Dalaj 1, Bhadalwadi,"
+2021,20,Maharashtra,Pune,Chikungunya,07,00,2021-02-04,,Under Control,"Cases reported from Shirur, Mandavgan Frata, Tandali,"
+2021,20,Maharashtra,Pune,Chikungunya,07,00,2021-02-04,,Under Control,Cases reported from SC Pargaon. District RRT investigated
+2021,20,Maharashtra,Thane,Dengue,02,01,2021-04-29,,Under Surveillance,"The deceased was a 49 year old male, who was positive for"
+2021,36,Assam,Nagaon,Leptospirosis,01,00,,2021-09-12,Under Surveillance,Under Surveillance
+2021,36,Haryana,Palwal,Leptospirosis,08,08,,2021-09-12,Under Surveillance,Under Surveillance
+2021,36,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,08,00,,2021-09-07,Under Surveillance,Under Surveillance
+2021,36,Punjab,SAS Nagar,Acute Diarrhoeal Disease,138,00,2021-09-06,2021-09-12,Under Surveillance,"Cases reported from Village Peer Munchalla,"
+2021,36,Tamil Nadu,Tiruvannamalai- Cheyyar,Food Poisoning,31,01,2021-09-10,2021-09-11,Under Surveillance,"Cases reported from Village Arni Town, Arni"
+2021,36,Uttar Pradesh,Gautam Budha Nagar,Rickettsial Scrub Typhus,03,00,2021-09-05,2021-09-06,Under Surveillance,"Cases reported from Block Bisrakh, SC Barola,"
+2021,36,Uttar Pradesh,Hardoi,Fever of Unknown Origin (PUO),58,00,2021-09-05,2021-09-07,Under Control,"Cases reported from Village/SC Barsohiya,"
+2021,36,Uttarakhand,Dehradun,Acute Diarrhoeal Disease,10,01,2021-09-06,2021-09-12,Under Surveillance,"Cases reported from Village Shashtri Nagar,"
+2021,36,Uttarakhand,Champawat,Acute Diarrhoeal Disease,03,01,2021-09-06,2021-09-12,Under Surveillance,"Cases reported from Village Sulla, Block"
+2021,36,Uttarakhand,Haridwar,Malaria,04,02,2021-09-07,2021-09-12,Under Surveillance,"Cases reported from Village Jamai Kheda, Piran"
+2021,36,West Bengal,Jalpaiguri,Dengue,119,01,2021-09-10,2021-09-13,Under Surveillance,"Cases reported from Village Sadar Block,"
+2021,36,Karnataka,Mysuru,Diphtheria,01,00,,,Under Control,"Case reported from SC Shanti Nagar, PHC Mysuru Urban,"
+2021,36,Maharashtra,Jalgaon,Dengue,54,01,,,Under Control,"Cases reported from Sakegaon, PHC Varadsim, Block"
+2021,36,Uttar Pradesh,Mainpuri,Dengue,32,00,,,Under Surveillance,Under Surveillance
+2021,39,Bihar,Jahanbad,Japanese Encephalitis,02,00,,2021-09-29,Under Surveillance,Under Surveillance
+2021,39,Haryana,Gurugram,Acute Diarrhoeal Disease,20,00,,2021-10-01,Under Control,Cases reported from Village Coralwood Society
+2021,39,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,11,00,,2021-09-30,Under Surveillance,Under Surveillance
+2021,39,Maharashtra,Osmanabad,Chikungunya,15,00,,2021-09-28,Under Control,"Cases reported from Village/SC/PHC Yenegur,"
+2021,39,Punjab,Shahid Bhagat Singh Nagar,Acute Diarrhoeal Disease,25,00,,2021-10-03,Under Surveillance,Under Surveillance
+2021,39,Uttar Pradesh,Auraiya,Dengue,34,00,2021-09-28,2021-10-01,Under Surveillance,"Cases reported from Village Yakubpur, Nagla"
+2021,39,Uttar Pradesh,Azamgarh,Cholera,575,03,2021-09-28,2021-09-29,Under Control,"Cases reported from Village Mohalla Balua,"
+2021,39,Uttar Pradesh,Gautam Budh Nagar,Cholera,03,00,2021-09-27,2021-10-01,Under Control,"Cases reported from Village Sector 49, Barola &"
+2021,39,Uttar Pradesh,Lucknow,Cholera,13,00,2021-10-02,2021-10-03,Under Control,"Cases reported from Village Mahanagar, PHC"
+2021,39,Uttar Pradesh,Siddharth Nagar,Food Poisoning,04,00,2021-09-30,2021-10-01,Under Surveillance,"Cases reported from Village Bagahawa, SC"
+2021,39,Uttar Pradesh,Siddharth Nagar,Cholera,60,02,2021-09-25,2021-09-29,Under Control,"Cases reported from Village Belsad, Sisahaniya"
+2021,39,Uttarakhand,Dehradun,Acute Diarrhoeal Disease,25,00,2021-09-29,2021-10-03,Under Surveillance,"Cases reported from Village 494, Khudbuda,"
+2021,39,West Bengal,Jalpaiguri,Acute Respiratory Infection,03,03,2021-09-10,2021-09-13,Under surveillance,"Cases reported from Village Sadar Block,"
+2021,39,Jharkhand,Hazaribagh,Japanese Encephalitis,15,00,,,Under Surveillance,Under Surveillance
+2021,39,Jharkhand,Sahebganj,Acute Diarrhoeal Disease,04,00,2021-09-24,,Under Control,"Cases reported from CHC/PHC Taljhari, Block Basko"
+2021,39,Maharashtra,Gadchiroli,Dengue,16,01,2021-09-28,,Under Control,"Cases reported from Chintarvella, SC Nadikuda, PHC"
+2021,39,Maharashtra,Osmanabad,Dengue,04,00,2021-08-10,,Under Control,"Cases reported from Village Kawadewadi, SC Shendi,"
+2021,39,Uttar Pradesh,Ghaziabad,Dengue,388,00,2021-08-31,,Under Control,"Cases reported from Village Vijay Nagaar, CHC"
+2021,39,Uttar Pradesh,Hardoi,Dengue/Malaria,77,00,2021-09-19,,Under Surveillance,"Cases reported from Village Marai, Rujhai, Paliya Thiraha"
+2021,39,Uttar Pradesh,Hardoi,Malaria,150,00,2021-09-13,,Under Control,"Cases reported from Village Bhojwa, Kanchanpurwa, SC"
+2021,39,Uttar Pradesh,Jhansi,Dengue,40,00,2021-09-01,,Under Control,"Cases reported from Village Amil Post Bhasney, Block"
+2021,39,Uttar Pradesh,Jalaun,Dengue,23,01,2021-09-01,,Under Surveillance,"Cases reported from Village Kyolari, CVM Guest House,"
+2021,39,Uttar Pradesh,Kannauj,Dengue,83,00,2021-09-09,,Under Surveillance,"Cases reported from Village Jalalpur Sarvan, Marhaarpur,"
+2021,39,Uttar Pradesh,Mirzapur,Food Poisoning,38,01,2021-09-22,,Under Surveillance,"Cases reported from Village Halia Sonkar Basti, Sodiya"
+2021,34,Assam,Nagaon,Rickettsial Scrub Typhus,01,00,,2021-08-26,Under Control,Case reported from Village/SC Sollong 1-no
+2021,34,Assam,Nagaon,Japanese Encephalitis,01,01,,2021-08-26,Under Surveillance,Under Surveillance
+2021,34,Karnataka,Davanagere,Food Poisoning,88,00,,2021-08-26,Under Surveillance,Under Surveillance
+2021,34,Karnataka,Kalburgi,Chikungunya,46,00,,2021-08-26,Under Control,"Cases reported from Village Hoovinhalli,"
+2021,34,Tamil Nadu,Salem,Dengue,23,00,2021-08-24,2021-08-25,Under Control,"Cases reported from Village Vattakadu, PHC"
+2021,34,Tamil Nadu,Virudhunagar - Sivakasi,Dengue,12,00,2021-08-26,2021-08-31,Under Control,"Cases reported from Village Anbin Nagaram,"
+2021,34,Tamil Nadu,Virudhunagar - Sivakasi,Dengue,05,00,2021-08-27,2021-08-31,Under Control,Cases reported from Village/HSC
+2021,34,Uttar Pradesh,Ambedkar Nagar,Food Poisoning,06,00,2021-08-23,2021-08-27,Under Surveillance,"Cases reported from Village/SC Nowgaon, PHC"
+2021,34,Uttar Pradesh,Farrukhabad,Fever,260,01,2021-08-23,2021-08-26,Under Control,"Cases reported from PHC Kamalganj, Block"
+2021,34,Uttar Pradesh,Mathura,Dengue,182,06,2021-08-21,2021-08-24,Under Surveillance,"Cases reported from Block Farahvill-koh,"
+2021,34,Maharashtra,Amravati,Dengue,22,03,,,Under Control,"Cases reported from Village Tiosa, PHC Talegaon Thakur, Taluk Tiosa, District Amravati. Cases presented with fever and lack of orientation. 218 blood samples were sent to Sentinal Lab Akola and out of these,16 were found positive for Dengue by IgM ELISA. The deceased were 8 year, 13 years and 18 years old males. District RRT investigated the outbreak. Health education was given."
+2021,34,Maharashtra,Pune,Chikungunya,07,00,,,Under Control,"Cases reported from Village, Lavi SC Sakhar, Block Karanjawane, District Pune. Cases presented with fever, headache and joint pain. Nine blood samples were sent to NIV Pune and out of which, five were found positive for Chikungunya by IgM ELISA.. District RRT investigated the outbreak. Health education was given."
+2021,34,Maharashtra,Satara,Dengue,09,00,,,Under Surveillance,Under Surveillance
+2021,34,Maharashtra,Satara,Dengue,06,00,2021-08-11,,Under Surveillance,"Cases reported from Village Hingnole, SC Perale. PHC"
+2021,34,Tamil Nadu,Dindigul,Dengue/Rickettsial Scrub Typhus,25,00,2021-08-19,,Under Surveillance,"Cases reported from Village Kongapatti, PHC Perumparai,"
+2021,19,Kerala,Kasaragod,Dengue,51,00,,2021-05-17,Under Surveillance,Under Surveillance
+2021,19,Kerala,Kozhikode,Dengue,43,00,,,Under Surveillance,Under Surveillance
+2021,19,Kerala,Thrissur,Brucellosis,01,00,,,Under Surveillance,Under Surveillance
+2021,19,Maharashtra,Thane,Malaria,02,01,,,Under Surveillance,Under Surveillance
+2021,48,Kerala,Ernakulam,Acute Diarrhoeal Disease,61,00,,2021-12-06,Under Surveillance,Under Surveillance
+2021,48,Kerala,Thrissur,Acute Diarrhoeal Disease,20,00,,,Under Surveillance,Under Surveillance
+2021,48,Kerala,Thrissur,Food Poisoning,138,00,,2021-12-06,Under Surveillance,Under Surveillance
+2021,48,Maharashtra,Kolapur,Food Poisoning,05,00,2021-12-03,2021-12-05,Under Control,"Cases reported from AP/RH: Khupire, Block"
+2021,48,Mizoram,Aizwal West,Dengue,16,00,2021-12-02,2021-12-02,Under Surveillance,"Cases reported from SC Mission Vengthlang,"
+2021,48,Tamil Nadu,Vellore,Acute Diarrhoeal Disease,05,00,2021-12-01,2021-12-03,Under Surveillance,"Cases reported from Village Allivaram,"
+2021,48,Telangana,Jagtial,Food Poisoning,38,00,2021-12-03,2021-12-04,Under Control,Cases reported from TS Resudebtuak Girls
+2021,48,Telangana,Karimnagar,Food Poisoning,53,00,2021-12-03,2021-12-05,Under Control,Cases reported from Social Welfare Residential
+2021,48,Uttar Pradesh,Sonbhadra,Malaria,119,00,2021-11-27,2021-12-04,Under Control,Cases reported from Village Sindoor Makra
+2021,48,Jharkhand,Dhanbad,Acute Diarrhoeal Disease,19,00,,,Under Control,"Cases reported from Chhatabad 10 No. Baghmara, District Dhanbad. The cases presented with loose watery stool. Water samples were sent for further lab analysis, the result is awaited. District RRT investigated the outbreak. Health education was given. The line listing of the affected cases was done."
+2021,48,Maharashtra,Raigad,Leptospirosis,12,00,,,Under Surveillance,Under Surveillance
+2021,48,Maharashtra,Sindhudurg (Kudal),Malaria,04,00,,,Under Surveillance,Under Surveillance
+2021,40,Assam,Dima Hasao,Acute Encephalitis Syndrome,01,01,,2021-10-05,Under Control,"Case reported from Village Retzaul, PHC Jatinga"
+2021,40,Assam,Nagaon,Leptospirosis,02,00,,2021-10-08,Under Surveillance,Under Surveillance
+2021,40,Gujarat,Jamnagar,Food Poisoning,05,01,,2021-10-09,Under Control,"Cases reported from Village/SC/PHC Padana,"
+2021,40,Gujarat,Navsari,Cholera,72,00,,2021-10-04,Under Surveillance,Under Surveillance
+2021,40,Gujarat,Surat,Cholera,15,00,2021-10-08,2021-10-08,Under Surveillance,"Cases reported from Village Tatithaiya, SC"
+2021,40,Jharkhand,West Singhbhum,Food Poisoning,07,00,2021-10-04,2021-10-05,Under Surveillance,"Case reported from Village Jojohatu, CHC"
+2021,40,Jharkhand,West Singhbhum,Acute Diarrhoeal Disease,26,00,2021-10-03,2021-10-05,Under Surveillance,"Case reported from Village Bai Bardor,"
+2021,40,Jharkhand,West Singhbhum,Malaria,48,00,2021-10-08,2021-10-09,Under Surveillance,"Cases reported from Village/HSC Buru Borta,"
+2021,40,Maharashtra,Beed,Dengue/Chikungunya,19,00,2021-10-03,2021-10-05,Under Surveillance,"Cases reported from Village Tuljai Nagar,"
+2021,40,Maharashtra,Gadchiroli,Dengue,04,01,2021-10-04,2021-10-05,Under Control,"Cases reported from Village/SC Khedegaon,"
+2021,40,Maharashtra,Thane,Leptospirosis,02,01,2021-10-04,2021-10-07,Under Surveillance,"Cases reported from Village Katakari Wadi, PHC"
+2021,40,Tamil Nadu,Ariyallur,Dengue,17,00,2021-10-06,2021-10-07,Under Control,"Case reported from Village/PHC Kumizhiyam,"
+2021,40,Tamil Nadu,Salem,Dengue,36,00,2021-10-06,2021-10-07,Under Control,Case reported from Village Thathiyampatty Ad
+2021,40,Tamil Nadu,Sivaganga,Dengue,13,00,2021-09-30,2021-10-06,Under Surveillance,Cases reported from Village MattuSanthai Main
+2021,40,Uttar Pradesh,Farrukhabad,Malaria,13,00,2021-10-07,2021-10-10,Under Surveillance,"Cases reported from Village Kutramadhiya,"
+2021,40,Uttar Pradesh,Jalaun,Dengue,07,00,2021-10-04,2021-10-08,Under Surveillance,"Cases reported from Village Mohari, Block/PHC"
+2021,40,Uttar Pradesh,Pratapgarh,Food Poisoning,11,00,2021-10-01,2021-10-04,Under Control,"Cases reported from Village Sakrauli, Block"
+2021,40,Uttar Pradesh,Siddharth Nagar,Food Poisoning,03,00,2021-10-05,2021-10-05,,"Cases reported from Village Naughar, Mudila,"
+2021,40,Uttar Pradesh,Unnao,Food Poisoning,51,00,2021-10-08,2021-10-11,Under Control,"Cases reported from Village Raghunath Khera,"
+2021,40,Uttarakhand,Haridwar,Food Poisoning,22,00,2021-10-07,2021-10-11,Under Control,Cases reported from Village Bhupatwala
+2021,40,West Bengal,Purulia,Cholera,28,00,2021-10-03,2021-10-03,Under Surveillance,"Case reported from Village Khajura, Hamlet –"
+2021,40,West Bengal,South 24 Parganas,Food Poisoning,56,00,2021-10-09,2021-10-09,Under Surveillance,Cases reported from Village Harinda &
+2021,40,Kerala,Palakkad,Acute Respiratory Infection,30,00,,,Under Surveillance,Under Surveillance
+2021,40,Maharashtra,Chandrapur,Dengue,07,00,,,Under Surveillance,Under Surveillance
+2021,40,Maharashtra,Chandrapur,Fever of Unknown Origin (PUO),06,01,2021-08-30,,Under Surveillance,"Case reported from Village Kawajai, SC Manora, PHC"
+2021,40,Maharashtra,Chandrapur,Malaria,09,00,2021-08-22,,Under Control,"Cases reported from Village Kharkada, SC Jiwanapur,"
+2021,40,Maharashtra,Osmanabad,Chikungunya,05,01,2021-09-29,,Under Control,"Cases reported from Village Omerga, Urban, Bharat Nagar,"
+2021,40,Odisha,Koraput,Acute Diarrhoeal Disease,22,02,2021-09-26,,Under Surveillance,"Cases reported from Village/SC Bramhaniaguda, PHC"
+2021,40,Punjab,SAS Nagar,Acute Diarrhoeal Disease,15,00,2021-10-10,,Under Surveillance,"Cases reported from Village Kurawala Gaily Colony,"
+2021,40,Uttar Pradesh,Fatehpur,Rickettsial Scrub Typhus/Dengue/Leptospirosis,05,01,2021-09-26,,Under Surveillance,"Case reported from Village Kanakpr Fatehpur, CHC/Block"
+2021,40,Uttar Pradesh,Fatehpur,Mumps,10,00,2021-09-23,,Under Control,"Cases reported from Village Ghanghauli Fatehpur,"
+2021,40,Uttar Pradesh,Ghazipur,Dengue,09,00,2021-09-20,,Under Control,"Cases reported from Village Jeerpur, Barura,"
+2021,40,Uttar Pradesh,Sant Ravi Das Nagar,Acute Diarrhoeal Disease,07,01,2021-09-26,,Under Surveillance,"Cases reported from Village Sonia Talab ward No. 7,"
+2021,40,West Bengal,North 24 Parganas,Cholera,1027,01,2021-09-07,,Under Control,Cases reported from Village Kamarhati Municipality/Ward
+2021,8,Andhra Pradesh,Kurnool,Acute Diarrhoeal Disease,24,01,,2021-02-21,Under Control,"Cases reported from Village & SC Ternekal, PHC"
+2021,8,Assam,Lakhimpur,Food Poisoning,08,00,,2021-02-22,Under Surveillance,Under Surveillance
+2021,8,Karnataka,Dharwad,Dog Bite,05,00,,2021-02-23,Under Control,"Cases were reported from PHC Uppin Betageri,"
+2021,8,Karnataka,Kolar,Acute Diarrhoeal Disease,43,00,,2021-02-25,Under Control,"Cases reported from Village Kodipalli, PHC/CHC"
+2021,8,Karnataka,Tumakuru,Food Poisoning,19,00,,2021-02-23,Under Surveillance,Under Surveillance
+2021,8,Odisha,Puri,Chickenpox,23,00,,2021-03-02,Under Control,"Cases reported from Village D. Nageswar Rao,"
+2021,8,Punjab,Kapurthala,Food Poisoning,28,00,2021-02-25,2021-02-26,Under Control,"Cases reported from PTU Hostel, Kapurthala."
+2021,8,Puducherry,Puducherry,Acute Diarrhoeal Disease,108,00,2021-02-22,2021-02-22,Under Control,"Cases reported from Village Govindanpet, PHC"
+2021,8,Tamil Nadu,Pudukottai,Acute Diarrhoeal Disease,41,00,2021-02-22,2021-02-22,Under Surveillance,"Cases reported from Village Atchanayakkanpatti,"
+2021,8,Assam,Dibrugarh,Viral Hepatitis-E,01,00,,,Under Surveillance,Under Surveillance
+2021,8,Jharkhand,Pakur,Measles,14,,,,19-02-21,"Cases reported from Village Ballabhpur, Urban Area, CHC"
+2021,8,Karnataka,Udupi,Rabies,01,,,,29-01-21,"Case reported from Village Karamballi, PHC/CHC UPHC-"
+2021,8,Maharashtra,Jalgaon,Food Poisoning,81,,,,17-02-21,"Cases reported from Village & SC Kadholi, PHC Ringangaon, Erandol. District RRT investigated the outbreak. Health Education was given."
+2021,8,Madhya Pradesh,Dhaar,Acute Diarrhoeal Disease,10,,,,12-02-21,"Cases reported from Village Kuddikpura, Kukshi. Sindha tadi"
+2021,8,Uttar Pradesh,Siddharth Nagar,Measles,05,,,,18-02-21,"Cases reported from Village Jogiya, Jogiya Mahala, Karunda"
+2021,27,Assam,Dhemaji,Acute Encephalitis Syndrome,01,00,,2021-07-09,Under Control,"Case reported from Village–Pathalibasti, SC–"
+2021,27,Assam,Dhemaji,Rickettsial Scrub Typhus,01,00,,2021-07-09,Under Control,"Case reported from Village–Tengabari, SC & PHC–"
+2021,27,Assam,Dhemaji,Acute Encephalitis Syndrome,01,00,,2021-07-07,Under Control,"Case reported from Village–Haripur Mishing Gaon,"
+2021,27,Assam,Nagaon,Japanese Encephalitis,01,00,,2021-07-05,Under Control,"Case reported from Village–Pub-Kandulimari, SC–"
+2021,27,Gujarat,Gandhi Nagar,Acute Diarrhoeal Disease,21,00,,2021-07-09,Under Control,"Cases reported from Sector-2, UPHC, Dholakuva."
+2021,27,Gujarat,Gandhi Nagar,Cholera,06,00,2021-07-03,2021-07-05,Under Control,"Cases reported from SC-UHC Kalol-1, UHC Klaol-"
+2021,27,Gujarat,Kheda,Cholera,10,00,2021-07-14,2021-07-14,Under Surveillance,"Cases reported from Village, SC & PHC– Sandhana,"
+2021,27,Karnataka,Dharwad,Dengue,02,00,2021-07-05,2021-07-05,Under Control,"Cases reported from Village–Mandihal, PHC–"
+2021,27,Maharashtra,Ahmednagar,Chikungunya,11,00,2021-07-07,2021-07-07,Under Surveillance,"Cases reported from Village–Gurewadi, Nanaj, Tal–"
+2021,27,Maharashtra,Amravati,Dengue,03,01,2021-07-01,2021-07-05,Under Control,Cases reported from at Gurkunj Mozari. 11 samples
+2021,27,West Bengal,Birbhum,Acute Diarrhoeal Disease,27,,,,05-07-21,Under Surveillance
+2021,27,Assam,Nalbari,Japanese Encephalitis,01,01,,,Under Control,The deceased case was a 77 year old male who reported
+2021,27,Kerala,Palakkad,Dengue,23,00,,,Under Surveillance,Under Surveillance
+2021,27,Maharashtra,Satara,Dengue,25,00,2021-06-22,,Under Surveillance,Under Surveillance
+2021,27,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,21,02,,,Under Surveillance,"Cases reported from Village & SC–Harishankarpur, Block– Niyamtabaad. The deceased patients were females aged 4 and 7 years old respectively. District RRT investigated the outbreak. Health education was given."
+2021,27,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,42,02,2021-06-27,,Under Control,"Cases reported from Village–Dedhwaliya, SC–Sahidgav,"
+2021,14,Karnataka,Dharwad,Dengue,10,00,,2021-04-10,Under Surveillance,Under Surveillance
+2021,14,Kerala,Trivandrum,Food Poisoning,05,00,,2021-04-12,,"Cases reported from Village Corporation, PHC"
+2021,14,Kerala,Ernakulam,Acute Diarrhoeal Disease,50,00,,2021-04-12,Under Surveillance,Under Surveillance
+2021,14,Kerala,Palakkad,Dengue,07,00,,2021-04-12,Under Surveillance,Under Surveillance
+2021,14,Kerala,Wayanad,Dysentery,01,01,,2021-04-05,Under Surveillance,Under Surveillance
+2021,14,Meghalaya,East Khasi Hills,Acute Diarrhoeal Disease,08,00,2021-04-05,2021-04-08,Under Surveillance,"Cases reported from Village Riwai, PHC"
+2021,14,West Bengal,Burdhaman,Acute Diarrhoeal Disease,41,00,2021-04-06,2021-04-07,Under Surveillance,Cases reported from Purba Bardhaman/
+2021,14,West Bengal,Hooghly,Cholera,25,00,2021-04-07,2021-04-08,Under Surveillance,"Cases reported from Boso (Unni Sagar Par),"
+2021,14,West Bengal,Howrah,Acute Diarrhoeal Disease,31,00,2021-04-05,2021-04-06,Under Surveillance,Cases reported from Village Choudhuripara &
+2021,14,Assam,Jorhat,Rubella,01,00,2021-03-24,,Under Surveillance,"Case reported from SC Baruah Gaon, BPHC Karanga,"
+2021,47,Jharkhand,West Singhbhum,Chickenpox,06,00,,2021-11-23,Under Surveillance,Under Surveillance
+2021,47,Kerala,Kasaragod,Food Poisoning,23,00,,2021-11-25,Under Surveillance,Under Surveillance
+2021,47,Kerala,Pathanamthitta,Food Poisoning,39,00,,2021-11-26,Under Surveillance,Under Surveillance
+2021,47,Kerala,Kollam,Viral Hepatitis-B,04,00,,2021-11-29,Under Surveillance,Under Surveillance
+2021,47,Kerala,Kollam,Food Poisoning,13,00,,2021-11-26,Under Surveillance,Under Surveillance
+2021,47,Kerala,Kollam,Viral Hepatitis-C,06,00,2021-11-26,2021-11-29,Under Surveillance,"Cases reported from PHC/HSC Vadi,"
+2021,47,Maharashtra,Nanded,Food Poisoning,250,00,2021-11-23,2021-11-24,Under Surveillance,"Cases reported from SC Digras(K), PHC Kurula,"
+2021,47,Maharashtra,Nanded,Chikungunya,09,00,2021-11-23,2021-11-28,Under Surveillance,"Cases reported from Village Nagral, SC Tadkhel,"
+2021,47,Maharashtra,Thane,Dengue,01,01,2021-11-01,2021-11-25,Under Surveillance,"Case reported from Jesan Park, Bandarwadi"
+2021,47,Tamil Nadu,Salem,Acute Diarrhoeal Disease,13,00,2021-11-22,2021-11-26,Under Surveillance,Cases reported from Kavery College Female
+2021,47,Tamil Nadu,Kallakurichi,Acute Diarrhoeal Disease,19,00,2021-11-22,2021-11-23,Under Control,Cases reported from Rishivandiyam-SMSA (Girls
+2021,47,Telangana,Rangareddy,Acute Diarrhoeal Disease,16,00,2021-11-26,2021-11-27,Under Control,Cases reported from Mahatma Jyothibaphule BC
+2021,47,Uttar Pradesh,Fatehpur,Zika Virus Disease,01,00,2021-11-25,2021-11-26,Under Control,"Case reported from Village Trilokipur Fatehpur,"
+2021,47,Kerala,Thrissur,Acute Diarrhoeal Disease,57,00,,,Under Surveillance,Under Surveillance
+2021,47,Telangana,Nalgonda,Dengue,09,00,,,Under Control,"Cases reported from Batlakava Colony, Munugod, District"
+2021,47,Uttar Pradesh,Jhansi,Measles,10,00,,,Under Control,"Cases reported from Village Chandrapura Badagaon,"

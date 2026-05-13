@@ -1,0 +1,23 @@
+<style>
+    @keyframes targetSlideIn { from { opacity:0; transform:translateX(-12px); } to { opacity:1; transform:translateX(0); } }
+    @keyframes pulseDot { 0%,100%{box-shadow:0 0 0 0 rgba(175,75,58,0.4)} 50%{box-shadow:0 0 0 6px rgba(175,75,58,0)} }
+</style>
+<div style="padding: 24px; border: 1px solid var(--border-color); background: var(--bg-panel); margin-bottom: 24px; animation: targetSlideIn 0.5s cubic-bezier(0.19, 1, 0.22, 1) both; position: relative; overflow: hidden;">
+    <div style="position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: linear-gradient(to bottom, #AF4B3A, #BD883E);"></div>
+    <div style="font-family: 'Inter', sans-serif; font-size: 0.72rem; color: var(--text-label); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+        <div style="width: 8px; height: 8px; border-radius: 50%; background: #AF4B3A; animation: pulseDot 2s ease-in-out infinite;"></div>
+        Primary Threat Objective
+    </div>
+    <div style="font-family: 'Fraunces', serif; font-size: 1.6rem; color: var(--text-main); margin-bottom: 8px;">[[DISTRICT_NAME]], [[STATE_NAME]]</div>
+    <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
+        <span style="font-family: 'Inter', sans-serif; font-size: 0.9rem; color: #BD883E; font-weight: 500;">[[DISEASE]]</span>
+        <span style="height: 4px; width: 4px; border-radius: 50%; background: var(--border-color);"></span>
+        <span style="font-family: 'Inter', sans-serif; font-size: 0.9rem; color: var(--text-muted);">[[CASES]] projected cases</span>
+    </div>
+    <div style="display: flex; align-items: center; gap: 8px;">
+        <div style="flex: 1; height: 3px; background: var(--border-color); border-radius: 2px; overflow: hidden;">
+            <div style="height: 100%; background: linear-gradient(90deg, #6C7A5D, #BD883E, #AF4B3A); width: [[PROB]]; border-radius: 2px; transition: width 1s ease;"></div>
+        </div>
+        <span style="font-family: 'Inter', sans-serif; font-size: 0.8rem; color: var(--text-muted); white-space: nowrap;">[[PROB]]</span>
+    </div>
+</div>

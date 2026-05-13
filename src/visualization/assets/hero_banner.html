@@ -1,0 +1,37 @@
+<style>
+    @keyframes fadeSlideUp { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes countUp { from { opacity:0; transform:scale(0.8); } to { opacity:1; transform:scale(1); } }
+    @keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+    .hero-wrap { padding: 0 40px; margin-bottom: 0; animation: fadeSlideUp 0.6s cubic-bezier(0.19, 1, 0.22, 1) both; }
+    .hero-inner { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid var(--border-color); padding-bottom: 8px; }
+    .hero-title { font-family: 'Fraunces', serif; font-size: 2.6rem; font-weight: 400; color: var(--text-main); margin: 0; line-height: 1.2; }
+    .hero-sub { font-family: 'Inter', sans-serif; font-size: 0.95rem; color: var(--text-muted); margin-top: 14px; line-height: 1.6; }
+    .hero-stat-label { font-family: 'Inter', sans-serif; font-size: 0.72rem; color: var(--text-label); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 4px; }
+    .hero-stat-val { font-family: 'Fraunces', serif; font-size: 2rem; color: var(--text-main); animation: countUp 0.8s cubic-bezier(0.19, 1, 0.22, 1) both; }
+    .hero-stat-val:nth-child(2) { animation-delay: 0.15s; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 2px; background: linear-gradient(90deg, rgba(141,122,94,0.08), rgba(141,122,94,0.15), rgba(141,122,94,0.08)); background-size: 200% 100%; animation: shimmer 3s linear infinite; font-family: 'Inter', sans-serif; font-size: 0.72rem; color: var(--text-label); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 8px; }
+</style>
+<div class="hero-wrap">
+    <div class="hero-inner">
+        <div style="max-width: 60%;">
+            <h2 class="hero-title">
+                [[SELECTED_WEEK]], [[TARGET_FORECAST_YEAR]]
+            </h2>
+
+            <div class="hero-badge">
+                <svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="#6C7A5D"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle></svg>
+                EpiCast Engine Active
+            </div>
+        </div>
+        <div style="display: flex; gap: 48px; text-align: right;">
+            <div>
+                <div class="hero-stat-label">Pressure Index</div>
+                <div class="hero-stat-val">[[NOPI_PCT]]%</div>
+            </div>
+            <div>
+                <div class="hero-stat-label">Projected Cases</div>
+                <div class="hero-stat-val" style="animation-delay: 0.2s;">[[TOTAL_CASES]]</div>
+            </div>
+        </div>
+    </div>
+</div>

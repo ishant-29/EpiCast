@@ -1,0 +1,1010 @@
+year,week,state,district,disease,cases,deaths,start_date,report_date,status,comments
+2016,7,Assam,Cachar,Acute Diarrhoeal Disease,12,,,,Under Control,"Cases reported from BPHC Jalalpur, MPHC"
+2016,7,Assam,Lakhimpur,Chickenpox,07,,,,Under Control,"Cases reported from Village Berbhanga, BPHC"
+2016,7,Bihar,Madhubani,Food Poisoning,21,,,,Under Surveillance,Under Surveillance
+2016,7,Bihar,Purnia,Acute Diarrhoeal Disease,52,,,,Under Control,Cases reported from Village/SC Vinovagram.
+2016,7,Bihar,Shekhpura,Chickenpox,22,,,,Under Surveillance,Under Surveillance
+2016,7,Gujarat,Junagadh,Viral Hepatitis-E,21,,,,Under Control,"Cases reported from Village/SC/PHC Bantwa,"
+2016,7,Gujarat,Kheda,Chickenpox,70,,,,Under Control,"Cases reported from Village/SC Khutaj, PHC"
+2016,7,Gujarat,Mahesana,Measles,07,,,,Under Control,"Cases reported from Village Gorad, PHC"
+2016,7,Gujarat,Sabarkantha,Food Poisoning,31,,,,Under Control,"Cases reported from Village Badam Kampa, SC"
+2016,7,Jammu & Kashmir,Jammu,Viral Hepatitis-A,30,,,,Under Surveillance,Under Surveillance
+2016,7,Jharkhand,Bokaro,Measles,20,,,,Under Surveillance,Under Surveillance
+2016,7,Jharkhand,Sahebganj,Chickenpox,20,,,,Under Control,"Cases reported from Village Choti Baghiyaman,"
+2016,7,Jharkhand,West Singhbhum,Chickenpox,22,,,,Under Surveillance,Under Surveillance
+2016,7,Karnataka,Chickaballpura,Chickenpox,17,,,,Under Control,Cases reported from Village Haristala and
+2016,7,Karnataka,Chitradurga,Chickenpox,28,,2017-02-17,2017-02-17,Under Surveillance,Under Surveillance
+2016,7,Karnataka,Dakshin Kannada,Measles,22,,,,Under Control,"Cases reported from Village Karambaru,"
+2016,7,Karnataka,Tumkur,Chikungunya,35,,,,,Cases reported from Village Vinayaknagar
+2016,7,Karnataka,Tumkur,Chickenpox,14,,,,Under Surveillance,Under Surveillance
+2016,7,Karnataka,Tumkur,Mumps,11,,,,Under Surveillance,Under Surveillance
+2016,7,Karnataka,Tumkur,Chickenpox,15,,,,Under Surveillance,Under Surveillance
+2016,7,Karnataka,Yadgiri,Chikungunya,10,,,,Under Control,"Cases reported from Village Shanthapura, SC"
+2016,7,Maharashtra,Kolhapur,Chickenpox,174,,,,Under Control,"Cases reported from AP/SC/PHC Sarvade, Block"
+2016,7,Odisha,Bolangir,Acute Diarrhoeal Disease,24,,,,Under Control,"Cases reported from 2 villages of SC Odiapali,"
+2016,7,Odisha,Khurda,Dysentery,17,,,,Under Control,"Cases reported from SC Singarama, CHC/Block"
+2016,7,Punjab,Mansa,Mumps,32,,,,Under Control,"Cases reported from Village Khillan, PHC"
+2016,7,Rajasthan,Bhilwara,Measles,15,,,,Under Control,"Cases reported from PHC Khamor, Block"
+2016,7,Tamil Nadu,Tiruvallur,Food Poisoning,50,,,,Under Control,Cases reported from Village/HSC/PHC
+2016,7,Tamil Nadu,Tiruvannamalai,Acute Diarrhoeal Disease,55,,,,Under Control,"Cases reported from Village Arunagirimangalam,"
+2016,7,Telangana,Jagityal,Food Poisoning,11,,,,Under Control,"Cases reported from Village Chendoli, PHC"
+2016,7,Uttar Pradesh,Siddharth Nagar,Acute Diarrhoeal Disease,15,,,,Under Control,"Cases reported from Village Kolhuwa, SC"
+2016,7,West Bengal,Purulia,Chickenpox,41,,,,,"Cases reported from Village/SC Hutmura, Hamlet"
+2016,7,Bihar,Nalanda,Measles,27,,,,Under Surveillance,Under Surveillance
+2016,7,Bihar,Nalanda,Viral Hepatitis-E,63,,,,Under Surveillance,Under Surveillance
+2016,7,Bihar,Nalanda,Measles,38,,,,Under Control,"Cases reported from Village Jhalar (Nahub HSC), PHC Rajgiri."
+2016,7,Gujarat,Panchmahal,Measles,13,,,,Under Control,"Cases reported from Village/UHC Satpul, Block Godhra."
+2016,7,Jharkhand,Ranchi,Chickenpox,07,,,,Under Surveillance,Under Surveillance
+2016,7,Jharkhand,Simdega,Anthrax,05,,,,Under Surveillance,Under Surveillance
+2016,7,Kerala,Malappuram,Enteric Fever,109,,,,Under control,"Cases reported from Village Mediyirippu, PHC Nediyirippu,"
+2016,7,Maharashtra,Amravati,Measles,23,,,,Under Control,Cases reported from Urban Block (Amravati Municipal
+2016,7,Maharashtra,Dhule,Food Poisoning,85,,,,Under Control,"Cases reported from APHC Medical College, SC Morane, PHC"
+2016,7,Meghalaya,Jaintia Hills,Measles,38,,,,Under Control,"Cases reported from Village/SC Mupliang, PHC Mihmyntdu,"
+2016,7,Rajasthan,Sikar,Measles,31,,,,Under Control,"Cases reported from Village Basarikhurd, Mawandakala,"
+2016,7,Uttar Pradesh,Ghazipur,Measles,10,,,,Under Control,"Cases reported from Village/Sub center Barahpurvill-pachara,"
+2016,7,West Bengal,Purulia,Measles,31,,,,Under Surveillance,Under Surveillance
+2016,8,Arunachal Pradesh,Siang,Measles,06,,,,Under Surveillance,"Cases reported from Village Riew under Riew PHC, Sinag. District RRT investigated the outbreak. House to house survey done. Majority of cases were in 04 to 07 years of age group. All cases treated symptomatically. Health education given."
+2016,8,Bihar,Banka,Food Poisoning,42,,,,Under Surveillance,"Cases reported from Village Aurea, SC/PHC/Block Barahat. District RRT investigated the outbreak. House to house survey done. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2016,8,Bihar,Nalanda,Measles,08,,,,Under Control,"Cases reported from Village Rajwan, Block Asthawan, HSC Muhammadpur. District RRT investigated the outbreak. House to house survey done. Majority of cases were in 1 to 10 years age group. 02 Blood samples tested at Patna Medical college found positive for Measles and 01 Urine sample, result awaited. All cases treated symptomatically. Health education given."
+2016,8,Dadra and Nagar Haveli,Dadra & Nagar Haveli,Chickenpox,19,,,,Under Surveillance,"Cases reported from Village/SC/PHC of Masat Padaripada, Block Silvassa. District RRT investigated the outbreak. House to house survey done. 06 Serum samples collected and send to NIV Pune; Result awaited. All cases treated symptomatically. Health education given."
+2016,8,Gujarat,Dev Bhumi Dwarka,Acute Diarrhoeal Disease,38,,,,Under Control,"Cases reported from Village Timbdi, SC Bharana, PHC Vadtra, Block Khambhaliya. District RRT investigated the outbreak. House to house survey done. Contaminated water could be the probable cause of the outbreak. All 03 Water samples tested at DPHL Khambhaliya; found positive. All cases treated symptomatically. Health education given."
+2016,8,Bihar,Vaishali,Chickenpox,20,,,,Under Control,"Cases reported from Village Rohua Chamartoli,"
+2016,8,Daman & Diu,Daman & Diu,Chickenpox,23,,,,Under Control,"Cases reported from Chawls of Dabhel, Ghelwad &"
+2016,8,Jammu & Kashmir,Kulgam,Viral Hepatitis-E,13,,,,Under Surveillance,Under Surveillance
+2016,8,Kerala,Kottayam,Jaundice,10,,,,Under Surveillance,Under Surveillance
+2016,8,Kerala,Ratlam,Chickenpox,21,,,,,"Cases reported from Village/ S/C Nagara, CHC/Block Bilpank."
+2016,8,Maharashtra,Akola,Measles,18,,,,Under Control,Cases reported from Village Akola Corporation Naya Baidpura
+2016,8,Maharashtra,Nashik,Measles,09,,,,Under Surveillance,Under Surveillance
+2016,8,Maharashtra,Nashik,Chickenpox,39,,,,,"Cases reported from Village Asna, SC Aahurli, PHC Vaitarna,"
+2016,8,Odisha,Khurda,Measles,05,,,,Under Control,"Cases reported from Village Ghatikia, Block Bhuvaneshwar,"
+2016,8,Uttar Pradesh,Ambedkar Nagar,Measles,20,,,,Under Surveillance,Under Surveillance
+2016,8,Uttar Pradesh,Jalaun,Measles,07,,,,Under Surveillance,Under Surveillance
+2016,8,Uttar Pradesh,Kaushambi,Chickenpox,22,,,,Under Control,"Cases reported from Village Jamdua, Sub center-Para"
+2016,9,Assam,Bongaigaon,Food Poisoning,39,,,2017-02-27,Under Surveillance,Under Surveillance
+2016,9,Gujarat,Bharuch,Food Poisoning,14,,,2017-03-01,Under Control,"Cases reported from Village/ SC Nava Diva, PHC Jitali, Block Ankleshwar. District RRT investigated the outbreak. House to house survey done. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2016,9,Gujarat,Mahesana,Measles,06,,,2017-03-02,Under Control,"Cases reported from Village Ditasan, SC Punasan, PHC Jugudan .District RRT investigated the outbreak. House to house survey done. Age group of affected cases was: Age in 0-1 2-5 6-15 years No of 01 02 03 cases All 06 Blood samples tested at BJMC, Ahmedabad; found positive for Measles. All cases treated symptomatically. Health education given."
+2016,9,Gujarat,Patan,Acute Diarrhoeal Disease,59,,,2017-02-27,Under Control,"Cases reported from Village Nanichandur, PHC Dudkha, Block Sami. District RRT investigated the outbreak. House to house survey done. Contaminated drinking water could be the probable cause of the outbreak. 03 Stool samples tested negative for enteric pathogen and 02 Water samples found non-potable at Dharpur Medical College. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2016,9,Gujarat,Patan,Food Poisoning,116,,,2017-03-01,Under Control,"Cases reported from Village Balva, SC Bavla, PHC Kansa, Taluka Sarasvati. District RRT investigated the outbreak. House to house survey done. All cases consumed food items salad, barfi, etc at a ceremony. Food sample collected; Result awaited. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2016,9,Gujarat,Rajkot,Acute Diarrhoeal Disease,23,,,2017-03-03,Under Control,"Cases reported from Village Vankarvas, PHC Khokhadad, Taluk Rajkot. District RRT investigated the outbreak. House to house survey done. All 13 Stool samples tested negative for enteric pathogens and 02 Water samples found potable at PDU Rajkot. All cases treated symptomatically. Health education given."
+2016,9,Gujarat,Valsad,Measles,17,,,2017-03-02,Under Control,"Cases reported from Village Amarnagar, PHC Karvad, Block Vapi. District RRT investigated the outbreak. House to house survey done. Age group of affected cases was: Age in 0-1 2-5 6-15 complete d years No of 04 08 05 cases Out of 05 Serum samples tested at BJMC, Ahmedabad; 4 were positive for Measles. All cases treated symptomatically. Health education given."
+2016,9,Gujarat,Valsad,Measles,16,,,2017-03-02,Under Control,"Cases reported from UHC Dungara Urban, Block Vapi. District RRT investigated the outbreak. House to house survey done. Age group of affected cases was: Age in 0-1 2-5 6-15 complete d years No of 01 13 02 cases"
+2016,9,Karnataka,Bagalkot,Food Poisoning,41,,,2017-03-06,Under Control,Cases reported from Morarji Desai Residential
+2016,9,Madhya Pradesh,Bhopal,Measles,09,,,2017-02-27,Under Surveillance,"Cases reported from Village Gadha Brahmin, SHC Khatakhedi, PHC Nazirabad, Block Berasia. District RRT investigated the outbreak. House to house survey done. All 05 Blood serum samples tested at Govt. Medical College Bhopal found positive for Measels;03 Throat and Urine sample collected and sent to NIV, Pune, Result awaited. All cases treated symptomatically. Health education given."
+2016,9,Maharashtra,Akola,Measles,15,,,2017-02-28,Under Control,"Cases reported from Village Dalambi, SC Kolambi, PHCKurankhed. DistrictRRT investigated the outbreak. House to house survey done. Affected cases were 0-8 years of age. Out of 06 serum samples tested at NIV Pune; 05 found positive for IgM Measles. All cases treated symptomatically. Health education given."
+2016,9,Maharashtra,Ahmednagar,Measles,13,,,2017-03-02,Under Surveillance,"Cases reported from Village Dynashawar International School, SC Bhanashivra, PHC TokaNewasa. DistrictRRT investigated the outbreak. House to house survey done. Affected cases belong to 6 to 11 yrs of age. Out of 04 serum samples tested at NIV Pune; 03 found positive for IgM Measles. All cases treated symptomatically. Health education given"
+2016,9,Odisha,Deogarh,Food Poisoning,14,,,2017-03-04,Under Control,"Cases reported from Village Bhalupali (Munda Sahi), SC Purukunda, CHC Bamparda, Block Barkote. District RRT investigated the outbreak. House to house survey done. All 11 Water samples tested by OT & H2S method at DPHL, Deogarh, found potable. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2016,9,Punjab,SAS Nagar,Cholera,135,,,2017-03-02,Under Surveillance,Under Surveillance
+2016,9,Rajasthan,Alwar,Measles,20,,,2017-03-06,Under Surveillance,"Cases reported from Village Nangal Sohan, SC Kanoli, CHC Pinan, Block Reni. District RRT investigated the outbreak. House to house survey done. Majority of cases were in 01 to 10 years of age group. Out of 09 Serum samples tested at SMS Jaipur, 08 found positive for IgM Measles. All cases treated symptomatically. Health education given."
+2016,9,Rajasthan,Dholpur,Food Poisoning,215,,,2017-03-06,Under Control,"Cases reported from Village Naseelpur, Block Rajakhera. District RRT investigated the outbreak. House to house survey done. Health camp organized and all cases treated symptomatically. Health education given."
+2016,9,Tamil Nadu,Salem,Acute Diarrhoeal Disease,04,,,2017-06-03,Under Control,"Cases reported from Village Kommaliyur Kattuvalavu, HSC Palpakki, PHC Panchanampatti, Block Omalur. District RRT investigated the outbreak. House to house survey done. Majority of cases were in 01 to 05 years of age group. 02 Water samples tested at DPHL, Salem, found potable. All cases treated symptomatically. Health education given."
+2016,9,Tamil Nadu,Villupuram- Kallakurichi,Acute Diarrhoeal Disease,29,,,2017-03-06,Under Control,"Cases reported from Village Ariyan Thakka, HSC/PHC/Block Rishivandiyam. District RRT investigated the outbreak. House to house survey done. Majority of cases were more than 14 years of age group. 02 Water samples tested at DPHL Villupuram; found non potable. All cases treated symptomatically. Health education given."
+2016,9,Tripura,Dhalai,Acute Diarrhoeal Disease,06,,,2017-03-05,Under Control,"Cases reported from Laltinlow Para of Simbukehak under Nakshipura, SC Kamalpur PHC Salema. District RRT investigated the outbreak. House to house survey done. Lab samples collected. Health camp organized in the school and all cases treated symptomatically. Health education given. Deceased was 24 year old female."
+2016,9,Uttar Pradesh,Ghazipur,Chickenpox,08,,,2017-03-01,Under Control,"Cases reported from Village Dharikala, SC Sarai sarif, PHC/Block Deokali. District RRT investigated the outbreak. House to house survey done.All cases treated symptomatically. Health education given."
+2016,9,Uttar Pradesh,Pratapgarh,Chickenpox,18,,,2017-03-04,Under Control,"Cases reported from Village Gajipur, SC Umari, CHC/Block Sandwa Chandrika. District RRT investigated the outbreak. House to house survey done. Majority of cases were above 15 years of age group. All cases treated symptomatically. Health education given."
+2016,9,West Bengal,Bankura,Food Poisoning,113,,,2017-03-02,Under Surveillance,"Cases reported from Village Bansa, SC Tilabaid, GP Gopalpur, Block Hirbandh. District RRT investigated the outbreak. House to house survey done. All cases had consumed Prasad at a religious ceremony. 02 Stool samples tested negative for enteric pathogens at BSMCH, Bankura, 07 Water sample and 06 Food sample collected and sent to Public Health Lab, Kolkata, result awaited. Health camp organized and all cases treated symptomatically. Health education given."
+2016,9,Assam,Dhemaji,Chickenpox,15,,,,,"Cases reported from Village Adikalia Baligaon, SC Hatipara"
+2016,9,Assam,Dibrugarh,Acute Diarrhoeal Disease,21,,,,Under Surveillance,Under Surveillance
+2016,9,Assam,Karimganj,Chickenpox,07,,,,Under Control,"Cases reported from Village Bashail, SC/ BPHC Kachuadam. District RRT investigated the outbreak. House to house survey done. Majority of cases were in 01 to 05 years of age group. All cases treated symptomatically. Health education given."
+2016,9,Bihar,Nalanda,Chickenpox,26,,,,Under Surveillance,"Cases reported from Village/HSC Dongi, PHC Rajgir. District RRT investigated the outbreak. House to house survey done. Majority of cases were less than and equal to 10 years of age group. All cases treated symptomatically. Health education given."
+2016,9,Bihar,Nalanda,Chickenpox,12,,,,Under Surveillance,"Cases reported from Village Gosai Math, HSC Gonkura. District RRT investigated the outbreak. House to house survey done. Majority of cases were in 04 to 09 years of age group. All cases treated symptomatically. Health education given."
+2016,9,Bihar,Nalanda,Measles,08,,,,Under Surveillance,"Cases reported from Village Daudpur, HSC Govindpur Belgari, Block Noorsarai. District RRT investigated the outbreak. House to house survey done. Out of 05 Blood samples tested at Patna Medical College, 02 found positive for Measles. All cases treated symptomatically. Health education given."
+2016,9,Bihar,Samastipur,Chickenpox,134,,,2017-02-22,Under Surveillance,"Cases reported from Ward No. 2 and 4, SC Balha, PHC/ CHC /"
+2016,9,Chhattisgarh,Bemetara,Chickenpox,72,,,2017-02-11,Under Control,"Cases reported from 3 villages of PHC Gudheli, Block/CHC Birla. Details are as below: Village SC No of cases Uffra Uffra 25 Godgiri Godgiri 09 Khangarpat Singardih 38 District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2016,9,Chhattisgarh,Janjgir,Measles,13,,,2017-02-20,Under Surveillance,"Cases reported from Village Dumarpara, SC Deragarh, PHC Lavsara, CHC Sakti. District RRT investigated the outbreak. House to house survey done. Blood sample tested at CIMS Bilaspur found negative for varicella .All cases treated symptomatically. Health education given."
+2016,9,Gujarat,Jamnagar,Measles,15,,,2017-01-30,Under Control,"Cases reported from Village Chellapatti, SC Chela, PHC Lakhabaval, Block Jamnagar. District RRT investigated the outbreak. House to house survey done. Age group of affected cases was: Age in 0-1 2-5 6-15 16 & completed above years No of 01 07 06 01 cases Out of 06 Serum samples tested at BJMC, Ahmedabad; 5 were positive for Measles. Throat & Urine sample sent to NIV, Pune; result awaited. All cases treated symptomatically. Health education given."
+2016,9,Gujarat,Jamnagar,Measles,34,,,2017-02-19,Under Control,"Cases reported from Village Dhararnagar, PHC Dabasna, Block Lalpur. District RRT investigated the outbreak. House to house survey done. Age group of affected cases was: Age in 0-1 2-5 6-15 completed years No of 08 13 13 cases"
+2016,9,Jharkhand,Dhanbad,Chickenpox,24,,,2017-02-22,Under Control,"Cases reported from Village Ekra Harijan Basti, HSC Kankani, Block Dhanbad Sadar. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2016,9,Karnataka,Chitradurga,Measles,14,,,2017-03-02,Under Surveillance,"Cases reported from RKM Residential Pvt. School, Village"
+2016,9,Maharashtra,Ahmednagar,Food Poisoning,06,,,2017-02-21,Under Control,"Cases reported from PHC PimpalgainTappa, Taluk Pathardi. DistrictRRT investigated the outbreak. House to house survey done. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2016,9,Maharashtra,Bhandara,Measles,11,,,2017-02-09,Under Surveillance,"Cases reported from Village Gopiwada&Dhargaon, SC/PHC Shahapur&Dhargaon, BlockBhandara. DistrictRRT investigated the outbreak. House to house survey done. All cases were 2-8 years of age. All 05 Serum samples tested at NIV Pune, were found negative for measles. All cases treated symptomatically. Health education given."
+2016,9,Maharashtra,Bhandara,Chickenpox,29,,,2017-02-22,Under Control,"Cases reported from Village Khutsawari, SC Hardoli, PHC Andhaigaon, BlockMohadi. DistrictRRT investigated the outbreak. House to house survey done. All cases were 5-8 years of age. 05 Blood serum samples collected and sent to GMC, Nagpur. All cases treated symptomatically. Health education given."
+2016,9,Maharashtra,Bhandara,Measles,08,,,2017-02-18,Under Surveillance,"Cases reported from Village DongriBz, Navargaon, MachcheraManded, Sukali. District RRT investigated the outbreak. House to house survey done. Age group 1-4 5-8 (years) cases 02 06 All 05 serum samples tested at NIV Pune; found positive for IgM Measles. All cases treated symptomatically. Health education given."
+2016,9,Maharashtra,Bhandara,Food Poisoning,50,,,2017-01-30,Under Control,"Cases reported from VillageSamewada, SC/PHC Pimpalgaon, Block Lakhani. DistrictRRT investigated the outbreak. House to house survey done. All cases consumed common meal at a social ceremony. 02 Stool samples tested negative for enteric pathogens"
+2016,9,Maharashtra,Sangli,Viral Hepatitis-E,14,,,2017-01-27,Investigation Open,"Cases reported from Village/SC Bhilwadi, Malwadi, PHC"
+2016,9,Meghalaya,Jaintia Hills,Measles,26,,,2017-01-21,Under Surveillance,"Cases reported from Village Moolang, SC Moolamanoh, PHC Rymbai, Block Khliehriat. District RRT investigated the outbreak. House to house survey done. Out of 06 Blood samples tested at GMC, Guwahati; 4 were positive for IgM Measles. All cases treated symptomatically. Health education given. Deceased were two female children 4 and 6 years of age."
+2016,9,Odisha,Deogarh,Measles,08,,,2017-01-21,Under Control,"Cases reported from Village Mahasindhu & Rengta, CHC Chhatbar, Block Reamal. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2016,9,Odisha,Koraput,Anthrax,04,,,2017-02-15,Under Control,"Cases reported from Village Outdora, SC Murkar, PHC Dasmantpur. District RRT investigated the outbreak. House to house survey done. Out of 4 samples tested by Gram staining, 3 samples tested positive for GPB resembling Bacillus anthracis at DPHL, Koraput. All cases treated symptomatically. Health education given. Awareness camp undertaken by Animal Husbandry department."
+2016,9,Tamil Nadu,Dindigul,Enteric Fever,27,,,2017-02-03,Under Control,"Cases reported from Village Kodaikanal Municipality Area, Backiyapuram, Ugarthe nagar, Anna nagar, Tarnarpuram, Teresa Nagar, Naidupuram, PHC Kodaikanal UPHC, Block Kodaikanal. District RRT investigated the outbreak. House to house survey done. 27 Serum Sample sent to GH, Kodaikanal. Results : 12 Sample positive for Widal and 15 sample negative . All cases treated symptomatically. Health education given."
+2016,9,Tamil Nadu,Salem,Acute Diarrhoeal Disease,16,,,2017-02-22,Under Control,"Cases reported from Village MGR Nagar, HSC Edaganasalai, PHC E. Kattur, Block Magudanchavedi. District RRT investigated the outbreak. House to house survey done. all cases had consumed stale food in Local religious festival gathering containing ragi conji with green Chilli & Onion.. Majority of cases were more than 14 years of age group. 4- Water, 1-Food & 3 -Stool Samples sent to DPHL Salem, of which all water samples tested non potable. All cases treated symptomatically. Health education given."
+2016,9,Uttar Pradesh,Ghazipur,Chickenpox,10,,,,Under Control,"Cases reported from Harijan Basti, Village Chakdaudpur, SC Bharsar, Block Birno. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2016,9,Uttar Pradesh,Hardoi,Measles,07,,,,Under Surveillance,"Cases reported from Village Mallaharanpurwa, SC Semariya, Block/PHC Sandi. District RRT investigated the outbreak. House to house survey done. Age group of 01-04 05-09 affected cases c(completed years) No of cases 03 04 05 Serum samples collected and sent to SGPGI Lucknow; Result awaited. All cases treated symptomatically. Health education given."
+2016,9,Uttar Pradesh,Saharanpur,Measles,20,,,,Under Control,"Cases reported from Village Ababakerpur, PHC Sadoli, Block Sadoli Qadeem. District RRT investigated the outbreak. House to house survey done. Affected cases were 9 months to 11 years of age.06 Blood serum samples collected and sent to SGPGI Lucknow; Result awaited. All cases treated symptomatically. Health education given."
+2016,9,West Bengal,South 24 Parganas,Measles,103,,,,Under Surveillance,"Cases reported from Villages Joychandipur and Khastika, SC/GP Joychandipur, Block Bishnupur-II. District RRT investigated the outbreak. House to house survey done. 06 Blood, 02 Urine and 02 Throat swab samples collected and sent to Institute of Serology, Kolkata; result awaited. All cases treated symptomatically. Health education given."
+2016,10,Andhra Pradesh,Ananthapur,Food Poisoning,61,,,,Under Surveillance,"Cases reported from Village Ganapathipalli, SC Paideti. PHC Parigi. District RRT investigated the outbreak. House to house survey done. All cases had consumed common meal at a social ceremony. 02 water samples tested non potable at IPM Regional Lab, Kurnool and 03 Rectal Swabs tested positive for Klebsiella at Medical College Ananthapur. Food samples also collected. All cases treated symptomatically. Health education given."
+2016,10,Chandigarh,Chandigarh,Acute Diarrhoeal Disease,64,,,,Under Control,"Cases reported from Rehabilitation Colony Dhanas. District RRT investigated the outbreak. House to house survey done. All 04 Stool samples tested negative for enteric pathogens. Out of 6 water samples tested through MPN, 1 was found non potable. All cases treated symptomatically. Health education given."
+2016,10,Gujarat,Mahesana,Measles,07,,,,Under Control,"Cases reported from Village/SC Indrad, PHC Karannagar, Taluka Kadi. District RRT investigated the outbreak. House to house survey done. Age group of affected cases were : Age 0-1 2-5 6-15 >15 group (years) No of 01 01 03 02 cases All 06 serum samples tested at BJMC, Ahmedabad were found positive for Measles. All cases treated symptomatically. Health education given."
+2016,10,Gujarat,Patan,Viral Hepatitis-E,78,,,,Under Surveillance,"Cases reported from Urban Sidhpur, SC Sidhpur. District RRT investigated the outbreak. House to house survey done. Out of 12 serum samples tested at Medical College Dharpur Patan, 10 found positive for Hepatitis E and out of 05 Water samples tested at Taluka water Lab, Sidhpur, 3 found non potable. All cases treated symptomatically. Health education given."
+2016,10,Bihar,Jamui,Measles,14,,,,,"Cases reported from Das Tola, village Pathal Gatta, SC/ PHC"
+2016,10,Bihar,Jamui,Chickenpox,36,,,,,"Cases reported from Village Amba, SC/PHC/Block Aliganj."
+2016,10,Bihar,Katihar,Measles,18,,,,,"Cases reported from Village Khusar Tola and Miya Tola, SC"
+2016,10,Bihar,Nalanda,Chickenpox,10,,,,,"Cases reported from Village Indaut, SC/PHC/ Block Hilsa."
+2016,10,Bihar,Sheikhpura,Chickenpox,20,,,,Under Control,"Cases reported from Village Madari, SC Sirari, PHC/Block"
+2016,10,Bihar,Vaishali,Chickenpox,18,,,,Under Surveillance,Under Surveillance
+2016,10,Chhattisgarh,Gariyaband,Acute Diarrhoeal Disease,55,,,,Under Control,"Cases reported from Village Ganjaipuri, SC Kas, PHC"
+2016,10,Chhattisgarh,Janjgir,Measles,20,,,,Under Surveillance,Under Surveillance
+2016,10,Jharkhand,Pakur,Measles,05,,,,Under Surveillance,Under Surveillance
+2016,10,Karnataka,Tumkur,Chickenpox,14,,,,,Cases reported from PHC Akkirampura. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given.
+2016,10,Karnataka,Tumkur,Chickenpox,11,,,,,"Cases reported from Village Goods Shed Colony, PHC/CHC"
+2016,10,Kerala,Thrissur,Measles,10,,,,Under control,"Cases reported from Village Kodaserry, HSC Chattikulam,"
+2016,10,Madhya Pradesh,Barwani,Measles,12,,,,Under Control,"Cases reported from Village Sahgav, PHC Sajwani,"
+2016,10,Madhya Pradesh,Indore,Food Poisoning,79,,,,Under Control,"Cases reported from Village Simrol, Block Manpur. District"
+2016,10,Madhya Pradesh,Nimach,Measles,07,,,,Under Control,"Cases reported from Village Khajoori, SC Khajoori Mahaghar,"
+2016,10,Maharashtra,Osmanabad,Chickenpox,14,,,,Under Surveillance,Under Surveillance
+2016,10,Odisha,Koraput,Rubella,10,,,,Under Control,"Cases reported from Kangrapada New Upper Primary School,"
+2016,10,Odisha,Nawarangpur,Chickenpox,26,,,,,"Cases reported from Khaparidihi Ashram School, SC"
+2016,10,Rajasthan,Baran,Food Poisoning,47,,,,Under Control,"Cases reported from Village/SC Patunda, PHC Padgaow."
+2016,10,Uttar Pradesh,Lakhimpur Kheri,Food Poisoning,39,,,,Under Control,"Cases reported from Village Khetausa, SC Bhallia Bujurg,"
+2016,10,Uttar Pradesh,Siang,Measles,00,,,,,"6 Cases were reported from Village/PHC Riew. Cases have increased to 17 and, out of 5 serum samples tested at GMC, Guwahati, Assam, 3 found positive for Measles."
+2016,10,Uttar Pradesh,Nalanda,Chickenpox,00,,,,Under Surveillance,"26 Cases were reported in week 9 from Village/SC Dongi,70"
+2016,10,Uttar Pradesh,Bankura,Food Poisoning,00,,,,,"Cases reported from Village Bansa, SC Tilabaid, GP Gopalpur, Block Hirbandh. 02 Stool samples showed growth of commensal flora of GI tract at BSMC&H, Microbiology Lab"
+2016,11,Andhra Pradesh,Kadapa,Chikungunya,32,,,,Under Control,"Cases reported from Village Chinthapattayapalli, SC Gunthapalli, PHC Palli T.G., Mandal Badvel. District RRT investigated the outbreak. House to house survey done. Out of 08 Serum samples tested at Referral Lab, SVIMS Medical College, Tirupati. 04 found positive for Chikungunya IgM ELISA. All cases treated symptomatically. Health education given."
+2016,11,Assam,Chirang,Chickenpox,10,,,,Under Control,"Cases reported from Village Pubdamgaon and Nagdolbari, SC Pubdamgaon and Gorubhasha NSC, PHC Sidli. District RRT investigated the outbreak. House to house survey done. Cases treated symptomatically. Health education given."
+2016,11,Assam,Darrang,Food Poisoning,28,,,,Under Control,"Cases reported from Village Hirapara, BPHC/MPHC Dhula, SC Middle Hirapara. District RRT investigated the outbreak. House to house survey done. Al cases had consumed food in a MDM. Food samples and 01 Water sample collected and send to District level Laboratory PHE Department; Result awaited. All cases treated symptomatically. Health education given."
+2016,11,Bihar,Patna,Food Poisoning,36,,,,Under Surveillance,"Cases reported from Village Banauli Khurd, SC Chauri, Block/PHC, Paliganj. District RRT investigated the outbreak. House to house survey done. 01 Sample collected and send to PMCH. Patna; Result awaited. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2016,11,Bihar,Patna,Chickenpox,10,,,,Under Surveillance,"Cases reported from Village/SC Nathupur, Block/PHC Fatuha. District RRT investigated the outbreak. House to house survey done. Out of 05 Blood samples tested at PMCH Lab; 4 found positive for IgM VZV. All cases treated symptomatically. Health education given."
+2016,11,Bihar,Katihar,Chickenpox,11,,,,Under Control,"Cases reported from Village Shiwadih, SC Makaipur,"
+2016,11,Bihar,Madhubani,Chickenpox,18,,,,,"Cases reported from Village/SC Madhepura, PHC Pandaul."
+2016,11,Bihar,Patna,Chickenpox,16,,,,Under Surveillance,Under Surveillance
+2016,11,Bihar,Patna,Chickenpox,11,,,,Under Surveillance,Under Surveillance
+2016,11,Bihar,Patna,Chickenpox,10,,,,Under Surveillance,Under Surveillance
+2016,11,Gujarat,Gandhinagar,Food Poisoning,28,,,,,"Cases reported from Village/SC/PHC Chhala, Block"
+2016,11,Gujarat,Surat,Measles,40,,,,Under Control,"Cases reported from Village/SC Paria, PHC Sandhiyer, Block"
+2016,11,Karnataka,Tumkur,Chickenpox,18,,,,Under Surveillance,Under Surveillance
+2016,11,Maharashtra,Palghar,,23,,,,,"Cases reported from Village Dondale, SC Poshera, Block"
+2016,11,Maharashtra,Palghar,,05,,,,,"Cases reported from Village Patkar Pada, SC Sutrakar, Block"
+2016,11,Odisha,Koraput,Anthrax,02,,,,Under Control,"Cases reported from Village Khadagpur, CHC /GP/Sc"
+2016,11,Odisha,Koraput,Anthrax,07,,,,Under Control,"Cases reported from Village Kumbhikhari, SC Kadalimunda,"
+2016,11,Odisha,Chandauli,Chickenpox,15,,,,,"Cases reported from Village Sundehra, SC Bhatija, Block"
+2016,11,Odisha,,Chickenpox,12,,,,,"Cases reported from Village/SC Devlahawa grant, PHC/Block"
+2016,11,Odisha,Ramanathapuram- Paramakudi,Dengue,01,,,,14 cases and 1 death were reported from Block Mudukulathur.,14 cases and 1 death were reported from Block Mudukulathur.
+2016,12,Bihar,Jamui,Chickenpox,10,,,,Under Control,"Cases reported from Village/ Sub Center Bujhayat, PHC Sono. District RRT investigated the outbreak. House to house survey done. All 04 samples tested at PMCH, Patna found positive for Varicella. All cases treated symptomatically. Health education given."
+2016,12,Bihar,Katihar,Chickenpox,45,,,,Under Control,"Cases reported from following area of district Katihar Villa SC PHC Bloc No ge k case Majd Majd Kurs Kurs 14 ia ia ela ela Ballu Kheri 16 Tola a Badi Sirsa Katih Sadar 15 Majh ar eili Village/HSC Majdia, PHC/Block Kursela. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2016,12,Andhra Pradesh,Chitoor,Dengue,63,,,,Under Control,"Cases reported from Village Thimmasamudram, SC"
+2016,12,Bihar,Madhubani,Chickenpox,80,,,,Under Surveillance,Under Surveillance
+2016,12,Bihar,Madhubani,Chickenpox,12,,,,Under Surveillance,Under Surveillance
+2016,12,Bihar,West Champaran,Measles,37,,,,Under Surveillance,Under Surveillance
+2016,12,Jharkhand,Saraikela Kharsawan,Measles,13,,,,Under Surveillance,Under Surveillance
+2016,12,Jharkhand,Simdega,Cutaneous Anthrax,04,,,,Under Surveillance,Under Surveillance
+2016,12,Karnataka,Tumkur,Chickenpox,19,,,,Under Surveillance,Under Surveillance
+2016,12,Madhya Pradesh,Jhabua,Measles,09,,,,Under Control,"Cases reported from Village Bhabrapada, SC/PHC Ghughri,"
+2016,12,Madhya Pradesh,Ratlam,Measles,12,,,,Under Surveillance,Under Surveillance
+2016,12,Madhya Pradesh,Ratlam,Measles,12,,,,Under Control,"Cases reported from Village Pindvasa SHC Dhamedi,"
+2016,12,Maharashtra,Palghar,Measles,57,,,,Under Control,Cases reported from Village VVMC Vasai Viral Muncipal
+2016,12,Odisha,Koraput,Anthrax,08,,,,,Cases reported from two blocks of district Koraput. Details
+2016,12,Telangana,Kothagudem,Food Poisoning,250,,,,Under Control,Cases reported from Gurukula Residential School &
+2016,12,Uttar Pradesh,Kaushambi,Chickenpox,42,,,,Under Control,"Cases reported from Village Hishampur, PHC Manjhanpur."
+2016,12,West Bengal,Malda,Rubella,51,,,,Under Surveillance,Under Surveillance
+2016,13,Assam,Kamrup,Chickenpox,24,,,,Under Surveillance,"Cases reported from Village Panipara, SC Dhuparguri, BPHC Hajo. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2016,13,Bihar,Araria,Chickenpox,82,,,,Under Surveillance,"Cases reported from Village Paschim, PHC Aurahi, Block Forbisganj. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2016,13,Bihar,Darbhanga,Measles,26,,,,Under Control,"Cases reported from 2 villages of Block/PHC Baheri. Details are as follows: Affected Village PHC/Block Cases age group Paghari, Baheri 15 2-13 years Rupoliya 11 1-28 years District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2016,13,Chhattisgarh,Janjgir,Food Poisoning,96,,,,Under Control,"Cases reported from Village Mahuda, SC Uchchabhitthi, PHC Pahariya, CHC Baloda. District RRT investigated the outbreak. House to house survey done. Health camp organized and all cases treated symptomatically. Health education given."
+2016,13,Chhattisgarh,Korba,Food Poisoning,135,,,,Under Control,"Cases reported from Village Para Kalmiduggu, SHSC Darri, PHC Gopalpur, Block Katghora. District RRT investigated the outbreak. House to house survey done. Water sample tested at PHE Dept. Korba; found potable. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2016,13,Gujarat,Gandhinagar,Chickenpox,45,,,,Under Control,"Cases reported from Village Chhala, SC/PHC Pratiya, Block Gandhinagar. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2016,13,Assam,Dibrugarh,Dysentery,30,,2017-03-22,,Under Surveillance,Under Surveillance
+2016,13,Assam,Dibrugarh,Acute Diarrhoeal Disease,08,,2017-03-14,,Under Control,"Cases reported from Village Changmai Baruah Pathar, SC"
+2016,13,Bihar,Araria,Chickenpox,50,,2017-03-15,,,"Cases reported from Village Nagrahi, PHC/Block Raniganj."
+2016,13,Bihar,Munger,Chickenpox,13,,2017-03-20,,Under Control,"Cases reported from Village Bariyarpur Basti, Block/PHC"
+2016,13,Gujarat,Junagarh,Chikungunya,22,,2017-03-20,,Under Control,"Cases reported from SC/PHC Mekhadi, Block Mangrol. District"
+2016,13,Gujarat,Jamnagar,Measles,22,,2017-03-10,,Under Control,"Cases reported from UHC Sikka, Block Jamnagar. District RRT"
+2016,13,Gujarat,Jamnagar,Measles,08,,2017-03-02,,Under Control,"Cases reported from Village Ness area, PHC Padana, Block"
+2016,13,Maharashtra,Wardha,Leptospirosis,26,,2017-03-22,,Under Control,"Cases reported from Village Tarasawanga, CHC Sahur, Block"
+2016,13,Odisha,Nawarangpur,Chickenpox,18,,2017-03-18,,,"Cases reported from Village/SC Taragram, CHC Sanamosigam,"
+2016,13,Rajasthan,Alwar,Enteric Fever,133,,2017-03-21,,Under Surveillance,Under Surveillance
+2016,13,Uttar Pradesh,Aligarh,Measles,30,,2017-03-18,,Under Control,"Cases reported from Hamdardnagar-B (Urban area),"
+2016,13,Uttar Pradesh,Pratapgarh,Measles,09,,2017-03-14,,Under Surveillance,Under Surveillance
+2016,13,West Bengal,Purulia,Chickenpox,26,,2017-03-21,,Under Surveillance,"Cases reported from Ward no 13, Indira Abas Colony, Raghunathpur Municipality. District RRT investigated the outbreak. House to house survey done. Majority of cases are 10- 19 years of age. All cases treated symptomatically. Health education given."
+2016,13,West Bengal,Koraput,Anthrax,00,,,,"3 Cases were reported from Village Tikarpada GPSC Murkar,","3 Cases were reported from Village Tikarpada GPSC Murkar,"
+2016,13,West Bengal,Malda,Rubella,00,,,,"51 Cases were reported from Village Krishnanagar, GP","51 Cases were reported from Village Krishnanagar, GP"
+2017,14,Andhra Pradesh,Anantapur,Food Poisoning,31,,,,Under Control,"Cases reported from Village Gobberampalli, SC Chinnamanthoor, PHCRoddam. District RRT investigated the outbreak. House to house survey done.All 03 Rectal swab samples tested at Medical College Ananthapur found positive for Klebsiella species. All 03 Water samples tested at IPM Regional Lab, Kurnool, found non potable.Health camp organized and all cases treated symptomatically. Health education given."
+2017,14,Andhra Pradesh,Kadapa,Acute Diarrhoeal Disease,48,,,,Under Control,"Cases reported from Village Kethavaram, SC Lakshmipeta, PHC/Block Chapdau, DistrictKadapa. District RRT investigated the outbreak. House to house survey done. 02 Water samples tested at District public Health Lab, Kadapa found non potable. All cases treated symptomatically. Health education given."
+2017,14,Assam,Barpeta,Food Poisoning,63,,,,Under Surveillance,"Cases reported from VillageHahchara, SC Bagodi, PHC/BPHC Nagon. DistrictRRT investigated the outbreak. All cases had consumed Mid Day Meal at Hahchara L P school. All 05 Water samples found potable. Food samples collected, and sent for testing, result awaited. Health camp organized and all cases treated symptomatically. Health education given."
+2017,14,Assam,Nagaon,Chickenpox,09,,,,Under Surveillance,"Cases reported from Village/PHC/SD Ahomgaon, BPHC Dhing. DistrictRRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,14,Bihar,Arwal,Chickenpox,30,,,,Under Control,"Cases reported from Village Rampur Chouram, SC Arwal. DistrictRRT investigated the outbreak. House to house survey done. Majority of cases were in 10 to 20 years of age group. All cases treated symptomatically. Health education given."
+2017,14,Assam,Kamrup Metro,Chickenpox,21,,2016-10-01,,Under Surveillance,Under Surveillance
+2017,14,Bihar,Madhubani,Chickenpox,24,,2017-03-22,,Under Control,"Cases reported from Village Mahmudpur, HSC Depura,"
+2017,14,Bihar,Muzaffarpur,Chickenpox,78,,2017-03-25,,Under Control,"Cases reported from VillageLakshmipur, SC/PHC CV Turki,"
+2017,14,Bihar,Nalanda,Measles,06,,2017-03-10,,Under Control,"Cases reported from Sohdih, BadiDargah and Pulpar, PHC"
+2017,14,Karnataka,Tumkur,Chickenpox,17,,2017-03-19,,,"Cases reported from Village Bhovi Colony, Ramadihalli. DistrictRRT investigated the outbreak. House to house survey done. .All cases treated symptomatically. Health education given."
+2017,14,Kerala,Malappuram,Food Poisoning,29,,2017-03-15,,Under control,"Cases reported from Edavanna, PP unit Manjeri, PP unit Manjeri. District RRT investigated the outbreak. House to house survey done. Health camp organized and all cases treated symptomatically. Health education given."
+2017,14,Madhya Pradesh,Bhind,Measles,07,,2017-03-25,,Under Control,Cases reported from Ward No. 10 & 11 Urban Bhind.
+2017,14,Madhya Pradesh,Dewas,Measles,05,,2017-03-14,,Under Control,"Cases reported from ward no 29, Mahatma Gandhi colony CHC/"
+2017,14,Madhya Pradesh,Ratlam,Measles,10,,2017-01-05,,Under Surveillance,Under Surveillance
+2017,14,Madhya Pradesh,Ratlam,Chickenpox,29,,2017-03-21,,,"Cases reported from village Nhesakhadan, SHC Palash,"
+2017,14,Odisha,Kalahandi,Viral Hepatitis-E,226,,2017-03-15,,Under Surveillance,Under Surveillance
+2017,14,Odisha,Khurda,Measles,20,,2017-03-29,,Under Control,"Cases reported from Village Chhatabara, SC Bhatakudi, CHC"
+2017,14,Tamil Nadu,Tirunelveli,Acute Diarrhoeal Disease,12,,2017-03-27,,Under Surveillance,"Cases reported from VillageNellaiappapuram, HSC Paruthipadu, PHCMoolakaraipatti. DistrictRRT investigated the outbreak. House to house survey done.All cases treated symptomatically. Health education given."
+2017,14,Telangana,Warangal,Jaundice,16,,2017-03-28,,Under Control,"Cases reported from Village Somadevarapally&Devunoor, SC"
+2017,14,Telangana,Fatehpur,Chickenpox,16,,2017-03-23,,,"Cases reported from Village Kanji Parmikutubpur, Block/PHC Bhitaura. DistrictRRT investigated the outbreak. Majority of cases were 5-15 years of age. House to house survey done. All cases treated symptomatically. Health education given."
+2017,14,Telangana,Kushi Nagar,Chickenpox,35,,2017-03-27,,,"Cases reported from Village Lala Tola, SC ChaubyaPatkhauli, BlockDuddhi. DistrictRRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,14,Telangana,Madhubani,Chickenpox,00,,,,Under Control,"80 Cases were reported from Village Sadai Tola in week 12, 12"
+2017,14,Telangana,Mansa,Measles,00,,,,,"11 Cases were reported from Village Urban area, Ward no. 2, Block/SDH Budhlada. Out of 05 Blood samples tested at PGIMER, Chandigarh; 03 found positive for IgM Measles."
+2017,14,Telangana,Chandauli,Chickenpox,00,,,,Under control,"15 Cases were reported from Village Sundehra, SC Bhatija,"
+2017,14,Telangana,Chandauli,Chickenpox,00,,,,,"19 Cases were reported in week 11 from village Bahorikpurof Block Sakaldeeha, 26 more cases reported from Village Amra of the same block, in current week."
+2016,2,Assam,Tinsukia,Food Poisoning,26,,,2017-01-10,Under Control,"Cases reported from Village Rukminideorigaun,"
+2016,2,Bihar,Muzaffarpur,Jaundice,32,,,2017-01-18,Under Control,"Cases reported from Village Bariyarpur West,"
+2016,2,Chhattisgarh,Bilaspur,Chickenpox,36,,,2017-01-12,Under Surveillance,Under Surveillance
+2016,2,Chhattisgarh,Mahasamund,Chickenpox,26,,,2017-01-09,Under Surveillance,Under Surveillance
+2016,2,Gujarat,Mahesana,Measles,48,,,2017-01-11,Under Surveillance,Under Surveillance
+2016,2,Gujarat,Mahesana,Viral Hepatitis-E,12,,,2017-01-09,Under Surveillance,Under Surveillance
+2016,2,Haryana,Jhajjar,Viral Hepatitis,34,,,2017-01-16,Under Control,"Cases reported from Village Ashok Nagar,"
+2016,2,Karnataka,Bidar,Measles,08,,,2017-01-12,Under Surveillance,Under Surveillance
+2016,2,Karnataka,Chickaballapura,Food Poisoning,12,,,2016-01-12,Under Control,"Cases reported from Govt. High School,"
+2016,2,Karnataka,Mandya,Chikungunya,20,,,2017-01-13,Under Control,"Cases reported from Village Ambarahalli,"
+2016,2,Kerala,Kozhikode,Food Poisoning,35,,,2017-01-13,,"Cases reported from Village/PHC Chengroth,"
+2016,2,Madhya Pradesh,Burhanpur,Measles,30,,,2017-01-11,Under Surveillance,Under Surveillance
+2016,2,Maharashtra,Gadchiroli,Malaria,03,,,2017-01-09,Under Surveillance,Under Surveillance
+2016,2,Maharashtra,Yavatmal,Food Poisoning,56,,,2017-01-13,Under Control,Cases reported from Maregaon Urban Area
+2016,2,Odisha,Nayagarh,Acute Diarrhoeal Disease,13,,,2017-01-09,Under Control,"Cases reported from Village/SC Gaudpul, CHC"
+2016,2,Tamil Nadu,Ramanathapura m-Paramakudi,Dengue,65,,,2017-01-16,Under Control,"Cases reported from Village Koraikulam, HSC S."
+2016,2,Tamil Nadu,Tiruneveli- Sankarankoil,Dengue,142,,,2017-01-12,Under Control,Cases reported from Village Pettai and
+2016,2,Tamil Nadu,Trichirapalli,Food Poisoning,45,,,2017-01-12,Under control,Cases reported from Village Srilankan Refugee
+2016,2,Gujarat,Surat,Measles,33,,,,Under Surveillance,Under Surveillance
+2016,2,Karnataka,Shivmogga,Chikungunya,26,,,,Under Control,"Cases reported from Village Induvalli, PHC/CHC Shigga,"
+2016,2,Kerala,Kollam,Measles,10,,,,Under control,"Cases reported from Kollam Corporation area, UPHC Vadi &"
+2016,2,Maharashtra,Latur,Chikungunya,35,,,,Under Control,"Cases reported from Village Sevatanda (Vijaynagar), HSC"
+2016,2,Telangana,Nizamabad,Acute Diarrhoeal Disease,80,,,,Under Control,"Cases reported from Model High School Village Sirikonda,"
+2016,2,Telangana,Palakkad,Dysentery,01,,,,124 Cases and 1 death of 8 year old female child were reported,124 Cases and 1 death of 8 year old female child were reported
+2017,15,Assam,Chirang,Acute Diarrhoeal Disease,12,,,,Under Control,"Cases reported from Village Namalpara, SC Sidli NSC, BPHC Sidli Health. District RRT investigated the outbreak. House to house survey done. 01 Water sample tested at FAMC, Barpeta; found non-potable. All cases treated symptomatically. Health education given."
+2017,15,Gujarat,Mahesana,Measles,33,,,,Under Control,"Cases reported from Village Hanumant Heduva, PHC Mitha, Block Mehsana. District RRT investigated the outbreak. House to house survey done. Majority of cases were in 02 to 15 years of age group All 05 Serum samples tested at BJMC, Ahmedabad, found positive for Measles IgM. All cases treated symptomatically. Health education given."
+2017,15,Jharkhand,East Singhbhum,Food Poisoning,194,,,,Under Surveillance,"Cases reported from Village Mahali para, Sardar para and Patamda bazar, HSC/CHC Patamda. District RRT investigated the outbreak. House to house survey done. Food samples (Gram -1 pkt. & Prasad -1 pkt.) tested positive for E. Coli and 05 water samples found non potable at MGM Medical College. Health camp organized and all cases treated symptomatically. Health education given."
+2017,15,Karnataka,Bidar,Food Poisoning,24,,,,Under Control,"Cases reported from Village Siddapura, PHC/CHC Yarnalli, Taluk Bidar. District RRT investigated the outbreak. House to house survey done. All cases consumed common food at a religious ceremony. 01 Stool tested at BRIMS, Bidar, shown nonpathogenic growth. All 05 Water samples tested potable. Health camp organized school and all cases treated symptomatically. Health education given."
+2017,15,Assam,Kamrup Metro,Dengue,33,,2017-01-01,,Under Control,Cases reported from Guwahati Metro City South Zone
+2017,15,Assam,Kamrup Metro,Brucellosis,21,,2017-01-10,,Under Control,"Cases reported from Village Lakhtokia West Zone, Satgaon"
+2017,15,Bihar,Gopalganj,Chickenpox,31,,2017-04-04,,Under Surveillance,Under Surveillance
+2017,15,Bihar,Nalanda,Chickenpox,61,,2017-03-25,,Under Control,"Cases reported from Village Nauranga, PHC Bind, HSC"
+2017,15,Gujarat,Junagadh,Chikungunya,60,,2017-04-04,,Under Control,"Cases reported from Village/SC Pajod, PHC Limbuda, Taluk"
+2017,15,Jharkhand,East Singhbhum,Chickenpox,23,,2017-03-08,,,Cases reported from 2 villages of CHC Patamda Village
+2017,15,Karnataka,Chikaballapura,Chickenpox,09,,2017-03-31,,,"Cases reported from Village Darburu, PHC/CHC Mandikal, Taluk Chikaballapura. District RRT investigated the outbreak. House to house survey done. 01 Blood Serum sample collected"
+2017,15,Kerala,Palakkad,Dengue,35,,2017-04-01,,Under Control,"Cases reported from Village Melarkode, HSC FWC"
+2017,15,Kerala,Thrissur,Dengue,08,,2017-04-03,,Under Control,"Cases reported from Village/PHC/Block Ollur, HSC Ollur MC."
+2017,15,Maharashtra,Chandrapur,Measles,09,,2017-02-16,,Under Control,"Cases reported from SC/PHC Majari, Block Bhadrawati."
+2017,15,Maharashtra,Nashik,Food Poisoning,57,,2017-03-24,,Under Control,"Cases reported from Village Chiral, Mahad, Bahirane, SC"
+2017,15,Rajasthan,Bikaner,Measles,70,,2017-04-03,,Under Control,Cases reported from Pathanoka Nagikka PHAD Bazar. District
+2017,15,Rajasthan,Kota,Chickenpox,24,,2017-01-29,,Under Surveillance,Under Surveillance
+2017,15,Tamil Nadu,Salem,Chickenpox,05,,2017-04-05,,,"Cases reported from Village Mottayan Street, HSC Thirumanaigiri, PHC Vedugathampatty, Block Salem. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,15,Tamil Nadu,Ambedkar Nagar,Chickenpox,38,,2017-03-01,,,"Cases reported from Village Jyotipur Samaisa, SC Lakhaniya,"
+2017,15,Tamil Nadu,Ambedkar Nagar,Chickenpox,12,,2017-04-04,,,"Cases reported from Village Maukh, SC Jamunipur, PHC/Block"
+2017,15,Tamil Nadu,Ambedkar Nagar,Measles,08,,2017-02-21,,,"Cases reported from Village Bukjhwan Tiwari kapurwa, Block"
+2017,15,Uttar Pradesh,Ghazipur,Chickenpox,29,,2017-03-30,,Under Control,Cases reported from two adjoining blocks of District Ghazipur.
+2017,15,Uttar Pradesh,Maharajganj,Chickenpox,98,,2017-04-03,,Under Control,"Cases reported from Village Ganeshpur, PHC/ Block Ghugli."
+2017,15,Uttar Pradesh,Mirzapur,Measles,14,,2017-03-27,,Under Control,"Cases reported from Village Patti Baghaura, SC Sikra Kala,"
+2016,4,Arunachal Pradesh,West Siang,Measles,22,,,2017-01-22,Under Surveillance,Under Surveillance
+2016,4,Bihar,Arwal,Chickenpox,50,,,2017-01-27,Under Control,"Cases reported from Village Nagla, SC/PHC"
+2016,4,Haryana,Ambala,Viral Hepatitis-A,15,,,2017-01-27,Under control,Cases of jaundice reported from
+2016,4,Jharkhand,Godda,Measles,21,,,2017-01-27,Under Control,"Cases reported from Village Barkop, SC"
+2016,4,Jharkhand,Latehar,Food Poisoning,25,,,2017-01-23,Under Control,"Cases reported from Village/SC Peshrar, Block"
+2016,4,Karnataka,Chamarajanagar,Measles,22,,,2017-01-25,Under Control,Cases reported from Village/PHC/CHC
+2016,4,Karnataka,Chitradurga,Chickenpox,12,,,2017-01-25,Under Control,"Cases reported from Village Turekollamanahalli,"
+2016,4,Maharashtra,Amravati,Measles,08,,,2017-01-24,Investigation Closed,Investigation Closed
+2016,4,Odisha,Bolangir,Chickenpox,26,,,2017-01-27,Under Surveillance,Under Surveillance
+2016,4,Odisha,Rayagada,,18,,,2017-01-27,,"Cases reported from Village Jhumuruguda,"
+2016,4,Uttar Pradesh,Baharaich,Measles,07,,,2017-01-25,Under Surveillance,Under Surveillance
+2016,4,Uttar Pradesh,Hathras,Measles,07,,,2017-01-23,Under Control,"Cases reported from Village Dhataroi,"
+2016,4,Uttarakhand,Haridwar,Food Poisoning,25,,,2017-01-27,Under Control,"Cases reported from Village IIT Roorkee hostel,"
+2016,4,West Bengal,Nadia,Food Poisoning,91,,,2017-01-25,Under Surveillance,Under Surveillance
+2016,4,Bihar,Madhubani,Measles,38,,,,Under Surveillance,Under Surveillance
+2016,4,Bihar,Madhubani,Measles & Rubella,10,,,,Under Control,"Cases reported from Village / HSC Chachhua,"
+2016,4,Bihar,Nalanda,Measles,11,,,,Under Surveillance,Under Surveillance
+2016,4,Bihar,Saran,Chickenpox,04,,,,Under Control,"Cases reported from Village/PHC Nagra, PS Khaira. District"
+2016,4,Chhattisgarh,Janjgir,Chickenpox,24,,,,Under Surveillance,Under Surveillance
+2016,4,Karnataka,Dakshin Kannada,Measles,129,,,,Under Control,"Cases reported from Village/PHC/CHC Kaniyoor, Taluk"
+2016,4,Kerala,Malappuram,Measles,09,,,,Under Control,"Cases reported from Village/CHC Vattamkulam, SC Thavanur."
+2016,4,Kerala,Malappuram,Typhoid,109,,,,Under Control,"Cases reported from NH Colony (Cheruppadi), Village/PHC"
+2016,4,Madhya Pradesh,Jhabua,Food Poisoning,21,,,,Under Control,"Cases reported from Oxford Eminant Academy hostel, Village"
+2016,4,Telangana,Karimnagar,Acute Diarrhoeal Disease,17,,,,Under Control,"Cases reported from Village Veernapally, PHC"
+2016,4,Uttar Pradesh,Gonda,Food Poisoning,13,,,,Under Control,"Cases reported from Village Nawabganj, SC Banarbagiya,"
+2016,4,Uttar Pradesh,Hathras,Measles,15,,,,Under Control,"Cases reported from Village NagalaBhraman, Block/CHC"
+2017,16,Andhra Pradesh,Anantapur,Food Poisoning,33,,,,Under Control,"Cases reported from Village/SC/PHC Mudinayanipalli. District RRT investigated the outbreak. House to house survey done. 03 Water samples collected and sent to IPM Regional Lab, Kurnool. All 04 Rectal swabs examined at Medical College Ananthapur; found positive for Klebsiella and out of 03 Water samples tested at IPM Regional Lab, Kurnool, 2 found non potable. Health camp organized and all cases treated symptomatically. Health education given."
+2017,16,Assam,Darrang,Food Poisoning,27,,,,Under Surveillance,"Cases reported from Village Patharighat. BPHC Hengalpara. Mphc Majorchubaa. District RRT investigated the outbreak. House to house survey done. All cases had consumed common food containing Rice, Dal and Broiler chicken at Bihu festival. 01 Water sample found potable. Health camp organized and all cases treated symptomatically. Health education given."
+2017,16,Assam,Golaghat,Food Poisoning,21,,,,Under Surveillance,"Cases reported from PHC Merapani CHC, Block Kamarbandha. District RRT investigated the outbreak. House to house survey done. Health camp organized and all cases treated symptomatically. Health education given."
+2017,16,Assam,Tinsukia,Chickenpox,08,,,,Under Surveillance,Cases reported from Village Rupaipather. SC/PHC Hapjan. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given.
+2017,16,Bihar,Nawada,Food Poisoning,174,,,,Under Control,"Cases reported from Village Auti, SC/PHC/CHC/Block Nawada Sadar. District RRT investigated the outbreak. House to house survey done. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,16,Bihar,Madhubani,Chickenpox,25,,2017-04-03,,,Cases reported from Village Sonre. Block/PHC Lakhnaur.
+2017,16,Bihar,Patna,Measles,23,,2017-04-04,,Under Control,Cases reported from Village/SC Champapur Firozpur.
+2017,16,Bihar,Patna,Chickenpox,47,,2017-04-12,,,"Cases reported from Village/SC Amhara. Block/PHC Bihta. District RRT investigated the outbreak. House to house survey done. Out of 09 Blood samples tested at RMRI Lab; 03 were found to be positive for VZV, ELISA. All cases treated symptomatically. Health education given."
+2017,16,Jharkhand,Simdega,Chickenpox,16,,2017-04-12,,Under Surveillance,Under Surveillance
+2017,16,Kerala,Kozhikode,Dengue,65,,2017-03-20,,Under Surveillance,Under Surveillance
+2017,16,Kerala,Kozhikode,Dengue,40,,2017-03-02,,Under Control,"Cases reported from Village/PHC Ramanattukkara, Block"
+2017,16,Kerala,Malappuram,Viral Hepatitis-A,143,,2017-03-15,,Under Surveillance,Under Surveillance
+2017,16,Kerala,Wayanad,Viral Hepatitis-A,22,,2017-04-06,,,"Cases reported from Village Pandinjarathara, HSC Varambetta,"
+2017,16,Maharashtra,Bhandara,Chickenpox,15,,2017-04-07,,,"Cases reported from Village/SC Kothurna, PHC Mohadura Block Bhandara. District RRT investigated the outbreak. House to house survey done. 05 Blood Serum Samples Collected and send to GMC, Nagpur, result awaited. All cases treated symptomatically. Health education given."
+2017,16,Maharashtra,Ratnagiri,Dengue,18,,2017-04-11,,Under Control,Cases reported from Village Jambhulgaon. SC Saveni. Block
+2017,16,Maharashtra,Yavatmal,Measles & Rubella,09,,2017-04-12,,Under Control,Cases reported from Village/Block Yavatmal. District RRT
+2017,16,Rajasthan,Pali,Enteric Fever,46,,2017-04-12,,Under Control,"Cases reported from Village Pali, SC Roopawas, PHC Denda,"
+2017,16,Rajasthan,Budaun,Chickenpox,11,,2017-04-12,,,"Cases reported from Village Husainpur, PHC Lahi Fareedpur,"
+2017,16,Rajasthan,Maharajganj,Chickenpox,12,,2017-04-10,,,"Cases reported from Village Misrwalia Khas, PHC Ratanpur,"
+2017,16,Uttar Pradesh,Mirzapur,Measles,32,,2017-04-06,,Under Surveillance,Cases reported from Village Nadauli khas. SC Patehra. PHC Halia. District RRT investigated the outbreak. House to house survey done. Out of 05 Blood samples tested at SGPGI Lucknow; 4 found positive for Measles. All cases treated symptomatically. Health education given.
+2017,16,Uttar Pradesh,Rae- Bareilly,Chickenpox,12,,2017-04-08,,Under Surveillance,"Cases reported from Village Rausi, SC Umramau, CHC Daimau Raebareli, Block Daimau,. District RRT investigated the outbreak. House to house survey done. Out of 10 Serum samples tested at KGMC Lucknow, 7 found positive for VZV. All cases treated symptomatically. Health education given."
+2017,16,Uttar Pradesh,Ernakulam,Viral Hepatitis-A,00,,,,Under Surveillance,"21 Cases were reported from BPHC Cheranellore, PHC Kalamaserry. Cases have increased to 48 in current week. Out of 07 Blood samples tested at RPH Lab; Ernakulam, 5 found positive for Hepatitis A by IgM ELISA."
+2017,16,Uttar Pradesh,Ernakulam,Dengue,00,,,,"13 Cases were reported from Village Mulavoor, PHC Payipra,","13 Cases were reported from Village Mulavoor, PHC Payipra,"
+2017,16,Uttar Pradesh,Kannur,Dengue,00,,,,"53 Cases were reported from Village Mattannur, HSC Main","53 Cases were reported from Village Mattannur, HSC Main"
+2017,1,Andhra Pradesh,Chittoor,Food Poisoning,13,,,2017-01-08,Under Control,Cases reported from Girls Hostel Seshachala
+2017,1,Andhra Pradesh,East Godavari,Acute Diarrhoeal Disease,15,,,2017-01-08,Under Control,"Cases reported from Village/ PHC Panduru, SC"
+2017,1,Andhra Pradesh,YSR Kadapa,Measles,22,,,2017-01-08,Under Surveillance,Under Surveillance
+2017,1,Chhattisgarh,Kondagaon,Acute Diarrhoeal Disease,30,,,2017-01-04,Under Surveillance,Under Surveillance
+2017,1,Gujarat,Jamnagar,Measles,15,,,2017-01-03,Under Control,"Cases reported from Village/SC Ranisiosalathiya, PHC Padana, Block Lalpur. District RRT investigated the outbreak. House to house survey done. Affected cases belong to the following age group Age group 0-1 2-5 6-15 No of cases 4 6 5 All 05 Blood samples tested at BJMC Ahmedabad were found positive for IgM Measles. All cases treated symptomatically. Chlorination done. Health education given."
+2017,1,Gujarat,Vadodara,Viral Hepatitis-E,33,,,2017-01-04,Under Control,"Cases reported from Village/PHC Tundav, Block"
+2017,1,Karnataka,Bijapur,Measles,61,,,2017-01-04,Under Control,"Cases reported from Village Shirshyad,"
+2017,1,Karnataka,Tumkur,Chickenpox,12,,,2017-01-07,Under Control,Cases reported from Village/PHC/CHC
+2017,1,Kerala,Thiruvananthapu ram,Food Poisoning,49,,,2017-01-10,Under Control,"Cases reported from Village Parassala, HSC"
+2017,1,Madhya Pradesh,Balaghat,Food Poisoning,12,,,2017-01-02,Under Control,Cases reported from Village Mangejhari
+2017,1,Maharashtra,Sindhudurg,Malaria,02,,,2017-01-03,Under Surveillance,Under Surveillance
+2017,1,Maharashtra,Sindhudurg,Measles,05,,,2017-01-05,Under Surveillance,Under Surveillance
+2017,1,Odisha,Jajpur,Food Poisoning,30,,,2017-01-04,Under Surveillance,Under Surveillance
+2017,1,Tamil Nadu,Cuddalore,Acute Diarrhoeal Disease,12,,,2017-01-04,Under Control,Cases reported from Primary School Village
+2017,1,Tamil Nadu,Cuddalore,Acute Diarrhoeal Disease,20,,,2017-01-04,Under Control,"Cases reported from Village/HSC Sirugiramam,"
+2017,1,Tamil Nadu,Tiruvannamalai,Dengue,21,,,2017-01-09,Under Control,"Cases reported from Village/HSC Aradapattu,"
+2017,1,Tamil Nadu,Tiruvarur,Food Poisoning,25,,,2017-01-09,Under Control,"Cases reported from Village/HSC Vadakandam,"
+2017,1,Tamil Nadu,Virudhunagar,Dengue,27,,,2017-01-03,Under Surveillance,Under Surveillance
+2017,1,Uttar Pradesh,Hathras,Measles,14,,,2017-01-02,Under Control,"Cases reported from Village/ Sc/PHC Tikari,"
+2017,1,Kerala,Ernakulam,Chickenpox,27,,,,Under control,"Cases reported from Village Idachira, PHC Kakkanad, Block"
+2017,1,Kerala,Malappuram,Food Poisoning,146,,,,Under control,"Cases reported from Village Melattur, Elamkulam. District"
+2017,1,Madhya Pradesh,Ratlam,Measles,14,,,,Under Control,"26 Cases with no deaths, reported from two adjacent Blocks of"
+2017,1,Maharashtra,Jalgaon,Measles/Chickenpox,24,,,,Under Control,"Cases reported from Village/SC Bhole, PHC Tamswadi, Block"
+2017,1,Odisha,Khurda,Chickenpox,22,,,,,"Cases reported from Village/SC Bhimpur, CHC/Block Banpur."
+2017,1,Tamil Nadu,Nagerkoil,Dengue,12,,,,Under Surveillance,Under Surveillance
+2017,1,Tamil Nadu,Tirap,Measles,12,,,,9 Cases were reported from Village Khonsa Bank Colony and,9 Cases were reported from Village Khonsa Bank Colony and
+2017,1,Tamil Nadu,North Goa,Kyasanur Forest Disease,25,,,,Under Surveillance,"A total of 25cases reported from CHC Valpoi. District RRT investigated the outbreak. House to house survey done. Out of …. Samples tested at MCVR, Manipal; 25 Samples found positive for KFD-PCR"
+2017,17,Assam,Dhubri,Chickenpox,15,,,,Under Surveillance,"Cases reported from Berbhangi State Dispensery, Village/PHC Berbhangi. Block Golakganj. District RRT investigated the outbreak. House to house survey done. Out of 08 Serum Samples tested at RMRC-NE/ICMR lab, Dibrugarh,6 found positive for IgM VZV. All cases treated symptomatically. Health education given."
+2017,17,Assam,Nalbari,Food Poisoning,31,,,,Under Surveillance,Cases reported from Village Chegnoi and Bistipur. SC Chengnoi. PHC Kamaruchi. District RRT investigated the outbreak. House to house survey done. All cases had consumed curd and rasgulla at a social ceremony. Health camp organized and all cases treated symptomatically. Health education given.
+2017,17,Bihar,Jamui,Chickenpox,22,,,,Under Surveillance,"Cases reported from Village/SC/PHC Sewa, CHC/Block Gidhaur. District RRT investigated the outbreak. House to house survey done. Majority of cases were between 2-15 years of age. All cases treated symptomatically. Health education given."
+2017,17,Chhattisgarh,Gariyaband,Acute Diarrhoeal Disease,15,,,,Under Surveillance,"Cases reported from Village/SC Hardi. Block Gariaband. PHC Kochvay. District RRT investigated the outbreak. House to house survey done. 02 rectal swabs tested negative for enteric pathogens at JNMMC, Raipur. All cases treated symptomatically. Health education given."
+2017,17,Chhattisgarh,Kanker,Food Poisoning,37,,,,Under Control,Cases reported from Village PV-98. Block Koilibeda. PHC Kurenar. District RRT investigated the outbreak. All cases had consumed Prasad made of Fruits and milk at a religious function. House to house survey done. All 03 Stool Samples tested at State Lab found negative for enteric pathogens. All cases treated symptomatically. Health education given.
+2017,17,Arunachal Pradesh,West Siang,Measles,05,,2017-03-27,,Under Surveillance,Under Surveillance
+2017,17,Bihar,Aurangabad,Chickenpox,30,,2017-03-26,,,"Cases reported from Village Tandwa, Vajitpur. SC Var. Block"
+2017,17,Bihar,Jamui,Chickenpox,48,,2017-03-25,,Under Control,Cases reported from 3 blocks of Jamui District:
+2017,17,Bihar,Jamui,Measles,15,,2017-04-06,,Under Surveillance,Under Surveillance
+2017,17,Bihar,Patna,Chickenpox,14,,2017-04-19,,,Cases reported from Village/PHC/Block Tiwrichak. District
+2017,17,Haryana,Faridabad,Chickenpox,13,,2017-04-05,,,"Cases reported from F-Block, Sanjay Colony, Faridabad."
+2017,17,Jammu & Kashmir,Poonch,Acute Diarrhoeal Disease,35,,2017-04-02,,Under Control,Cases reported from Village Nakamanjari. District RRT
+2017,17,Karnataka,Davangere,Dengue,26,,2017-04-17,,Under Control,"Cases reported from Village Lakkampur Village, PHC"
+2017,17,Karnataka,Tumkur,Acute Diarrhoeal Disease,13,,2017-04-18,,Under Control,"Cases reported from Village Shasamaru, PHC Doddahulikunte,"
+2017,17,Kerala,Kollam,Dengue,30,,2017-04-06,,Under Surveillance,Under Surveillance
+2017,17,Meghalaya,Jaintia Hills,Measles,53,,2017-03-06,,Under Surveillance,Under Surveillance
+2017,17,Meghalaya,West Garo Hill,Measles,29,,2017-04-18,,Under Surveillance,"Cases reported from Village Lower Sangsangre. Block Rongram. District RRT investigated the outbreak. House to house survey done. Serum Samples sent for testing, result awaited. All cases treated symptomatically. Health education given."
+2017,17,Madhya Pradesh,Badwani,Measles,15,,2017-02-27,,Under Control,"Cases reported from Village Bbarwani. District RRT investigated the outbreak. House to house survey done. All cases were between 2-13 years of age. All 05 Blood Samples tested at Gandhi Medical College, Bhopal found positive for Measles. All cases treated symptomatically. Health education given."
+2017,17,Madhya Pradesh,Chandauli,Chickenpox,34,,2017-04-16,,Under Surveillance,"Cases reported from Village Jalalpur- Sahadwar, SC Chak, Block Chandauli. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,17,Uttar Pradesh,Rae-Bareilly,Measles,11,,2017-03-13,,Under Control,"Cases reported from Village Narepurki Garhi. CHC/Block Jagatpur. District RRT investigated the outbreak. House to house survey done. Out of 05 serum samples tested at SGPGI Lucknow, 03 tested positive for Measles. All cases treated symptomatically. Health education given."
+2017,17,Uttar Pradesh,Madhubani,Chickenpox,00,,,,25 cases were reported from Village Sonre. Block/PHC,25 cases were reported from Village Sonre. Block/PHC
+2017,18,Andhra Pradesh,Prakasam,Food Poisoning,33,,,,Under Control,"Cases reported from Village Prakasam , SC Nallagatla, PHC N. Boinapalli, S.R. Peta, Giddalur (M). District RRT investigated the outbreak. House to house survey done. All cases consumed food in a social ceremony. All cases treated symptomatically. Health education given."
+2017,18,Assam,Barpeta,Food Poisoning,15,,,,Under Control,Cases reported from Village/SC Balarpather & Guniyaguri. PHC Kalgachia. District RRT investigated the outbreak. House to house survey done. All cases consumed curd rice at a family gathering. Food samples were not collected for lab examination. All cases treated symptomatically. Health education given.
+2017,18,Assam,Dibrugarh,Food Poisoning,08,,,,Under Control,"Cases reported from Village Old DerialTea Estate, SC Gajalbasti, PHC Tengakhat. District RRT investigated the outbreak. House to house survey done. Cases consumed food (mushroom) in a family function. All cases treated symptomatically. Health education given."
+2017,18,Assam,Dibrugarh,Japanese Encephalitis,06,,,,Under Surveillance,"Cases reported from several villages namely Zaloni Tea Estate, Nauholia, Digholia, Sungipathar, Duliajan, Kathalguri, SC Naohalia, Chenibill, Wilton, Gajalbasti, Kathalguri. PHC Tengakhat, District RRT investigated the outbreak. House to house survey done. All the 05 CSF and 05 serum samples collected and sent to Microbiology Deptt., AMCH, Dibrugarh were positive for JE IgM ELISA. Two death occurred in 65yr and 50yr old male. All cases treated symptomatically. Health education given."
+2017,18,Assam,Golaghat,Food Poisoning,16,,,,Under Control,"Cases reported from Village Sewaguri, SC Kordoiguri, PHC Sarupathar. District RRT investigated the outbreak. House to house survey done. All case consumed food in a funeral function. 04 stool samples collected and sent to DPL Golghat, 1 sample found positive for E.coli. All cases treated symptomatically. Health education given."
+2017,18,Assam,Dima Hasao,Dysentery,29,,,,Under Control,"Cases reported from Village Guliabra, PHC Gunjung. District"
+2017,18,Assam,Jorhat,Japanese Encephalitis,07,,,,Under Surveillance,Under Surveillance
+2017,18,Bihar,Aurangabad,Chickenpox,18,,,,,"Cases reported from Village Dhanahi, SC Kushmi, PHC"
+2017,18,Chhattisgarh,Raipur,Chickenpox,12,,,,,"Cases reported from Village Taaznagar, Block Santoshi Nagar,"
+2017,18,Gujarat,Jamnagar,Chickenpox,47,,,,Under Control,"Cases reported from Village Dhrol municipality, PHC Latipar,"
+2017,18,Jharkhand,East Singhbhum,Measles,08,,,,Under Control,"Cases reported from Village/SC Bagurda, CHC Patamda."
+2017,18,Karnataka,Mandya,Dengue/Chikungunya,15,,,,Under Control,"Cases reported from Village Doddasomanahalli, PHC"
+2017,18,Kerala,Ernakulam,Pertussis,05,,,,Under Control,Cases reported from Village Kadakkara Varapetty
+2017,18,Maharashtra,Sangli,Viral Hepatitis-E,30,,,,Under Surveillance,Under Surveillance
+2017,18,Uttarakhand,Dehradun,Chickenpox,23,,,,Under Control,"Cases reported from Village Sapera Basti Bhaniyawala, PHC"
+2017,18,Uttar Pradesh,Jalaun,Measles,10,,,,Under Control,"Cases reported from Village Sadanpuri, PHC Umrarkhera,"
+2017,18,Uttar Pradesh,Rae-Bareilly,Chickenpox,12,,,,Under Control,"Cases reported from Village Pure Saviya, Block/CHC"
+2017,19,Andhra Pradesh,Chittoor,Food Poisoning,31,,,,Under Control,"Cases reported from Village Ramakrishna Kuppam, SC Thurupupalli, PHC Penumur. District RRT investigated the outbreak. House to house survey done. Cases consumed food in a social ceremony. All 03 water samples collected and sent to District Public Health Lab (DPHL), Tirupati were not potable. No food samples were collected. Cases treated symptomatically. Health education given."
+2017,19,Andhra Pradesh,Guntur,Food Poisoning,301,,,,Under Control,Cases reported from Village Seethalamma temple area of Enukupalem. District RRT investigated the outbreak. Cases consumed food in a religious ceremony. House to house survey done. No food samples were collected. Cases treated symptomatically. Health education given.
+2017,19,Andhra Pradesh,Kurnool,Acute Diarrhoeal Disease,28,,,,Under Control,"Cases reported from Training Center, Kurnool. District RRT investigated the outbreak. House to house survey done. 04 stool samples collected and sent to KMC were negative for cholera culture. All 02 water samples collected and sent to regional lab were non potable for drinking purposes. Cases treated symptomatically. Health education given."
+2017,19,Assam,Baksa,Food Poisoning,234,,,,Under Control,"Cases reported from PHC Tupola Baganpara, BPHC Musalpur, Barama. District RRT investigated the outbreak. House to house survey done. All the cases consumed prasad in a religious function. Out of 4 stool sample collected and tested at DPHL Nalbari, 2 samples showed growth of Salmonella. Cases treated symptomatically. Health education given."
+2017,19,Bihar,Madhubani,Acute Diarrhoeal Disease,23,,,,Under Control,"Cases reported from Village Tikuliya, SC Satghara, PHC Baburahi. District RRT investigated the outbreak. House to house survey done. ORS distributed in the community. Cases treated symptomatically. Health education given regarding personal hygiene and sanitation."
+2017,19,Bihar,Madhubani,Measles,23,,,,Under Control,Cases reported from Village Kakroll. PHC Rahika. District
+2017,19,Bihar,Nawada,Food Poisoning,44,,,,,Cases reported from Village Srirampur. Block/PHC Akbarpur.
+2017,19,Bihar,Siwan,Chickenpox,18,,,,,Cases reported from Village/SC Kodara. PHC Maiwa. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given.
+2017,19,Jharkhand,Ranchi,Chickenpox,06,,,,Under Control,"Cases reported from Village Asylum Home, SC Booty, CHC"
+2017,19,Karnataka,Tumkur,Food Poisoning,62,,,,Under Control,"Cases reported from Village Mallenahalli, PHC Bellavi, Taluk"
+2017,19,Kerala,Malappuram,Dengue,46,,,,Under Control,"Cases reported from Village/PHC/Block Vengara, HSC"
+2017,19,Kerala,Kozhikode,Dengue,32,,,,Under Control,"Cases reported from Village Koorachundu, PHC/CHC"
+2017,19,Rajasthan,Jaisalmer,Brucellosis,04,,,,Under Control,"Cases reported from Village Akalwala, PHC Bharewala, Block"
+2017,19,Rajasthan,Jaisalmer,Measles,05,,,,Under Control,"Cases reported from Village Gomat, PHC Ramdevru. District"
+2017,19,Uttar Pradesh,Meerut,Measles,17,,,,Under Control,Cases reported from Village/SC Mahalaka. Block Daurala.
+2017,19,Uttar Pradesh,Almora,Viral Hepatitis-E,00,,,,,A total of 23 cases were reported in 14th week ending 9th April
+2017,20,Assam,Karbi-Anglog (Diphu),Measles,13,,,,Under Control,"Cases reported from Village Burha, SC/PHC Chapong Rongpi, Block Howraghat. District RRT investigated the outbreak. House to house survey done. All 05 serum samples tested at GMCH, Guwahati were positive for Measles IgM ELISA. All cases treated symptomatically. Health education given."
+2017,20,Assam,Karimganj,Acute Diarrhoeal Disease,12,,,,Under Control,"Cases reported from Village/SC Sekikanishail. Block Nilambazar. District RRT investigated the outbreak. House to house survey done. All 04 stool samples tested at SMCH Silchar, found negative for enteric pathogens. All cases treated symptomatically. Health education given."
+2017,20,Assam,Nalbari,Dysentery,10,,,,Under Control,Cases reported from Village Nalbari. BPHC Kamarkuchi. District RRT investigated the outbreak. House to house survey done. 02 stool samples tested positive for Shigella and 02 water samples tested potable at DPHL Nalbari. All cases treated symptomatically. Health education given.
+2017,20,Assam,Dibrugarh,Food Poisoning,148,,,,Under Control,"Cases reported from Village Tengapathar, SC Rajgarh, PHC Naharani. District RRT investigated the outbreak. House to house survey done. All cases had consumed food in a religious ceremony. All 4 rectal swabs showed growth of Shigella flexneri type VI on culture at AMCH Dilbrugarh. Health camp organized and all cases treated symptomatically. Health education given."
+2017,20,Andhra Pradesh,Prakasam,Dengue,28,,,,Under Control,"Cases reported from Village Arungiri Colony. SC/PHC Thallur. District RRT investigated the outbreak. House to house survey done. Out of 08 serum samples collected and sent to DPHL, Ongole, 01 sample was positive for Dengue (IgM ELISA). All cases treated symptomatically. Health education given."
+2017,20,Assam,Golaghat,Japanese Encephalitis,18,,,,Under Surveillance,Under Surveillance
+2017,20,Assam,Jorhat,Japanese Encephalitis,26,,,,Under Surveillance,Under Surveillance
+2017,20,Bihar,Katihar,Chickenpox,09,,,,Under Control,"Cases reported from Village/SC Pothla, Block Falka. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,20,Bihar,Muzaffarpur,Food Poisoning,22,,,,,"Cases reported from Village/SC/PHC Berji, Block Motipur."
+2017,20,Kerala,Ernakulam,Diphtheria,10,,,,Under Surveillance,Under Surveillance
+2017,20,Kerala,Kollam,Dengue,42,,,,Under Surveillance,Under Surveillance
+2017,20,Kerala,Kollam,Dengue,30,,,,Under Surveillance,Under Surveillance
+2017,20,Kerala,Malappuram,Dengue,79,,,,Under Surveillance,Under Surveillance
+2017,20,Uttar Pradesh,Ambedkar Nagar,Measles,12,,,,Under Control,"Cases reported from Village Vishrampur, SC Khurja, PHC"
+2017,20,Uttar Pradesh,Aligarh,Measles,18,,,,Under Control,"Cases reported from Village Lahtoi, SC Dentre Sunana,"
+2017,20,Uttar Pradesh,Aligarh,Measles,09,,,,Under Control,Cases reported from Village Kalinjari. Block/CHC Gonda.
+2017,20,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,13,,,,Under Control,Cases reported from Village Ekaouni. SC Khuruhza.
+2017,20,Uttar Pradesh,Jorhat,Japanese Encephalitis,03,,,,7 cases with one death were reported in week 18th. 26 more,7 cases with one death were reported in week 18th. 26 more
+2017,21,Andhra Pradesh,Kadapa,Acute Diarrhoeal Disease,62,,,,Under Surveillance,Cases reported from Village Diguvapalli. Block Pulivendula. SC Murarichintala. PHC Lingala. District RRT investigated the outbreak. House to house survey done. All 02 stool samples collected sent to Microbiology Department RIMS General Hospital Kadapa were negative for enteropathogens. All 02 water samples collected sent to District Public Health Laboratory Kadapa were non potable. All cases treated symptomatically. Health education given.
+2017,21,Assam,Nagaon,Chickenpox,23,,,,Under Control,"Cases reported from Village Futaljar, SC Amrakanda, PHC Garajan. District RRT investigated the outbreak. House to house survey done. All the 03 serum samples collected sent to Microbiology Department GMCH Guwahati were positive for chickenpox (IgM ELISA). All cases treated symptomatically. Health education given."
+2017,21,Assam,Sonitpur (Tezpur),Acute Diarrhoeal Disease,48,,,,Under Control,"Cases reported from Villages Amloga Bamunjulli, SC Uttar Amloga, CHC Chariduar. District RRT investigated the outbreak. House to house survey done. Out of 03 stool samples collected sent to GMCH, Guwahati, 02 stool samples showed growth of Shigella flexneri. All cases treated symptomatically. Health education given."
+2017,21,Assam,Nagaon,Food Poisoning,11,,,,Under Control,"Cases reported from Village/SC Jamuguri. BPHC Buragohaithan. District RRT investigated the outbreak. House to house survey done.1 water sample collected and sent to DPHL, Nagaon, was not potable. Health camp organized and all cases treated symptomatically. Health education given."
+2017,21,Chhattisgarh,Balodabazar,Acute Diarrhoeal Disease,28,,,,Under Control,"Cases reported from Village Shuklabhatha, HSC Latua, Block Balodabazar. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,21,Andhra Pradesh,Prakasam,Viral Fever,28,,,,Under Surveillance,Under Surveillance
+2017,21,Assam,Dibrugarh,Viral Hepatitis,08,,,,Under Surveillance,Under Surveillance
+2017,21,Assam,Karimganj,Rubella,13,,,,Under Control,"Cases reported from Village Gauspur, SC Janakalyan. BPHC"
+2017,21,Himachal Pradesh,Kullu,Rubella,17,,,,Under Surveillance,Under Surveillance
+2017,21,Jharkhand,East Singhbhum,Measles,25,,,,Under Surveillance,Under Surveillance
+2017,21,Karnataka,Mandya,Dengue,60,,,,Under Control,"Cases reported from Village/PHC/CHC Sasalu, Taluk K.R."
+2017,21,Kerala,Malappuram,Dengue,29,,,,Under,"Cases reported from Village/PHC Kalikavu, HSC Pariyangad"
+2017,21,Madhya Pradesh,Khargon,Acute Diarrhoeal Disease,36,,,,Under Surveillance,Under Surveillance
+2017,21,Maharashtra,Osmanabad,Measles,06,,,,Under Control,Cases reported from Block Omerga. District RRT investigated
+2017,21,Uttar Pradesh,Fatehpur,Acute Diarrhoeal Disease,15,,,,Under Control,Cases reported from Village Kandhiya Majra Chhedi Ka Purwa
+2017,21,Uttar Pradesh,Meerut,Chickenpox,12,,,,,"Cases reported from Village Subhash Nagar near garh Road,"
+2017,21,Uttar Pradesh,Meerut,Chickenpox,11,,,,,Cases reported from Village Iqbal Nagr Near Moti Masjid
+2017,21,Uttar Pradesh,Pratapgarh,Measles,08,,,,Under Control,"Cases reported from Village Newada, Jogiyan, Block Aaspur,"
+2017,23,Assam,Tinsukia,Acute Diarrhoeal Disease,22,,,,Under Control,"Cases reported from Village Deohall TE Line No- 10, 12, Old Line,SC Matiakhona, PHC Hapjan. District RRT investigated the outbreak. House to house survey done. 01 stool sample tested at AMCH, Guwahati, found negative for enteric pathogens. All cases treated symptomatically. Health education given."
+2017,23,Bihar,Nawada,Food Poisoning,16,,,,Under Control,"Cases reported from Village Devdha. PHC/CHC/ Block Pakribarawan, District RRT investigated the outbreak. House to house survey done. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,23,Bihar,Nawada,Acute Diarrhoeal Disease,33,,,,Under Control,"Cases reported from Village Rampur, SC/PHC Block Meskaur. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,23,Bihar,Nawada,Acute Diarrhoeal Disease,19,,,,Under Control,"Cases reported from Village Navadih, SC/PHC/ Block Akbarpur. District RRT investigated the outbreak. House to house survey done. Affected age group was 0-20 years of age. All cases treated symptomatically. Health education given."
+2017,23,Gujarat,Banaskantha,Acute Diarrhoeal Disease,25,,,,Under Control,"Cases reported from Village Dalvana (Virpur), SC/PHC Pilucha, Taluk Vadgam. District RRT investigated the outbreak. House to house survey done. 01 stool sample tested negative for enteric pathogen and 02 water samples tested potable at GH Palanpur. All cases treated symptomatically. Health education given."
+2017,23,Gujarat,Gandhi Nagar,Viral Hepatitis,236,,,,Under Surveillance,"Cases reported from CRFP campus, SC Dabhoda, PHC Dabhoda, Block Gandhinagar. District RRT investigated the outbreak. House to house survey done. Out of 06 water samples tested at WASMO Gandhinagar, 02 found non potable All cases treated symptomatically. Chlorination done. Health education given."
+2017,23,Assam,Tinsukia,Japanese Encephalitis,17,,,,Under Control,"Cases reported from Cases reported from Villages Pakhorijan,"
+2017,23,Karnataka,Ramanagara,Fever,20,,,,Under Control,"Cases reported from Village Padarahalli, PHC/CHC"
+2017,23,Madhya Pradesh,Rewa,Acute Diarrhoeal Disease,24,,,,Under Control,"Cases reported from Village Chirhata, SC/ PHC Khamariya,"
+2017,23,Uttar Pradesh,Hardoi,Malaria,06,,,,Under Control,"Cases reported from Village Shohasa, SC Atwakataiya PHC/"
+2017,24,Andhra Pradesh,Srikakulam,Acute Diarrhoeal Disease,16,,,,Under Control,"Cases reported from Village Dosari, SC Street of Boddam, PHC/MandalRajam. DistrictRRT investigated the outbreak. House to house survey done. All 03 Water Samples tested and found non potable. All cases treated symptomatically. Health education given."
+2017,24,Arunachal Pradesh,West Kameng,Enteric Fever,10,,,,Under Surveillance,"Cases reported from Sharda Mission School, Village Khassow, Block Dirang. DistrictRRT investigated the outbreak. House to house survey done. All cases were between 7-14 years of age. Out of 7 samples tested, at District Hospital Bomdila, 03 were positive by Widal test and one positive by Typhi Dot test. All cases treated symptomatically. Health education given."
+2017,24,Bihar,Samastipur,Food Poisoning,14,,,,Under Control,"Cases reported from Village Ujiyarpur, Block Birnama. Ward No.13. DistrictRRT investigated the outbreak. House to house survey done. Health camp organized and all cases treated symptomatically. Health education given. Deceased was 40 year old male."
+2017,24,Chhattisgarh,Balod,Acute Diarrhoeal Disease,101,,,,Under Surveillance,"Cases reported from Village Matewa, Block Gunderdehi. DistrictRRT investigated the outbreak. House to house survey done. Out of 6 water samples tested, 1 found non potable. All cases treated symptomatically. Source reduction activities undertaken. Health education given."
+2017,24,Chhattisgarh,Bilaspur,Acute Diarrhoeal Disease,558,,,,Under Control,"Cases reported from SC/PHC Seepat, Block Masturi. DistrictRRT investigated the outbreak. House to house survey done. All 04 stool samples, found positive for enteric pathogens and all 13 water samples found non potable at CIMS Bilaspur. All cases treated symptomatically. Health education given."
+2017,24,Jharkhand,Simdega,Cutaneous Anthrax,05,,,,Under Surveillance,Under Surveillance
+2017,24,Karnataka,Chikkaballapur,Fever,61,,,,Under Control,Cases reported from Village Abuloodu PHC/CHC
+2017,24,Karnataka,Tumkur,Chikungunya,13,,,,Under Control,"Cases reported from Village Kurupalya, PHC/CHC"
+2017,24,Maharashtra,Satara,Chikungunya,32,,,,Under Control,"Cases reported from Village Peth Shivapur, SC Manyachiwadi,"
+2017,24,Meghalaya,Ribhoi,Food Poisoning,335,,,,Under Surveillance,Under Surveillance
+2017,24,Meghalaya,Gandhi Nagar,Viral Hepatitis-E,00,,,,"236 cases reported from CRFP campus, SC Dabhoda, PHC","236 cases reported from CRFP campus, SC Dabhoda, PHC"
+2017,25,Assam,Nagaon,Chickenpox,15,,,,Under Surveillance,"Cases reported from Village Amguri Tea Estate, SC Amguri, PHC Jakhalabandha. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,25,Chandigarh,Chandigarh,Cholera,03,,,,Under Surveillance,"Cases reported from Village Dhanas, Block Chaman Colony. District RRT investigated the outbreak. House to house survey done. All 3 cases are of one family and have history of travel to area mentioned in PB/LDH/2017/25/0909 during the incubation period. Lab samples tested at PGIMER lab result positive for Cholera.200 water samples tested and found potable. All cases treated symptomatically. Health education given."
+2017,25,Chhattisgarh,Raigarh,Acute Diarrhoeal Disease,47,,,,Under Control,"Cases reported from Village Jharmuda, CHC/Block Pussore. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,25,Gujarat,Botad,Food Poisoning,304,,,,Under Control,"Cases reported from Village/SC/PHC Salangpur, Block Barwala. District RRT investigated the outbreak. House to house survey done. 01 food sample collected by F&D department, result awaited. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,25,Jammu & Kashmir,Kulgam,Viral Hepatitis-A,06,,,,Under Surveillance,"Cases reported from Village Ujroo, Block Qazigund. District RRT investigated the outbreak. House to house survey done. All 06 Blood samples found positive for HAV and 01 water sample tested and found non-potable at IDSP Provincial lab RFPTC Barzulla. All cases treated symptomatically. Chlorination done. Health education given."
+2017,25,Assam,Kamrup Metro,Rickettsial Scrub Typhus,01,,,,Under Surveillance,Under Surveillance
+2017,25,Chhattisgarh,Rajnandgaon,Acute Diarrhoeal Disease,21,,,,Under Surveillance,Under Surveillance
+2017,25,Gujarat,Ahmedabad,Zika Virus Disease,03,,,,Under Surveillance,Under Surveillance
+2017,25,Gujarat,Gandhinagar,Cholera,189,,,,Under Control,"Cases reported from Village/SC/PHC Bahiyal, Taluk Dehgam."
+2017,25,Jammu & Kashmir,Poonch,Acute Diarrhoeal Disease,892,,,,Under Control,"Cases reported from Village Chajjla, Dharna, Block Mendhar."
+2017,25,Karnataka,Mandya,Dengue,28,,,,Under Control,"Cases reported from Village Rampura, PHC/CHC"
+2017,25,Karnataka,Tumkur,Chikungunya,73,,,,Under Surveillance,Under Surveillance
+2017,25,Kerala,Alappuzha,Chickenpox,13,,,,Under Surveillance,Under Surveillance
+2017,25,Madhya Pradesh,Ratlam,Acute Diarrhoeal Disease,425,,,,Under Control,"Cases reported from Village/ SC/ PHC Shivgaraha, CHC/"
+2017,25,Maharashtra,Osmanabad,Acute Diarrhoeal Disease,368,,,,Under Surveillance,Under Surveillance
+2017,25,Maharashtra,Yavatmal,Food Poisoning,05,,,,Under Control,"Cases reported from PHC Pahapal, Block Pandharkwada."
+2017,25,Maharashtra,Kalaburagi,Dengue/Chikungunya,00,,,,"23 Cases were reported from Village Bharatpur, PHC/CHC","23 Cases were reported from Village Bharatpur, PHC/CHC"
+2017,25,Maharashtra,Satara,Chikungunya,00,,,,"32 cases were reported from village Peth Shivapur, SC","32 cases were reported from village Peth Shivapur, SC"
+2017,26,Andhra Pradesh,Visakhapatnam,Cutaneous Anthrax,05,,,,Under Surveillance,"Cases reported from Village Kodipunjuvalasa, PHC Madagada. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,26,Assam,Barpeta,Food Poisoning,63,,,,Under Control,"Cases reported from Village Bhatuamari Tup, SC Boriguri & Kundabari, PHC Barpeta Road. District RRT investigated the outbreak. House to house survey done. 03 stool and 04 water samples collected sent to AMCH; result awaited. Health camp organized and all cases treated symptomatically. Health education given."
+2017,26,Chhattisgarh,Jashpur,Acute Diarrhoeal Disease,14,,,,Under Control,"Cases reported from Village Baturabahar, SC Baturabahar, PHC Tamta, Block Pathalgaon. District RRT investigated the outbreak. House to house survey done. Water samples collected sent to PHE; result awaited. All cases treated symptomatically. Health education given."
+2017,26,Chhattisgarh,Mahasamund,Malaria,13,,,,Under Control,"Cases reported from Village Ghoghibahra, SC Lohardih, CHC Tumgaon, PHC Gadsevani, Block Mahasamund. District RRT investigated the outbreak. House to house fever survey done. Out of 13 samples collected 3 samples were positive for malaria. All cases treated locally. Source reduction activities undertaken. Health education given."
+2017,26,Gujarat,Anand,Cholera,57,,,,Under Surveillance,"Cases reported from Village Sojitra, SC Sojitra-1, PHC Dabhou, Block Sojitra. District RRT investigated the outbreak. House to house survey done. Out of 05 stool samples tested, one found positive for Vibrio Cholera and out of 05 water samples tested, 02 found non potable. All cases treated symptomatically. Health education given."
+2017,26,Jammu & Kashmir,Kulgam,Food Poisoning,10,,,,Under Control,"Cases reported from Village Sasnga Block Kulgam, H C Gham. District RRT investigated the outbreak. House to house survey done. 02 water collected were not potable. Health camp organized and all cases treated symptomatically. Health education given."
+2017,26,Chhattisgarh,Bemetara,Acute Diarrhoeal Disease,38,,,,Under Control,"Cases reported from Village Mau, PHC Chandnu, CHC/Block"
+2017,26,Chhattisgarh,Bemetara,Acute Diarrhoeal Disease,33,,,,Under Control,"Cases reported from Village Magarghata, SHC Malda, PHC Nandghat, CHC/Block Nawagarh. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,26,Chhattisgarh,Bemetara,Acute Diarrhoeal Disease,157,,,,Under Control,"Cases reported from Village Beltukari, SHC Godikala, PHC"
+2017,26,Jharkhand,East Singhbhum,Measles,08,,,,Under Control,"Cases reported from Village Jerka, SC Appo, CHC Patamda."
+2017,26,Karnataka,Chickaballapura,Fever,19,,,,Under Control,"Cases reported from Village Hujuguru, PHC/CHC K"
+2017,26,Karnataka,Tumkur,Dengue,23,,,,Under Control,"Cases reported from Village Navilakurike, PHC/CHC"
+2017,26,Kerala,Palakkad,Dengue,300,,,,Under Surveillance,Under Surveillance
+2017,26,Kerala,Palakkad,Dengue,76,,,,Under Surveillance,Under Surveillance
+2017,26,Nagaland,Zunheboto,Measles & Rubella,243,,,,Under Surveillance,Under Surveillance
+2017,26,Tamil Nadu,Cuddalore,Leptospirosis/Dengue/Rickettsial Scrub Typhus,57,,,,Under Control,"Cases reported from Village Karikkan Nagar, SC Keel"
+2017,27,Bihar,Arwal,Acute Diarrhoeal Disease,12,,,,Under Surveillance,"Cases reported from Village Alawalchak, Block Arwal. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given. Deceased was 18 months old male child"
+2017,27,Bihar,Patna,Food Poisoning,95,,,,Under Control,"Cases reported from Village/SC Devkuli, PHC/Block Bihta. DistrictRRT investigated the outbreak. House to house survey done. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,27,Himachal Pradesh,Kangra,Acute Diarrhoeal Disease,32,,,,Under Control,"Cases reported from Village Khila Bhatti, SC Alampur Tehsil Jaisinghpur. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,27,Jammu & Kashmir,Kulgam,Food Poisoning,11,,,,under control,Cases reported from Village Haji Aalam U Din Public School DH Pura Kulgam. District RRT investigated the outbreak. House to house survey done. 01 water sample found non potable andall 05 stool samples found negative for enteric pathogens at IDSP Provisional Laboratory Srinagar. Health camp organized in the school and all cases treated symptomatically. Health education given.
+2017,27,Karnataka,Hassan,Acute Diarrhoeal Disease,20,,,,Under Control,"Cases reported from Murarji school, Kanchanahalli, PHC/CHC Kowshika, Taluk Hassan. District RRT investigated the outbreak. House to house survey done. 02 stool samples found negative for Cholera, 2 blood samples tested negative for enteric fever on culture and 01 water sample found non potable at HIMS, Hassan. All cases treated symptomatically. Health education given."
+2017,27,Assam,Dima Hasao,Measles,15,,,,Under Surveillance,Under Surveillance
+2017,27,Assam,Sibsagar,Dysentery,32,,,,Under Control,"Cases reported from Village Dhuniapathar Gaon, SC Boroho,"
+2017,27,Gujarat,Vadodara,Cholera,19,,,,Under Control,Cases reported from Village Dabhoi Urban. District RRT
+2017,27,Jammu & Kashmir,Baramulla,Enteric Fever,15,,,,Under Control,"Cases reported from Village Noorkhah, PHC Noorkhah, Block"
+2017,27,Karnataka,Tumkur,Fever,22,,,,Under Control,"Cases reported from Village Bandigondanahalli, PHC/CHC"
+2017,27,Karnataka,Tumkur,Fever,19,,,,Under Control,"Cases reported from Village Yettaganahalli, PHC/CHC"
+2017,27,Maharashtra,Aurangabad,Acute Diarrhoeal Disease,83,,,,Under Surveillance,Under Surveillance
+2017,27,Tamil Nadu,Villupuram,Fever,24,,,,Under Control,"Cases reported from Village Kalathampattu, HSC"
+2017,27,Telangana,Kamareddy,Food Poisoning,12,,,,Under Control,"Cases reported from Village Gadda GundaThanda, SC Pitlam,"
+2017,27,Telangana,Nizamabad,Acute Diarrhoeal Disease,18,,,,Under Control,"Cases reported from Village Bheemgal, PHC Bheemgal. Block"
+2017,27,Telangana,Davangere,Dengue,00,,,,"28 cases were reported from Village Jigali, PHC Holesirgere,","28 cases were reported from Village Jigali, PHC Holesirgere,"
+2017,28,Andhra Pradesh,East Godavari,Food Poisoning,09,,,,Under Control,"Cases reported from Village JNTU Kakinada Kakinada (Urban). DistrictRRT investigated the outbreak. House to house survey done. 02 water samples tested at Rangaraya Medical College, found non potable. Health camp organized and all cases treated symptomatically. Health education given."
+2017,28,Andhra Pradesh,Kadapa,Malaria,07,,,,Under Control,"Cases reported from Village Boyapalli, SC Yandapalli, PHC Yandapalli, Block Rayachoti. DistrictRRT investigated the outbreak. House to house fever survey done. Out of 32 blood samples tested, 07 found positive for Malaria.All cases treated locally. Source reduction activities undertaken. Health education given."
+2017,28,Arunachal Pradesh,Dibang Valley,Enteric Fever,19,,,,Under control,"Cases reported from Block Anini-Mipi. DistrictRRT investigated the outbreak. House to house survey done. Out of 36 blood samples tested at District Hospital, Anini, 19 were found positive for Widal test.All cases treated symptomatically. Health education given."
+2017,28,Assam,Nagaon,Japanese Encephalitis,48,,,,Under Surveillance,"Cases reported from Village 47, PHC/Block 10 (Barapujia, Buragohaithan, Dhing, Dagaon, Singimari, Samaguri, Jugijan, Simonabasti, Kathiatoli, Lanka.) DistrictRRT investigated the outbreak. House to house survey done. 35 samples collected sent to DPHL IDSP, Nagaon result 02 found JE positive and all 13 samples tested a private hospital in Guwahati found JE negative. .Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,28,Bihar,Arwal,Food Poisoning,34,,,,Under Surveillance,"Cases reported from Village Khatangi, Repura Primary School, PHC Banshi. DistrictRRT investigated the outbreak. House to house survey done. Health camp organized and all cases treated symptomatically. Health education given."
+2017,28,Assam,Dibrugarh,Acute Encephalitis Syndrome (JE),33,,,,Under Surveillance,Under Surveillance
+2017,28,Assam,Nalbari,Japanese Encephalitis,05,,,,Under Surveillance,Under Surveillance
+2017,28,Assam,Sonitpur,Japanese Encephalitis,04,,,,Under Surveillance,Under Surveillance
+2017,28,Gujarat,Morbi,Measles,05,,,,Under Control,"Cases reported from Village Sultapur Khakharechi Chikhali,"
+2017,28,Maharashtra,Raigad,Viral Hepatitis-A,32,,,,Investigatio n close,Investigatio n close
+2017,28,Maharashtra,Washim,Acute Diarrhoeal Disease,21,,,,Under Surveillance,Under Surveillance
+2017,28,Manipur,Churchandrapur,Dengue,25,,,,Under Surveillance,Under Surveillance
+2017,28,West Bengal,Burdwan,Acute Diarrhoeal Disease,71,,,,Under Control,"Cases reported from St. Anne Covent school, Ward no 12,"
+2017,28,West Bengal,Howrah,Food Poisoning,18,,,,Under Control,"Cases reported from Village Haji para, SC Argori, Block"
+2017,28,West Bengal,North 24 Pargana,Acute Diarrhoeal Disease,193,,,,Under Control,"Cases reported from Village Banamalipur, Ward No-14,15 near"
+2017,29,Andhra Pradesh,Kadapa,Viral Fever,22,,,,Under Control,"Cases reported from Village Naiduvarpalli, SC Etimapuram, PHC/Block Penagalur. District RRT investigated the outbreak. House to house survey done. All 09 blood samples collected sent to RIMS Medical College, Kadapa were negative for Dengue, Malaria. All cases treated symptomatically. Health education given."
+2017,29,Assam,Kokrajhar,Malaria,10,,,,Under Control,"Cases reported from Village Lungsung and Ultapani forest reserve, PHC Balajan. District RRT investigated the outbreak. House to house fever survey done. Out of 29 blood samples collected 10 blood samples were positive for Malaria (8 were PF and 2 were mixed Pf &Pv). All cases treated. Source reduction activities undertaken. Health education given."
+2017,29,Chhattisgarh,Janjgir,Food Poisoning,20,,,,Under Control,"Cases reported from Village Binoda, CHC Dabhara, PHC Sapos. District RRT investigated the outbreak. House to house survey done. Health camp organized and all cases treated symptomatically. Health education given."
+2017,29,Chhattisgarh,Kawardha,Acute Diarrhoeal Disease,27,,,,Under Control,"Cases reported from Village Doomariya, PHC Ranveerpur, Block Shaspur Lohara. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,29,Chhattisgarh,Rajnandgaon,Acute Diarrhoeal Disease,18,,,,Under Control,"Cases reported from Village Bhaisatara, CHC Ghumka. District RRT investigated the outbreak. House to house survey done. All 03 stool samples collected sent to Govt Medical College, Rajnandgaon were negative for enteropathogens. All cases treated symptomatically. Health education given."
+2017,29,Arunachal Pradesh,Longding,Measles,27,,,,Under control,Cases reported from Village/CHC Longding. District RRT
+2017,29,Chhattisgarh,Baster,Malaria,73,,,,Under Surveillance,Under Surveillance
+2017,29,Chhattisgarh,Rajnandgaon,Acute Diarrhoeal Disease,89,,,,Under Control,"Cases reported from Village Maretha Navagaon, CHC"
+2017,29,Karnataka,Chickaballapura,Dengue,21,,,,Under Control,"Cases reported from Village Kandakanahalli, PHC/CHC"
+2017,29,Kerala,Thrissur,Viral Hepatitis-A,13,,,,Under Surveillance,Under Surveillance
+2017,29,Maharashtra,Latur,Acute Diarrhoeal Disease,17,,,,Under Control,"Cases reported from Village/PHC Ambulga, Block Nilanga."
+2017,29,Maharashtra,Osmanabad,Cholera,03,,,,Under Control,"Cases reported from Village/SC Ter, PHC Jagaji, Block"
+2017,29,Maharashtra,Thane,Dengue,56,,,,Under Control,"Cases reported from Village Shahapur, PHC Tembha, Block"
+2017,29,Maharashtra,Thane,Dengue,89,,,,Under Control,"Cases reported from Village Bhiwandi, PHC Padgha, Block"
+2017,29,Maharashtra,Thane,Malaria,15,,,,Under Control,Cases reported from Village Nagari Arogya Kendra 1. District
+2017,29,Maharashtra,Thane,Malaria,26,,,,Under Control,Cases reported from Village MBMC=UHP Navghar. District
+2017,29,Maharashtra,Thane,Dengue,86,,,,Under Control,Cases reported from Village TMC-UHP Kisannagar. District
+2017,29,Maharashtra,Thane,Viral Fever,21,,,,Under Control,"Cases reported from Village Bhiwandi, PHC Angaon, Block"
+2017,29,West Bengal,Jalpaiguri,Malaria,533,,,,Under Surveillance,Under Surveillance
+2017,30,Assam,Dhemaji,Chickenpox,18,,,,Under Control,"Cases reported from Village Santipur, Konch Gaon, SC Hatipara, PHC Dhemaji. District RRT investigated the outbreak. House to house survey done. 05 serum samples collected sent to RMRC Dibrugarh 1 serum sample was positive for Varicella zoster virus (IgM ELISA). All cases treated symptomatically. Health education given."
+2017,30,Assam,Nagaon,Dengue,82,,,,Under Surveillance,"Cases reported from several Villages Buragohatithan, Dhing, Dagaon, Kathiatoli, Lanka PHC Barapujia. District RRT investigated the outbreak. House to house survey done. Out of82 samples collected sent to DPHL, IDSP Nagaon, 02 serum Dengue positive (IgM ELISA). All cases treated symptomatically. Source reduction activities undertaken. Health education given."
+2017,30,Bihar,Arwal,Acute Diarrhoeal Disease,19,,,,Under Control,"Cases reported from Village Sarmas, PHC/Block Karpi. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,30,Chhattisgarh,Balod,Acute Diarrhoeal Disease,72,,,,Under Control,"Cases reported from Village/PHC Bhavarmara, Block Dondilohara. District RRT investigated the outbreak. House to house survey done. Out of 21 water samples collected at PHE Balod, 3 samples were non potable. All cases treated symptomatically. Health education given."
+2017,30,Chhattisgarh,Janjgir,Measles,09,,,,Under Control,"Cases reported from Village Tathari, PHC Tathari, CHC Jaijaipur. District RRT investigated the outbreak. House to house survey done. 09 serum samples collected; result awaited. All cases treated symptomatically. Health education given."
+2017,30,Chhattisgarh,Janjgir,Acute Diarrhoeal Disease,15,,,,Under Control,"Cases reported from Village Singara (Katakwarpata), PHC Singara, CHC Malkarodha. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,30,Assam,Goalpara,Japanese Encephalitis,3,,,,Under Surveillance,Under Surveillance
+2017,30,Maharashtra,Jalgaon,Fever,12,,,,Under Control,"Cases reported from Village Waghod, PHC Waghod, Block"
+2017,30,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,41,,,,Under Control,"Cases reported from Village/SC Shelewadi, PHC Thikpurli."
+2017,30,Mizoram,Aizwal West,Food Poisoning,107,,,,Under Control,"Cases reported from Village Dinthar, Tuikual, Vaivakawn."
+2017,30,Manipur,Several Districts Churachandpur,Japanese Encephalitis,07,,,,Under Surveillance,Under Surveillance
+2017,33,Bihar,Patna,Acute Diarrhoeal Disease,20,,,,Under Control,"Cases reported from Village Kadirganj, SC Dulhinbazar, PHC &Block Dulhinbazar. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,33,Chhattisgarh,Mahasamund,Cholera,39,,,,Under Control,"Cases reported from Village Saradih, SHC Nandgaon, PHC Birkoni, Block Mahasamund. District RRT investigated the outbreak. House to house survey done. Out of 2 stool samples collected and sent to PJN Medical College, 1 stool sample showed growth of Vibrio cholera. All cases treated symptomatically. Health education given."
+2017,33,Gujarat,Kheda,Food Poisoning,110,,,,Under Surveillance,"Cases reported from Village Vavdi, SC Vadala, PHC Nayka, Block Kheda. District RRT investigated the outbreak. House to house survey done. 06 food Samples (dal, rice, mung, puri, lapsi) collected by F&D Dept; result awaited. Health camp organized and all cases treated symptomatically. Health education given."
+2017,33,Jammu & Kashmir,Kupwara,Acute Diarrhoeal Disease,104,,,,Under Surveillance,"Cases reported from Village Gulgam, Block Trehgam. District RRT investigated the outbreak. House to house survey done. 02 stool samples collected sent to PHL Barzulla, were negative for enteropathogens. 02 water samples collected were non potable. All cases treated symptomatically. Health education given."
+2017,33,Karnataka,Vijayapura,Chikungunya,20,,,,Under Control,"Cases reported from PHC/CHC Yogapur, Taluk Vijayapur. District RRT investigated the outbreak. House to house survey done. Out of 8 blood samples collected and sent to DPHL, Vijayapura; 5 samples were positive for Chikungunya (IgM ELISA). All cases treated symptomatically. Health education given."
+2017,33,Arunachal Pradesh,Papumpare,Acute Diarrhoeal Disease,112,,,,Under Control,"Cases reported from Village Sagalee, CHC Sagalee. District"
+2017,33,Chandigarh,Chandigarh,Dengue,33,,,,Under Surveillance,Under Surveillance
+2017,33,Kerala,Alappuzha,Chickenpox,13,,,,,"Cases reported from Village Palamel CHC Chunakkara, PHC Palamel, Block Chunakkara. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,33,Punjab,Muktsar,Chickenpox,04,,,,,"Cases reported from Village Alamwala, Block Sham Khera. District RRT investigated the outbreak. House to house survey done. Death occurred in 6yr male and 7yr female child. All cases treated symptomatically. Health education given."
+2017,33,Punjab,Palakkad,Dengue,04,,,,A total of 76 cases and 3 deaths were reported during 26th week,A total of 76 cases and 3 deaths were reported during 26th week
+2017,34,Assam,Barpeta,Food Poisoning,58,,,,Under Control,"Cases reported from Village Bhalukabada Pachim Para, SC Bhalukabada, PHC Sorbhog. District RRT investigated the outbreak. House to house survey done. All cases had consumed Prasad and Khichdi at a religious ceremony.3 water samples tested negative by H2S test. Food samples sent to The Food Analyst the Govt. of Assam, Bamunimaidam, Guwahati, result awaited. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,34,Bihar,Arwal,Acute Encephalitis Syndrome,01,,,,Under Surveillance,"Case reported from Village Narnia, SC/PHC Manikpur, Block Kurtha. District RRT investigated the outbreak. Case was 18 months old male child, tested positive for HSV1 and 2 at ANMCH, Gaya."
+2017,34,Bihar,Jamui,Diphtheria,02,,,,Under Control,"Cases reported from Village Belatand, HSC/PHC Aliganj. District RRT investigated the outbreak. House to house survey done. Both cases were females. Blood samples tested at PMCH, Patna were found positive for Diphtheria. All cases treated symptomatically. Health education given."
+2017,34,Bihar,Madhubani,Acute Diarrhoeal Disease,10,,,,Under Surveillance,"Cases reported from Village Chachuaa, HSC Chaparia, PHC Bisfi. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,34,Bihar,Nawada,Acute Diarrhoeal Disease,14,,,,Under Control,"Cases reported from Village Badgaon, Tola- ChauraSC/ PHC/Block Sirdala. District RRT investigated the outbreak. House to house survey done. Water samples collected sent to PHED Department result awaited. All cases treated symptomatically. Health education given. Deceased were 2 male children aged 4 and 7 years."
+2017,34,Bihar,Jahanabad,Acute Diarrhoeal Disease,17,,,,Under Control,"Cases reported from two villages of SC/PHC Sikariya, Block"
+2017,34,Bihar,Jamui,Malaria,05,,,,Under Control,"Cases reported from Village Kashmir, SC/ PHC Purna Khaira,"
+2017,34,Karnataka,Tumkur,Chikungunya,34,,,,Under Surveillance,Under Surveillance
+2017,34,Karnataka,Udupi,Dengue,63,,,,Under Surveillance,Under Surveillance
+2017,34,Maharashtra,Jalna,Japanese Encephalitis,01,,,,Under Surveillance,Under Surveillance
+2017,34,Maharashtra,Nanded,Acute Diarrhoeal Disease,27,,,,Under Control,"Cases reported from SC Chorad, PHC Sindhkhed, Taluka"
+2017,34,Uttar Pradesh,Shahjahanpur,Diphtheria,06,,,,Under Surveillance,Under Surveillance
+2017,34,Uttarakhand,PauriGarhwal,Typhoid,35,,,,Under Control,"Cases reported from Village Dulmot, PHC Bainjro, Block"
+2017,34,Uttarakhand,North 24 Pargana,Dengue,00,,,,A total of 387 cases were reported during 32ndweek,A total of 387 cases were reported during 32ndweek
+2017,35,Assam,Dibrugarh,Cholera,24,,,,Under Surveillance,"Cases reported from Village Manipuribam Gaon, SC Namphakial, PHC/Block Naharani. District RRT investigated the outbreak. House to house survey done.All 04 rectal swabs tested positive for vibrio cholera and water samples tested non potable at AMCH, Dibrugarh. All cases treated symptomatically. Health education given."
+2017,35,Assam,Kamrup,Acute Diarrhoeal Disease,16,,,,Under Surveillance,"Cases reported from Village Dakhin Singra, SC Dakhin Singra, PHC Hajo. District RRT investigated the outbreak. House to house survey done. 02 water samples tested non potable, 01 food sample showed growth of Bacillus subtilis and normal flora growth on 01 stool sample at GMCH Guwahati. All cases treated symptomatically. Health education given."
+2017,35,Assam,Tinsukia,Acute Diarrhoeal Disease,280,,,,Under Surveillance,"Cases reported from Village Bozalani Tea Estate, SC Langkachi, PHC Hapjan. District RRT investigated the outbreak. House to house survey done. No significant enteric bacterial pathogen could be isolated from the three stool samples at AMCH Dibrugarh and result of 02 water samples awaited. All cases treated symptomatically. Health education given."
+2017,35,Bihar,Nawada,Acute Diarrhoeal Disease,19,,,,Under Control,"Cases reported from Village Bulak Bigha, PHC/Block Nahat. District RRT investigated the outbreak. House to house survey done. Water samples collected and sent to PHED, Nawada, result awaited. All cases treated symptomatically. Health education given. Deceased was 6 year old male child."
+2017,35,Jammu & Kashmir,Kulgam,Viral Hepatitis-A,09,,,,Under Surveillance,"Cases reported from Village Shalipora, Block Kulgam. District RRT investigated the outbreak. House to house survey done. 06 blood samples tested HAV positive at IDSP Provincial lab and result for 02 water samples awaited. All cases treated symptomatically. Chlorination done. Health education given."
+2017,35,Bihar,Jamui,Acute Diarrhoeal Disease,12,,,,Under Surveillance,"Cases reported from Village Dighara, PHC/Block Laxmipur. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,35,Chandigarh,Chandigarh,Dengue,77,,,,Under Surveillance,Under Surveillance
+2017,35,Chhattisgarh,Baster,Acute Diarrhoeal Disease,26,,,,Under Control,"Cases reported from Village Amlidhar, SHC Chandela Sector"
+2017,35,Chhattisgarh,Korba,Measles,16,,,,Under Control,"Cases reported from Village Korba, SHC Basin, PHC"
+2017,35,Karnataka,Tumkur,Dengue/Chikungunya,15,,,,Under Surveillance,Under Surveillance
+2017,35,Maharashtra,Sindhudurg,Malaria,11,,,,Under Surveillance,Under Surveillance
+2017,35,Manipur,Imphal West,Dengue,164,,,,Under Surveillance,Under Surveillance
+2017,35,Odisha,Nawarangpur,Chickenpox,26,,,,Under Control,"Cases reported from Village JN Vidyalaya Khatiguda, SC"
+2017,35,Rajasthan,Pratapgarh,Rickettsial Scrub Typhus,17,,,,Under Surveillance,Under Surveillance
+2017,35,Uttar Pradesh,Ghazipur,Food Poisoning,11,,,,Under Surveillance,Under Surveillance
+2017,35,Uttar Pradesh,Jalaun,Measles,21,,,,Under Surveillance,Under Surveillance
+2017,35,Uttar Pradesh,Birbhum,Dengue,00,,,,340 cases were reported from Village Ward No. 07 (Paschim,340 cases were reported from Village Ward No. 07 (Paschim
+2017,35,Uttar Pradesh,Imphal West,Japanese Encephalitis,00,,,,38 Cases were reported from District Imphal West in 30th,38 Cases were reported from District Imphal West in 30th
+2017,36,Andhra Pradesh,East Godavari,Acute Diarrhoeal Disease,24,,,,Under Control,"Cases reported from Village Mangathurti, PHC Virava, Mandal Pithapuram. District RRT investigated the outbreak. All cases had consumed lunch in a religious ceremony. 4 Water samples collected and sent to Dept. of Microbiology, RMC, Kakinada, Results awaited. Health camp organized, Health Education given."
+2017,36,Andhra Pradesh,Visakhapatnam,Anthrax,06,,,,Under Surveillance,"Cases reported from Kandrum and Sarrai villages, PHC/Mandal Dumbriguda. District RRT investigated the outbreak. Cases are probably due to consumption of dead cattle meat. 6 Blood samples sent to AMC, Visakhapatnam for testing. Results awaited. Animal Husbandry, department informed for taking necessary action on Vaccination of animal population and other activities. Health education regarding adverse effects of ingestion of dead animal, given."
+2017,36,Assam,Lakhimpur,Food Poisoning,48,,,,Under Surveillance,"Cases reported from Village 2 No Kolakhowa, SC Rohali, PHC Nowboicha. District RRT investigated the outbreak. House to house survey done. All cases had consumed Prasad in a religious ceremony. All 14 rectal swabs/stool samples showed growth of E Coli and 3 water samples tested potable. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,36,Bihar,Bhabhua,Acute Diarrhoeal Disease,17,,,,Under Control,"Cases reported from Village Bhokhari, SC Mohania, PHC/Block Mohania. District RRT investigated the outbreak. House to house survey done.All cases treated symptomatically. Health education given."
+2017,36,Bihar,Nawada,Acute Diarrhoeal Disease,09,,,,Under Surveillance,"Cases reported from Village Nunthar, PHC/Block Sirdala. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given. Deceased were 2 males aged 8 and 45 years & one female aged 7 years"
+2017,36,Assam,Dibrugarh,Dysentery,57,,,,Under Surveillance,Under Surveillance
+2017,36,Assam,Lakhimpur,Acute Diarrhoeal Disease,08,,,,Under Surveillance,Under Surveillance
+2017,36,Assam,Marigaon,Rickettsial Scrub Typhus,02,,,,Under Surveillance,Under Surveillance
+2017,36,Bihar,Nawada,Acute Diarrhoeal Disease,14,,,,Under Control,"Cases reported from Village Belkhunda, SC/PHC/Block Pakribawawan. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,36,Himachal Pradesh,Solan,Dengue,10,,,,Under Control,Cases reported from Village MC Parwanoo and Taksal
+2017,36,Karnataka,Chikkaballapur,Dengue,95,,,,Under Control,"Cases reported from 2 Villages of, Taluk Sidlaghata. Details"
+2017,36,Karnataka,Tumkur,Dengue/Chikungunya,32,,,,Under Surveillance,Under Surveillance
+2017,36,Maharashtra,Sangli,Dengue,11,,,,Under Surveillance,Under Surveillance
+2017,36,Sikkim,West Sikkim,Rickettsial Scrub Typhus,29,,,,Under Surveillance,Under Surveillance
+2017,36,Uttar Pradesh,Amethi,Measles,14,,,,Under Surveillance,Under Surveillance
+2017,36,Uttar Pradesh,Hardoi,Measles,35,,,,Under Surveillance,Under Surveillance
+2017,36,Uttar Pradesh,Jalaun,Measles,26,,,,Under Surveillance,Under Surveillance
+2017,36,Uttar Pradesh,Meerut,Diphtheria,02,,,,Under Control,Cases reported from Village Gali No 30 Lakhipura. District
+2017,36,West Bengal,Nadia,Food Poisoning,40,,,,Under Surveillance,"Cases reported from Village Nidaya, GP Mayapur, Block"
+2017,36,West Bengal,Jammu,Chickenpox,00,,,,"11 Cases were reported in week 31 from SOS Balgram,","11 Cases were reported in week 31 from SOS Balgram,"
+2017,36,West Bengal,Pulwama,Acute Diarrhoeal Disease,00,,,,,"Cases were reported from Village/SC Ladhoo, Block Pampore in week 32. District RRT investigated the outbreak. Normal flora isolated from 03 stool samples and 02 water samples tested potable at PHL Barzulla Srinagar."
+2017,36,West Bengal,Kolhapur,Malaria,00,,,,32 cases were reported from 2 villages of PHC Vadange. 6,32 cases were reported from 2 villages of PHC Vadange. 6
+2017,37,Assam,Nagaon,Acute Diarrhoeal Disease,13,,,,Under Surveillance,"Cases reported from Village Satarbasti, SC Udmari, PHC Samaguri. District RRT investigated the outbreak. House to house survey done. 01 water sample tested at DPHL Nagaon, found non potable. All cases treated symptomatically. Health education given."
+2017,37,Bihar,Bhabhua,Acute Diarrhoeal Disease,14,,,,Under Control,"Cases reported from Village Aukhara, SC Madurna, PHC/Block Chainpur. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,37,Bihar,Bhabhua,Acute Diarrhoeal Disease,26,,,,Under Control,"Cases reported from Village Konahara, HSC Chandesh, PHC/Block Nuaon. District RRT investigated the outbreak. House to house survey done.All cases treated symptomatically. Health education given. Deceased were 12 year old male and 35 years old female"
+2017,37,Bihar,Madhubani,Acute Diarrhoeal Disease,13,,,,Under Control,"Cases reported from Village Bhargama, HSC Mugaon, PHC Madhepur. District RRT investigated the outbreak. House to house survey done. E. Coli isolated from 01 stool sample tested at PMCH Patna. All cases treated symptomatically. Health education given. Deceased was male child aged 08 years."
+2017,37,Assam,Kamrup,Acute Diarrhoeal Disease,25,,,,Under Control,"Cases reported from Village Sundhiya (Ghulipam), SC Pachim"
+2017,37,Bihar,Vaishali,Acute Diarrhoeal Disease,21,,,,Under Control,"Cases reported from Village Balwa Manjhi, Tola Bishnupur Baladhari, Block Sadar. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,37,Goa,South Goa,Dengue,179,,,,Under Surveillance,Under Surveillance
+2017,37,Jharkhand,Simdega,Rubella,06,,,,Under Surveillance,Under Surveillance
+2017,37,Karnataka,Tumkur,Dengue,30,,,,Under Surveillance,Under Surveillance
+2017,37,Kerala,Wayanad,Dysentery,12,,,,Under Control,"Cases reported from Pulpally, Noolpuzha, Thelampatta,"
+2017,37,Maharashtra,Latur,Acute Diarrhoeal Disease,12,,,,Under Control,"Cases reported from, Jawalga PO, Nagarsoga, Block Nilanga."
+2017,37,Maharashtra,Latur,Acute Diarrhoeal Disease,22,,,,Under Control,"Cases reported from Village/SC/PHC Madansuri, Block"
+2017,37,Maharashtra,Wardha,Acute Diarrhoeal Disease,15,,,,Under Control,"Cases reported from Village Ajanti, Pimpalgaon, Burkoni,"
+2017,37,Uttar Pradesh,Baghpat,Measles,10,,,,Under Surveillance,Under Surveillance
+2017,37,Uttar Pradesh,Jalaun,Measles,08,,,,Under Surveillance,Under Surveillance
+2017,37,Uttar Pradesh,Pratapgarh,Measles,16,,,,Under Surveillance,Under Surveillance
+2017,38,Assam,Baksa,Food Poisoning,22,,,,Under Surveillance,"Cases reported from Village Bhebla Boropara, PHC/Block Jalah. District RRT investigated the outbreak. House to house survey done. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,38,Bihar,Bhabhua,Acute Diarrhoeal Disease,34,,,,Under Control,"Cases reported from Village/SC Ichav, PHC/Block Chand. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given. Deceased was 2 year old male child."
+2017,38,Bihar,Bhojpur,Acute Diarrhoeal Disease,25,,,,Under Surveillance,"Cases reported from Village/SC Jamira, PHC AraSader. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,38,Bihar,Buxar,Acute Diarrhoeal Disease,14,,,,Under Surveillance,"Cases reported from Village Barka Sighanpura, SC/ PHC/CHC/ Block Simrari District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,38,Chhattisgarh,Kawardha,Acute Diarrhoeal Disease,29,,,,Under Control,"Cases reported from Village Pendri Khurd, SHC Gochhiya, PHC Rampur, Block S-Lohara. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,38,Gujarat,Rajkot,Crimean-Congo Hemorrhagic Fever,01,,,,Under Surveillance,"Case reported from At-Ta-Jetpur. District RRT investigated the outbreak. House to house survey done. 01 serum sample tested at NIV, Pune, found positive for CCHF. Deceased was adult male"
+2017,38,Gujarat,Sabarkantha,Acute Diarrhoeal Disease,34,,,,Under Surveillance,"Cases reported from Village/SC Zinzva, PHC Poglu, Block Prantij. District RRT investigated the outbreak. House to house survey done. 02 stool sample tested at GMERS Himmatnagar Hospital, found negative for Cholera. All cases treated symptomatically. Health education given."
+2017,38,Assam,Kokrajhar,Dengue,04,,,,Under Surveillance,Under Surveillance
+2017,38,Bihar,Muzaffarpur,Acute Diarrhoeal Disease,15,,,,Under Control,"Cases reported from Village Chajan Hariya Tola, SC/ PHC Chajan Kariyar, CHC/ Block Katra. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given. 0"
+2017,38,Bihar,Muzaffarpur,Food Poisoning,19,,,,Under Control,"Cases reported from Village Chakiya, SC Pupari, PHC/Block"
+2017,38,Bihar,Nalanda,Measles,05,,,,Under Surveillance,Under Surveillance
+2017,38,Chhattisgarh,Bemetara,,48,,,,Under Control,"Cases reported from Village Murra-Dabhapar, PHC Nadghat,"
+2017,38,Gujarat,Kutch,Crimean-Congo Hemorrhagic Fever,01,,,,,"Case reported from At-Ta- Lakhpat. District RRT investigated the outbreak. House to house survey done. 01 serum sample tested at NIV, Pune, found positive for CCHF."
+2017,38,Jammu & Kashmir,Srinagar,Mumps,50,,,,Under Control,"Cases reported from Village Govt Middle School, Khawja"
+2017,38,Kerala,Thrissur,Viral Hepatitis,13,,,,Under Control,"Cases reported from Village Porkulam, HSC Mangad, PHC"
+2017,38,Maharashtra,Osmanabad,Fever,15,,,,Under Control,"Cases reported from Village Tuljapur, PHC Mangarul, Block"
+2017,38,Maharashtra,Osmanabad,Measles,17,,,,Under Control,Cases reported from Village Osmanabad Urban Area. District
+2017,38,Odisha,Koraput,Anthrax,01,,,,Under Surveillance,Under Surveillance
+2017,38,Uttar Pradesh,Pratapgarh,Measles,06,,,,Under Surveillance,Under Surveillance
+2017,38,Uttar Pradesh,Shahjahanpur,Measles,38,,,,Under Surveillance,Under Surveillance
+2017,38,West Bengal,Malda,Dengue/Chikungunya,493,,,,Under Surveillance,Under Surveillance
+2017,38,West Bengal,Malda,Acute Diarrhoeal Disease,124,,,,Under Surveillance,Under Surveillance
+2017,38,West Bengal,Nadia,Dengue,124,,,,Under Surveillance,Under Surveillance
+2017,38,West Bengal,North 24 Paragana,Dengue,794,,,,Under Surveillance,Under Surveillance
+2017,39,Andhra Pradesh,Kurnool,Fever,19,,,,Under Control,"Cases reported from Village Iron Banda, PHC Gonegandla. District RRT investigated the outbreak. House to house survey done. 05 serum samples collected sent to DPHL IDSP, Kurnool. Results awaited. All cases treated symptomatically. Health education given."
+2017,39,Gujarat,Valsad,Acute Diarrhoeal Disease,32,,,,Under Control,"Cases reported from Village Nagaria, SC Sidumbar, PHC Dharampur. District RRT investigated the outbreak. House to house survey done. Out of 02 water samples, one found non potable and all 06 stool samples tested negative for Cholera at GMERS MC, Valsad. All cases treated symptomatically. Health education given."
+2017,39,Kerala,Thiruvananthapuram,Food Poisoning,17,,,,Under Surveillance,"Cases reported from Village/PHC Aruvikkara, CHC Kanyakulangara. District RRT investigated the outbreak. House to house survey done. Health camp organized and all cases treated symptomatically. Health education given."
+2017,39,Maharashtra,Aurangabad,Dengue,25,,,,Under Surveillance,"Cases reported from Village/SCNatvi, PHC Shivna, Block Sillod. DistrictRRT investigated the outbreak. House to house survey done. Out of 23 blood and 11 serum samples tested at GMC Aurangabad, 06 found positive for Dengue. All cases treated symptomatically. Source reduction activities undertaken. Health education given."
+2017,39,Maharashtra,Beed,Dengue/Chikungunya,25,,,,Under Surveillance,"Cases reported from Village Komalwadi, PHC Umapur, Taluk Georai. District RRT investigated the outbreak. House to house survey done.Out of 05 samples tested at DPHL lab Beed one was positive for Dengue and Chikungunya. All cases treated symptomatically. Health education given."
+2017,39,Maharashtra,Kolhapur,Acute Diarrhoeal Disease,107,,,,Under Surveillance,"Cases reported from Village/SC Gavbhag Sawarde, PHC Sawarde, Taluka Hatkanagle.. District RRT investigated the outbreak. House to house survey done. Out of 13 water samples tested at SDH Kodoli lab Kolhapur, 7 found non potable. All cases treated symptomatically. Health education given."
+2017,39,Maharashtra,Nadia,Dengue,00,,,,"124 cases were reported from Village BhatjanglaKalipur, SC Natunkalipur, Block Krishnagar-i. Out of 138 samples tested for Dengue at NDH, 6 IgM and 62 NS1 ELISA positive. All cases treated symptomatically. Health education given.","124 cases were reported from Village BhatjanglaKalipur, SC Natunkalipur, Block Krishnagar-i. Out of 138 samples tested for Dengue at NDH, 6 IgM and 62 NS1 ELISA positive. All cases treated symptomatically. Health education given."
+2017,40,Assam,Sonitpur (Tezpur),Acute Diarrhoeal Disease,11,,,,Under Surveillance,"Cases reported from Village Line No-10, Rupajuli, PHC Rangapara. District RRT investigated the outbreak. House to house survey done. All 05 stool samples showed growth of normal flora and all 04 water samples tested potable by MPN test at GMCH, Guwahati. All cases treated symptomatically. Health education given."
+2017,40,Bihar,Rohtas,Food Poisoning,144,,,,Under Control,"Cases reported from Village Thorsan, SC/ PHC/Block Karaghar. District RRT investigated the outbreak. House to house survey done. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,40,Jammu & Kashmir,Kulgam,Mumps,09,,,,Under Surveillance,"Cases reported from Hera Public School Batengoo, SC Batengoo, BlockYaripora. DistrictRRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,40,Jharkhand,East Singhbhum,Acute Diarrhoeal Disease,22,,,,Under Surveillance,"Cases reported from Village/ HSC Sangram, SHC Potka East Singhbhum. District RRT investigated the outbreak. House to house survey done. All 03 water samples tested at MGM Medical Jamshedpur, found potable. All cases treated symptomatically. Health education given."
+2017,40,Kerala,Thiruvananthap uram,Acute Diarrhoeal Disease,86,,,,Under Control,"Cases reported from Village Corp, HSC Cheruvikkal, PHC Pangappara, BlockPangappara. DistrictRRT investigated the outbreak. House to house survey done. All 08 water samples tested at Govt Analyst lab found potable. All cases treated symptomatically. Health education given."
+2017,40,Madhya Pradesh,Khargon,Chikungunya,32,,,,Under Control,"Cases reported from Village Ubdi, SHC/PHC Temla, CHC/Block Oon. District RRT investigated the outbreak. House to house survey done. Out of 10 serum samples tested at MGM Medical College Indore, 6 were positive for Chikungunya. All cases treated symptomatically. Health education given."
+2017,40,Delhi,South Delhi,Dengue,22,,,,Under Surveillance,Under Surveillance
+2017,40,Kerala,Wayanad,Dysentery,20,,,,Under Control,"Cases reported from Village/HSC Padinjarathra, PHC"
+2017,40,Kerala,Wayanad,Enteric Fever,09,,,,Under Control,"Cases reported from Village Padinjarathra, HSC Varampetta,"
+2017,40,Madhya Pradesh,Badwani,Chikungunya,126,,,,Under Surveillance,Under Surveillance
+2017,40,Maharashtra,Sangli,Dengue,58,,,,Under Surveillance,Under Surveillance
+2017,40,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,11,,,,Under Surveillance,Under Surveillance
+2017,40,Uttar Pradesh,Chandigarh,Dengue,00,,,,"77 cases were reported from Village Manimajra, Khudda Sher","77 cases were reported from Village Manimajra, Khudda Sher"
+2017,41,Andhra Pradesh,East Godavari,Acute Diarrhoeal Disease,67,,,,Under Control,"Cases reported from Village R.B Patnam, PHC Kandrakota, Mandal Peddapuram. District RRT investigated the outbreak. House to house survey done. 03 water 01 rectal swab & 01 Vomitus samples collected sent to Dept. of Microbiology, RMC Kakinada. Results awaited. All cases treated symptomatically. Health education given."
+2017,41,Andhra Pradesh,Anantapur,Anthrax,03,,,,Under Control,"Cases reported from Village Chettlamorampalli, SC Gownivaripalli, PHC GorantlaAnanthpur. District RRT investigated the outbreak. House to house survey done. 05 Meat samples and 3 Cutaneous Swabs collected and sent to Govt. General Hospital, Ananthapuramu. On smear, Gram positive cocci were found. Smear negative for Anthrax bacilli. Culture tested sterile. All cases treated symptomatically. Health education given."
+2017,41,Assam,Lakhimpur,Fever,60,,,,Under Surveillance,"Cases reported from Jawahar Navodaya Vidyalaya, SC/BPHC Bihpuria. District RRT investigated the outbreak. House to house survey done. 05 blood samples tested and found negative for Malaria and Dengue. All cases treated symptomatically. Health education given."
+2017,41,Bihar,Muzaffarpur,Acute Diarrhoeal Disease,08,,,,Under Control,"Cases reported from Village/SC/PHC Pachrukhi, CHC/Block Motipur. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given. Deceased were two female children aged 2.6 and 4.6 years."
+2017,41,Bihar,Muzaffarpur,Acute Diarrhoeal Disease,20,,,,Under Control,"Cases reported from Village Kashai Tola W. No. 5, SC/ UPHC Brahampura, Block Mushahari. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,41,Assam,Kokrajhar,Jaundice,34,,,,Under Control,"Cases reported from Village Balajan, PHC Kokrajhar Urban"
+2017,41,Bihar,Munger,Acute Diarrhoeal Disease,10,,,,Under Surveillance,"Cases reported from Village Das Tola Agrahan, PHC/Block Haweli Kharagpur. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,41,Bihar,Muzaffarpur,Dengue,21,,,,Under Surveillance,Under Surveillance
+2017,41,Goa,North Goa,Dysentery,17,,,,Under Surveillance,Under Surveillance
+2017,41,Himachal Pradesh,Hamirpur,Jaundice,69,,,,Under Surveillance,"Cases reported from Village/HSC Dhangri and Village Laher Kotlu & Dashman, HSC Bhumpal, Block Nadaun. District RRT investigated the outbreak. House to house survey done. 07 water samples collected, result awaited. All cases treated symptomatically. Health education given."
+2017,41,Karnataka,Tumkur,Dengue/Chikungunya,31,,,,Under Surveillance,Under Surveillance
+2017,41,Kerala,Kollam,Viral Hepatitis-A,18,,,,Under Surveillance,Under Surveillance
+2017,41,Kerala,Thrissur,Viral Hepatitis-A,13,,,,Under Control,"Cases reported from Village Vilvattom, HSC Viyur, Block"
+2017,41,Meghalaya,East Garo Hills,Dysentery,33,,,,Under Control,"Cases reported from Village Mikilsimgre, SC Sampalgre, PHC"
+2017,41,Madhya Pradesh,Badwani,Acute Diarrhoeal Disease,12,,,,Under Control,"Cases reported from Village Hildli (Dawar Faliya), SC Bapdar,"
+2017,41,Maharashtra,Jalgaon,Fever,23,,,,,"Cases reported from Village/SC Mehunbare, PHC Dahiwad, Block Chalisgaon. District RRT investigated the outbreak. House to house survey done. All 23 blood samples tested at GMC Aurangabad were found negative for Malaria and"
+2017,41,Maharashtra,Jalgaon,Dengue,08,,,,Under Control,"Cases reported from Village Ayodhya Nagar, Jalgaon Urban"
+2017,41,Maharashtra,Raigad,Japanese Encephalitis,01,,,,Under Surveillance,Under Surveillance
+2017,41,Maharashtra,Thane,Dengue,07,,,,Under Control,"Cases reported from Village Ambernath Nagar Parishad, PHC"
+2017,41,Maharashtra,Thane,Malaria,01,,,,Under Control,"Cases reported from Shivajinagar, Thane Municapal"
+2017,41,Maharashtra,Chandigarh,Dengue,00,,,,"77 cases were reported from Village Manimajra, Dhanas,","77 cases were reported from Village Manimajra, Dhanas,"
+2017,41,Maharashtra,Nadia,Dengue,00,,,,"124 cases were reported from Village Bhatjangla Kalipur, SC","124 cases were reported from Village Bhatjangla Kalipur, SC"
+2017,42,Bihar,Nawada,Measles,12,,,,Under Surveillance,"Cases reported from Village Uttari & Poorvi Tola, PHC/Block Akbarpur. District RRT investigated the outbreak. Affected cases were 1- 8 years of age. House to house survey done. 05 blood samples collected sent to PMCH Patna, result awaited. All cases treated symptomatically. Health education given. Deceased was 8 years old female child."
+2017,42,Jharkhand,Godda,Measles,07,,,,Under Surveillance,"Cases reported from Village Inderchak, PHC Thakurgangti, Block Maherma. District RRT investigated the outbreak. House to house survey done. 05 blood samples collected sent to Institute of Serology Kolkata result awaited. All cases treated symptomatically. Health education given."
+2017,42,Karnataka,Bidar,Acute Diarrhoeal Disease,22,,,,Under Control,"Cases reported from Village Lingadalli, PHC/CHC Muddi, Taluk Basava Kalyan. District RRT investigated the outbreak. House to house survey done. All 03 stool samples tested negative for V Cholera and 03 water samples found Potable. All cases treated symptomatically. Health education given."
+2017,42,Karnataka,Kalaburagi,Acute Diarrhoeal Disease,19,,,,Under control,"Cases reported from Village Muradi, PHC/CHC Ambalga, Taluk Aland. District RRT investigated the outbreak. House to house survey done. Out of 09 water samples tested at Cholera Combat Team Lab, Kalaburagi and 3 were found non potable. All cases treated symptomatically. Health education given."
+2017,42,Karnataka,Yadgiri,Fever,30,,,,Under Surveillance,"Cases reported from Village Rayangoal, PHC/CHC Kodekal, Taluk Shorapur. District RRT investigated the outbreak. House to house survey done. All 30 PBS tested at DVBDCO Office lab, were negative for MP. All cases treated symptomatically. Health education given."
+2017,42,Assam,Dhubri,Dengue,07,,,,Under Control,"Cases reported from Village Alomganj Part-3, SC Alomganj"
+2017,42,Assam,Jorhat,Filariasis,01,,,,,"Casereported from Village Jadhavpur TE, SC Chenijan, BPHC Kakojan. District RRT investigated the outbreak. House to house survey done. Health education given."
+2017,42,Assam,Kamrup Metro,Acute Diarrhoeal Disease,34,,,,Under Surveillance,Under Surveillance
+2017,42,Assam,Marigaon,Melioidosis,01,,,,Under Surveillance,Under Surveillance
+2017,42,Chhattisgarh,Bemetara,Acute Diarrhoeal Disease,15,,,,Under Control,"Cases reported from Village Sirvabandha, SHC Bahere, PHC Jewar, Block Khandsara. District RRT investigated the outbreak. House to house survey done. 2 water samples tested at PHED Bemetara found non potable. All cases treated symptomatically. Health education given."
+2017,42,Kerala,Thrissur,Viral Hepatitis-A,21,,,,Under Control,"Cases reported from Village Thrissur Corporation, HSC"
+2017,42,Kerala,Thrissur,Viral Hepatitis-A,26,,,,Under Control,"Cases reported from Village/HSC Pulakode, PHC"
+2017,42,Kerala,Kollam,Malaria,05,,,,Under Surveillance,Under Surveillance
+2017,42,Kerala,Malappuram,Malaria,01,,,,Under Control,"Cases reported from Village Kandalapatta, HSC Karakunnu,"
+2017,42,Maharashtra,Nashik,Dengue,07,,,,Under Surveillance,Under Surveillance
+2017,42,Maharashtra,Pune,Japanese Encephalitis,09,,,,Under Control,"Cases reported from Village Chakan, SC Medankarwadi, PHC"
+2017,42,Maharashtra,Satara,Chikungunya,16,,,,Under Control,"Cases reported from Village/SC/PHC Mhaswad, Block Man."
+2017,42,Maharashtra,Wardha,Fever,20,,,,Under Control,"Cases reported from Village Hingani, PHC Salaikala, and"
+2017,42,Nagaland,Dimapur,Dengue,02,,,,Under,"Cases reported from Village Cheriya, PHC Khermanal Colony"
+2017,42,Nagaland,Chandigarh,Dengue,00,,,,77 Cases were reported in week 35. 284 Cases reported from,77 Cases were reported in week 35. 284 Cases reported from
+2017,42,Nagaland,North Goa,Dysentery,00,,,,,"17 Cases were reported in week 41 from Village Shelpe, CHC ValpoiUnder. Cases have increased to 45 in current week. All cases treated symptomatically. Health education given."
+2017,42,Nagaland,Hamirpur,Jaundice,00,,,,,"69 Cases reported from Village/HSC Dhangri and Village Laher Kotlu & Dashman, HSC Bhumpal, Block Nadaun in week 41. Cases increased to 81 in current week."
+2017,42,Nagaland,Malda,Dengue/Chikungunya,00,,,,493 Cases were reported from Village Baro and Choto Sujapur,493 Cases were reported from Village Baro and Choto Sujapur
+2017,42,Nagaland,North 24 Paragana,Dengue,00,,,,794 Cases reported from Village Under G.P Jadavpur/ Under,794 Cases reported from Village Under G.P Jadavpur/ Under
+2017,43,Assam,Golaghat,Dysentery,08,,,,Under Surveillance,"Cases reported from Village Molai Kumar, SC Kuralguri, PHC/Block Missamora. District RRT investigated the outbreak. House to house survey done. No growth observed on culture of 02 stool samples at District Priority Laboratory Golaghat. All cases treated symptomatically. Health education given."
+2017,43,Assam,Nagaon,Acute Diarrhoeal Disease,17,,,,Under Surveillance,"Cases reported from Village/SC AmonI, PHC Samaguri. District RRT investigated the outbreak. House to house survey done. All 03 rectal swabs show growth of E Coli at DPHL, Nagaon. All cases treated symptomatically. Health education given. Deceased were 18 year old male and 4.6 year old female."
+2017,43,Chhattisgarh,Koriya,Food Poisoning,05,,,,Under Control,"Cases reported from Village Padita, SC Sawala, PHC Banjaridand, Block Khadagawan. District RRT investigated the outbreak. House to house survey done. All cases had consumed Colocasia tuber. All cases treated symptomatically. Health education given. Deceased were 46 and 60 years old females."
+2017,43,Gujarat,Narmada,Japanese Encephalitis,01,,,,Under Control,Casereported from Village/SC / PHC Selamba. Taluk Sagbara. District RRT investigated the outbreak. House to house survey done. 01 serum sample tested at NIV Pune found JE positive. Case treated symptomatically. Health education given.
+2017,43,Jammu & Kashmir,Leh (Ladakh),Chickenpox,16,,,,Under Surveillance,"Cases reported from Village/SC Shey, PHC Thiksay, Block Leh. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,43,Jammu & Kashmir,Srinagar,Chickenpox,11,,,,Under Control,"Cases reported from Village Burn Hall School Sonwar, CHC Gousia Hospital. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,43,Assam,Goalpara,Dengue,27,,,,Under Control,"Cases reported from Village Rakshyasini, Gitanagar. SC"
+2017,43,Bihar,Jamui,Acute Diarrhoeal Disease,34,,,,Under Surveillance,Under Surveillance
+2017,43,Kerala,Ernakulam,Viral Hepatitis-A,06,,,,Under Surveillance,Under Surveillance
+2017,43,Kerala,Wayanad,Acute Diarrhoeal Disease,12,,,,Under Control,"Cases reported from Village /HSC Padinjarathara, Block"
+2017,43,Kerala,Thrissur,Viral Hepatitis-E,25,,,,Under Control,"Cases reported from Village Killannur, HSC/ PHC Avanur,"
+2017,43,Meghalaya,East Garo Hills,Dysentery,33,,,,Under Control,"Cases reported from Village Notional area, Matwa Apal, PHC"
+2017,43,Uttar Pradesh,Lalitpur,Measles,22,,,,Under Surveillance,Under Surveillance
+2017,43,Uttar Pradesh,Pratapgarh,Pertussis,07,,,,Under Surveillance,Under Surveillance
+2017,43,Uttar Pradesh,North Goa,Dysentery,00,,,,,"17 cases were reported from Village Shelpe, CHC Valpoiin"
+2017,43,Uttar Pradesh,Nadia,Dengue,00,,,,Under Surveillance,"284 cases were reported from Village Bhatjangla Kalipur, SC"
+2017,44,Andhra Pradesh,Visakhapatnam,Food Poisoning,15,,,2017-11-04,Under Surveillance,"Cases reported from Village Jogumpeta, PHC Golugonda. District RRT investigated the outbreak. House to house survey done. 02 water samples tested at regional Public Health Laboratory Visakhapatnam were potable.All cases treated symptomatically. Health education given."
+2017,44,Gujarat,Mahesana,Acute Diarrhoeal Disease,56,,,2017-11-06,Under Control,"Cases reported from Village Dhanali, PHC Suraj, Taluk Jotana. District RRT investigated the outbreak. House to house survey done. 1 water sample collected and sent for testing to Jal Bhawan, Mehsana, result awaited. All cases treated symptomatically. Health education given."
+2017,44,Jharkhand,East Singhbhum,Dengue,11,,,2017-10-30,Under Control,"Cases reported from Village Musabani, PHC Nawarang Market, Block Narwa Pahar. District RRT investigated the outbreak. House to house survey done. Out of 11 blood samples tested at MGM Medical College Jamshedpur, 05 found Dengue Positive. All cases treated symptomatically. Source reduction activities undertaken. Health education given."
+2017,44,Jharkhand,Jamtara,Acute Diarrhoeal Disease,22,,,2017-11-03,Under Control,"Cases reported from Village Chichurbil, HSC Kistopur, PHC Saraskunda, Block Nala. District RRT investigated the outbreak. House to house survey done. lab samples/result (Nil). All cases treated symptomatically. Health education given."
+2017,44,Karnataka,Chikkaballapur,Chikungunya,10,,,2017-10-30,Under Control,"Cases reported from Village Bommeyagarapalli, PHC/CHC G Maddepalli Cross, Taluk Bagepalli. District RRT investigated the outbreak. House to house survey done. 01 blood sample collected sent to SSL Chikaballapura result awaited. All cases treated symptomatically. Health education given."
+2017,44,Assam,Lakhimpur,Dengue,10,,,,Under Surveillance,Under Surveillance
+2017,44,Bihar,Darbhanga,Acute Diarrhoeal Disease,33,,,,Under Surveillance,"Cases reported from Village/HSC Bargaon, PHC/Block Satighat. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,44,Gujarat,Morbi,Chikungunya,19,,,,Under Control,"Cases reported from Village/SC Modpar, PHC Bagathala,"
+2017,44,Jharkhand,East Singhbhum,Dengue,19,,,,Under Surveillance,Under Surveillance
+2017,44,Jharkhand,East Singhbhum,Dengue,05,,,,Under Surveillance,Under Surveillance
+2017,44,Jharkhand,East Singhbhum,Dengue,10,,,,Under Surveillance,Under Surveillance
+2017,44,Kerala,Ernakulam,Enteric Fever,12,,,,Under Surveillance,Under Surveillance
+2017,44,Madhya Pradesh,Ujjain,Food Poisoning,57,,,,Under Surveillance,Under Surveillance
+2017,44,Maharashtra,Palghar,Fever,08,,,,Under Control,"Cases reported from Pelhar City Area, Block Vasai. District"
+2017,44,Maharashtra,Palaghar,Japanese Encephalitis,18,,,,Under Control,"Cases reported from Village Phulpada Viral, Block Vasaivasai"
+2017,44,Odisha,Koraput,Anthrax,02,,,,Under Control,"Cases reported from Village Bahirpada, CHC Nandapur."
+2017,44,Rajasthan,Dungarpur,Acute Diarrhoeal Disease,191,,,,Under Control,"Cases reported from Village Mada Temba Basti, Damor Fala,"
+2017,44,Uttar Pradesh,Baghpat,Measles,33,,,,Under Control,"Cases reported from Ward no 7, Tikri (Nagar Panchayat),"
+2017,44,West Bengal,North 24 Paraganas,Dengue,1305,,,,Under Surveillance,Under Surveillance
+2017,44,West Bengal,Malda,Dengue,278,,,,Under Surveillance,Under Surveillance
+2017,45,Bihar,Supaul,Food Poisoning,76,,,2017-11-12,Under Control,"Cases reported from Villages Raghopur, Kupha. District RRT investigated the outbreak. House to house survey done. All the cases consumed food in a social ceremony. Health camp organized and all cases treated symptomatically. Health education given."
+2017,45,Gujarat,Sabarkantha,Crimean-Congo Hemorrhagic Fever,01,,,2017-11-10,Under Control,"Case reported from Village Radhiwad Kampa, SC Radhiwad, PHC Unchidhanal Block Khedrahma. District RRT investigated the outbreak. House to house survey done. 1 serum sample tested at NIV Pune was positive for CCHFV. Case treated symptomatically. Anti-tick activities carried out by animal husbandry department. Health education given."
+2017,45,Gujarat,Valsad,Measles,36,,,2017-11-10,Under Surveillance,"Cases reported from Village Sarvatati, PHC Rohiyal Jungle, Block Kaparada. District RRT investigated the outbreak. House to house survey done. Distribution of cases by age was: Age in 0-1 2-5 6-15 years No of 05 19 12 cases Out of 05 serum samples tested at BJ Medical College Ahmedabad, 04 were positive for Measles IgM. All cases treated symptomatically. Health education given."
+2017,45,Himachal Pradesh,Kangra,Acute Diarrhoeal Disease,28,,,2017-11-06,Under Control,"Cases reported from Village Sour Kalan, SC Dola Kharyana, Block Jawalamukhi. District RRT investigated the outbreak. House to house survey done. Water samples collected and sent to Irrigation & Public Health Dept, Kangra; result awaited.ORS distributed in the community. All cases treated symptomatically. Health education given."
+2017,45,Himachal Pradesh,Bilaspur,Dengue,32,,,,,"Cases reported from Village Deoli, Binola, Ghagus, Block"
+2017,45,Himachal Pradesh,Bilaspur,Dengue,13,,,,,"Cases reported from Village Diara sector, Bilaspur. District"
+2017,45,Maharashtra,Satara,Dengue,23,,,,Under control,"Cases reported from Village Dhoroshi, SC Dhoroshi, PHC"
+2017,45,Maharashtra,Satara,Dengue,28,,,,Under control,"Cases reported from Village/SC Phalatan City, SDH Phalatan,"
+2017,45,Maharashtra,Thane,Dengue,24,,,,Under Control,"Cases reported from several villages Asose, Kopari Thane,"
+2017,45,Tamil Nadu,Thiruvallore,Acute Diarrhoeal Disease,26,,,,Under control,"Cases reported from Village Bharath Nagar, HSC/PHC"
+2017,45,Tripura,Several districts &Dhalai,Rickettsial Scrub Typhus,19,,,,Under Surveillance,Under Surveillance
+2017,46,Arunachal Pradesh,Lower Dibang Valley,Acute Diarrhoeal Disease,39,,,,Under Surveillance,"Cases reported from Village Meka And Roing. District RRT investigated the outbreak. House to house survey done. 09 water samples collected and sent for testing, result awaited. All cases treated symptomatically. Health education given."
+2017,46,Assam,Golaghat,Food Poisoning,50,,,2017-11-17,Under Surveillance,"Cases reported from Village1 No Duliabasti LP School, SC Khonikar, PHC Missamora, Block- Missamora. District RRT investigated the outbreak. House to house survey done. Food samples collected by Food Safety Officer and sent to laboratory for confirmation. Result Awaited. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,46,Gujarat,Valsad,Measles,13,,,2017-11-14,Under Surveillance,"Cases reported from Village Chavshala, SC Varvat, Karjun, PHC Lavkar, Block Kaparada. District RRT investigated the outbreak. House to house survey done. Distribution of cases by age was: Age in years 0-1 2-5 6-15 No of cases 01 08 04 Out of 05 serum samples tested at BJ Medical College Ahmedabad, 04 were positive for Measles IgM. All cases treated symptomatically. Health education given."
+2017,46,Jharkhand,Latehar,Malaria,18,,,2017-11-18,Under Surveillance,"Cases reported from Village Hudugrha, SC Mayapur, Block Garu. District RRT investigated the outbreak. House to house fever survey done. Out of 36 RDT done, 18 found PF positive. All cases treated locally. Source reduction activities undertaken. Health education given."
+2017,46,Madhya Pradesh,Burhanpur,Fever,46,,,2017-11-15,Under Control,"Cases reported from Village Dasghat, SC Bijori, CHC /Block Khaknar. District RRT investigated the outbreak. House to house survey done. All 05 serum samples tested at District Hospital Khandwa, tested negative for Chikungunya. All cases treated symptomatically. Health education given."
+2017,46,Bihar,Aurangabad,Malaria,20,,,,Under Control,"Cases reported from Village Ajab Bigha, Bhuli Toli, HSC"
+2017,46,Gujarat,Morbi,Typhoid,14,,,,Under Control,"Cases reported from Village Maliya M, PHC Sarvad. Block"
+2017,46,Jharkhand,East Singhbhum,Acute Diarrhoeal Disease,70,,,,Under Surveillance,Under Surveillance
+2017,46,Jharkhand,Sahebganj,Dengue,20,,,,Under Surveillance,Under Surveillance
+2017,46,Kerala,Malappuram,Measles,13,,,,Under Surveillance,Under Surveillance
+2017,46,Maharashtra,Ahmednagar,Dengue,10,,,,Under Control,"Cases reported from Village / SC Kanoli, PHC AshviKh, Taluk"
+2017,46,Maharashtra,Nashik,Food Poisoning,57,,,,Under Control,"Cases reported from Village / SC / PHC Umrale, Block"
+2017,46,Sikkim,East Singtam Gangtok,Dengue,60,,,,Under Surveillance,Under Surveillance
+2017,47,Andhra Pradesh,Chittoor,Chickenpox/Mumps,18,,,2017-11-26,Under Control,"Cases reported from A.P.S.W Residential School Boys Sajeevarayanipalli, SC Goduguchinta, PHC/Block Puthalapattu. District RRT investigated the outbreak. Treatment given to affected students and isolation done in separate rooms in the Hostel. Clinical diagnosis of Chicken pox in 13 cases and Mumps in 5 cases. All cases treated symptomatically. Health education given regarding personal hygiene and hand washing techniques."
+2017,47,Assam,Nalbari,Acute Diarrhoeal Disease,02,,,2017-11-23,Under Control,"Cases reported from Village Bar-Azara, SC Chandkuchi, PHC Chandkuchi. District RRT investigated the outbreak. House to house survey done. 2 water samples tested by H2S strip found potable. One stool sample collected and tested and found negative for Cholera. All cases treated symptomatically. Health education given. Deceased was 1.5 year old girl child."
+2017,47,Bihar,Nalanda,Measles,07,,,2017-11-25,Under Control,"Cases reported from PHC Kusumnagar, Block Sadar. District RRT investigated the outbreak. House to house survey done. Age group affected was 4 to 10 years. Out of 03 serum samples tested at PMCH, Patna, 2 were found positive for Measles. All cases treated symptomatically. Health education given."
+2017,47,Gujarat,Kheda,Food Poisoning,32,,,,Under Control,"Cases reported from Village Vivdi, SC Vadala, PHC Nayka, Block Kheda. District RRT investigated the outbreak. House to house survey done. All cases had consumed panipuri. Health camp organized in the school and all cases treated symptomatically. Health education given."
+2017,47,Himachal Pradesh,Kangra,Acute Diarrhoeal Disease,302,,,2017-11-22,Under Surveillance,"Cases reported from Villages Jarpal & Amlela, PHC Gharjarot, Block Nagrota Surian. District RRT investigated the outbreak. House to house survey done. All 03 water samples found non potable and 04 stool samples collected sent to Dr. RPGMC Kangra at Tanda. All cases treated symptomatically. Health education given."
+2017,47,Bihar,Nalanda,Measles,12,,,,Under Control,"Cases reported from Village Malahbigha, HSC/PHC"
+2017,47,Delhi,South East,Measles,40,,,,Under Surveillance,Under Surveillance
+2017,47,Jharkhand,East Singhbhum,Chikungunya,09,,,,Under Control,"Cases reported from Village Urban Areas Kadma, Bistupur,"
+2017,47,Karnataka,Tumkur,Malaria,81,,,,Under Control,Cases reported from several Villages (Palavalli/Tapagandoddi)
+2017,47,Maharashtra,Jalgaon,Dengue/Chikungunya,49,,,,Under Control,Cases reported from Village Mayur Colony Jalgaon Urban
+2017,47,Maharashtra,Kolhapur,Dengue,04,,,,Under Control,"Cases reported from Village/SC Patpanhala, PHC Bajar"
+2017,47,Maharashtra,Nashik,Fever,08,,,,Under Surveillance,Under Surveillance
+2017,47,Maharashtra,Nashik,Chikungunya,60,,,,Under Control,"Cases reported from Village/SC Khuntvihir, PHC Umabarthan,"
+2017,47,Maharashtra,Pune,Dengue,03,,,,Under Control,"Cases reported from Village Suryanagar. MIDC, PHC"
+2017,47,Maharashtra,Pune,Dengue,01,,,,Under Control,"Cases reported from Village Anandnagar, PHC Pandare, Taluk"
+2017,47,Maharashtra,Sangli,Chikungunya,17,,,,Under Control,"Cases reported from Village/SC Haripur, PHC Nandre, Block"
+2017,47,Maharashtra,Satara,Dengue,18,,,,Under Surveillance,Under Surveillance
+2017,47,Maharashtra,Satara,Chikungunya,10,,,,Under Surveillance,Under Surveillance
+2017,47,Maharashtra,Satara,Dengue,16,,,,Under Surveillance,Under Surveillance
+2017,47,Rajasthan,Bundi,Japanese Encephalitis,14,,,,Under Surveillance,Under Surveillance
+2017,47,Uttar Pradesh,,Food Poisoning,103,,,,,"Cases reported from Village Rayan, CHC / Block Bhadohi."
+2017,48,Bihar,Nawada,Acute Diarrhoeal Disease,75,,,2017-12-01,Under Control,"Cases reported from Village Intpakwa, PHC /Block Kawakol. District RRT investigated the outbreak. House to house survey done. Majority of cases were 0-10yrs of age. All cases treated symptomatically. Health education given. Deceased as 5 year old male child."
+2017,48,Maharashtra,Akola,Measles,37,,,2017-11-27,Under Control,"Cases reported from Village Dhaba (Ashram School), SC Dhaba, Block Barshitakli. District RRT investigated the outbreak. House to house survey done. All 06 serum samples tested at NIV Pune, were positive for Measles. All cases treated symptomatically. Health education given."
+2017,48,Maharashtra,Beed,Dengue,06,,,2017-11-30,Under Control,"Cases reported from Village Mochi Pimplagaon, PHC Nalwandi, Taluk Beed. District RRT investigated the outbreak. House to house survey done. Out of 06 samples tested at DPL, Beed, 04 samples were found positive for Dengue IgM ELISA. All cases treated symptomatically. Source reduction activities undertaken. Health education given."
+2017,48,Tripura,West Tripura,Food Poisoning,09,,,2017-11-30,Under Control,"Cases reported from Village Sri Krishna Mandir Para, Gangagati Pur & Tulakona, Block Mohanpur. District RRT investigated the outbreak. House to house survey done. Food samples collected sent to SRL (AGMC), IDSP; result awaited. Health camp organized and all cases treated symptomatically. Health education given."
+2017,48,Uttar Pradesh,Shahjahanpur,Measles,16,,,2017-12-01,Under Control,"Cases reported from Village Badhaura, CHC/PCH/Block Mirjapur. District RRT investigated the outbreak. House to house survey done. 05 blood samples, 01 throat swab, 01 urine sample collected sent to SGPGI Lucknow; result awaited. All cases treated symptomatically. Health education given."
+2017,48,Bihar,Nalanda,Chickenpox,12,,,,,"Cases reported from Village Chainpur (CRPF Camp), PHC"
+2017,48,Bihar,Samastipur,Dengue,09,,,,Under Surveillance,Under Surveillance
+2017,48,Jharkhand,East Singhbhum,Acute Diarrhoeal Disease,10,,,,Under Control,"Cases reported from Village Bhadua, Tola Birhore, SC"
+2017,48,Kerala,Thrissur,Viral Hepatitis-A,21,,,,Under Control,"Cases reported from Village Corporatin, SC Punkunnam,"
+2017,49,Chhattisgarh,Dantewada,Japanese Encephalitis,01,,,2017-12-04,Under Surveillance,"Cases reported from PHC Pondum, SHC Gadapal Patelpara, Block Dantewada. District RRT investigated the outbreak. House to house survey done. Blood sample collected sent to Baliram Kashyap Memorial Medical College, Jagdalpur were positive for JE (IgM ELISA). Health camp organized and all cases treated symptomatically. Health education given. Deceased was 5 year old female."
+2017,49,Chhattisgarh,Dantewada,Japanese Encephalitis,02,,,2017-12-10,Under Surveillance,"Cases reported from VillageBenpal, PHC Bacheli, Block Dantewada. District RRT investigated the outbreak. House to house survey done. Blood samples collected sent to Baliram Kashyap Memorial Medical College Jagdalpur were positive for JE (IgM ELISA). Health camp organized and all cases treated symptomatically. Health education given. Deceased was 5 year old female."
+2017,49,Gujarat,Anand,Acute Diarrhoeal Disease,87,,,2017-12-05,Under Surveillance,"Cases reported from Petlad Urban, SC Petlad, Block Petlad. District RRT investigated the outbreak. House to house survey done. 05 stool samples and 3 water samples collected sent to DPHL and Civil Hospital Petlad; result awaited. Health camp organized and all cases treated symptomatically. Health education given."
+2017,49,Gujarat,Kheda,Acute Diarrhoeal Disease,23,,,2017-12-08,Under Surveillance,"Cases reported from Villages Bhulapol, Khatraj Darwaja, Raghunathpura, SC/PHC/Block Mahemdabad. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,49,Chhattisgarh,Bijapur,Japanese Encephalitis,03,,,,Under Surveillance,Under Surveillance
+2017,49,Jharkhand,East Singhbhum,Chickenpox,18,,,,Under Control,"Cases reported from Village Layyam, Tola Chhardungri, SC"
+2017,49,Jharkhand,East Singhbhum,Japanese Encephalitis,02,,,,Under Surveillance,Under Surveillance
+2017,49,Kerala,Ernakulam,Influenza Type B,112,,,,Under Surveillance,Under Surveillance
+2017,49,Maharashtra,Palaghar,Dengue,20,,,,Under Control,Cases reported from Village Jayeshwar (Balkapra) SC
+2017,49,Tamil Nadu,Salem,Chikungunya,25,,,,Under Control,"Cases reported from Village Ellanur, HSC Vellalapuram, PHC"
+2017,50,Assam,Udalguri,Malaria,93,,,2017-12-11,Under control,"Cases reported from Village Kabidanga, SC Bandarguri, PHC Udalguri. District RRT investigated the outbreak. House to house fever survey done. Out of 93 blood samples collected 21 samples were positive for malaria (Pf) and 04 samples were positive for malaria (Pv). All cases treated locally. Source reduction activities undertaken. Health education given."
+2017,50,Gujarat,Kheda,Cholera,02,,,2017-12-13,Under surveillance,"Cases reported from Village Kaloli, SC Kaloli, PHC Nayka, Block Kheda. District RRT investigated the outbreak. House to house survey done. 01 stool samples collected and sent to LG Hospital Ahmedabad was found to be positive for Cholera culture. All cases treated symptomatically. Health education given."
+2017,50,Gujarat,Narmada,Food Poisoning,154,,,2017-12-11,Under control,"Cases reported from UHC Rajpipla, Taluk Nandod. District RRT investigated the outbreak. House to house survey done. Food samples (Milk samples, 04 vomitus and 02 water samples) collected; result awaited. Health camp organized and all cases treated symptomatically. Health education given."
+2017,50,Jharkhand,West Singhbhum,Food Poisoning,14,,,2017-12-11,Under control,"Cases reported from S.T. Hostel, Mahila College, CHC Sadar Chaibasa. District RRT investigated the outbreak. House to house survey done. 04 stool samples collected sent to DPHL, Chaibasa; result awaited. Health camp organized and all cases treated symptomatically. Health education given."
+2017,50,Jharkhand,West Singhbhum,Malaria,28,,,2017-12-13,Under control,"Cases reported from Village Medasai, CHC Manoharpur. District RRT investigated the outbreak. House to house fever survey done. Out of 28 blood samples collected 22 blood samples were positive for malaria (Pf) and 6 samples were positive for malaria (Pv).All cases treated locally. Source reduction activities undertaken. Health education given."
+2017,50,Bihar,Nawada,Measles,09,,,,Under control,"Cases reported from Village Krishna Nagar, SC Daulatiya,"
+2017,50,Maharashtra,Sangli,Chikungunya,28,,,,Under control,"Cases reported from Village/SC Budhagaon, PHC Kavalapur,"
+2017,50,Maharashtra,Sangli,Chikungunya,15,,,,Under control,"Cases reported from Village/SC Amanapur, PHC Bhilwadi,"
+2017,50,Maharashtra,"Dantewada, Bijapur, Bastar, Sukma&Dhamtari",Japanese Encephalitis,04,,,,A total of 17 cases and 4 deaths were reported from several,A total of 17 cases and 4 deaths were reported from several
+2017,51,Bihar,Purnia,Chickenpox,16,,,2017-12-23,Under control,"Cases reported from Central Jail, Purnea. District RRT investigated the outbreak. House to house survey done. Blood samples collected sent to PMCH; result awaited. All cases treated symptomatically. Health education given."
+2017,51,Chhattisgarh,Rajnandgaon,Chickenpox,41,,,2017-12-21,Under Surveillance,"Cases reported from Village Jhaidikhairi, PHC Khoba, Block Chhuriya. District RRT investigated the outbreak. House to house survey done. Blood samples and swab samples collected sent to Govt. Medical College Raipur; result awaited. All cases treated symptomatically. Health education given."
+2017,51,Himachal Pradesh,Kangra,Acute Diarrhoeal Disease,50,,,2017-12-19,Under Surveillance,"Cases of loose motion reported from Village/SC Kand and Thatri, PHC Khaniyara, Block Tiara. District RRT investigated the outbreak. House to house survey done. All the cases consumed contaminated water from Nala (Khud). All cases treated symptomatically. ORS packets were distributed in the community. Health education given."
+2017,51,Himachal Pradesh,Kangra,Acute Diarrhoeal Disease,20,,,2017-12-19,Under Surveillance,"Cases reported from Village Latwala, HSC Bagora, CHC Gopalpur, Block Gopalpur. District RRT investigated the outbreak. House to house survey done. 2 water samples collected and tested at Dr Rajendra Prasad Govt. Medical College & Hospital, Tanda were not portable for drinking purposes. All cases treated symptomatically. Health education given."
+2017,51,Himachal Pradesh,Mandi,Acute Diarrhoeal Disease,44,,,2017-12-21,Under Surveillance,"Cases reported from Village Bagsaid, SC Dharot Kandha Kalhani, CHC Bagsaid. District RRT investigated the outbreak. House to house survey done. 2 water sample collected and sent to DPHL lab, Mandi; result awaited. All cases treated symptomatically. Health education given."
+2017,51,Bihar,Katihar,Chickenpox,13,,,,Under control,"Cases reported from Village Badi Majheili, SC Sirsa, PHC"
+2017,51,Maharashtra,Jalna,Chikungunya,11,,,,Under control,"Cases reported from Village Brahmanwadi, Partur, SC Akoli,"
+2017,51,Rajasthan,Nagaur,Dengue,30,,,,Under Control,"Cases reported from Village Harijan Basti Nagaur, SC New"
+2017,51,Uttar Pradesh,Unnao,Measles,08,,,,,"Cases reported from Village Dhoha, CHC Bichhia, Block"
+2017,31,Andhra Pradesh,Cuddapah,Acute Diarrhoeal Disease,51,,,,Under Control,"Cases reported from Village Gangaperuru, SC Narasannagaripalli, PHC/Block Vontimitta. District RRT investigated the outbreak. House to house survey done. 02 water samples tested at District Public Health Laboratory, Cuddapah were found to be potable. All cases treated symptomatically. Health education given."
+2017,31,Arunachal Pradesh,Anjaw,Measles,12,,,,Under Surveillance,"Cases reported from Village/CHC Hayuliang. District RRT investigated the outbreak. House to house survey done. 5 blood samples sent to Guwahati Medical College, Assam; result awaited. All cases treated symptomatically. Health education given."
+2017,31,Assam,Cachar,Measles,10,,,,Under Control,"Cases reported from Village/SC Latimara, PHC Jalalpur. District RRT investigated the outbreak. House to house survey done. Out of 05 blood samples testedat GMCH, Guwahati,3 found positive for Measles (IgM ELISA)and 1 positive for Rubella (IgM ELISA) and results for 02 urine samples; result awaited. All cases treated symptomatically. Health education given."
+2017,31,Assam,Nagaon,Food Poisoning,19,,,,Under Control,"Cases reported from Village PuraniSatra, SC Dolgaon, PHC Jakhalabandha. District RRT investigated the outbreak. House to house survey done. 6 samples of remaining Mah Prasad, containing Boot and Mogu (Gram & Bean), Gur Mithoi (Jaggery) and raw food material from the Whole Sale Shop collected and sent to State Public Health Laboratory, Guwahati; result awaited. Two water samples tested at GMCH, Guwahati, were found non potable by MPN test. All cases treated symptomatically. Health education given."
+2017,31,Chhattisgarh,Janjgir,Acute Diarrhoeal Disease,18,,,,Under Control,"Cases reported from Village Parsi (Durga Mandir Chowk), PHC Faguram, CHC Malkarodha. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,31,Arunachal Pradesh,Papumpare,Japanese Encephalitis,05,,,,Under Control,Cases reported from various places of Itanagar under
+2017,31,Chhattisgarh,Bilaspur,Acute Diarrhoeal Disease,05,,,,Under Control,"Cases reported from Village Bahri Jhiriya Chhindwar, PHC"
+2017,31,Chhattisgarh,Gariyaband,Food Poisoning,139,,,,Under Control,"Cases reported from Village Pathermohda, Block Gariaband."
+2017,31,Karnataka,Bijapur,Chikungunya,18,,,,Under Control,"Cases reported from Village Indi Town, PHC/CHC"
+2017,31,Meghalaya,Jaintia Hills,Measles & Rubella,76,,,,Under Control,"Cases reported from Village Wapung Shnong, SC/PHC"
+2017,31,Mizoram,Kolasib,Measles,27,,,,Under Surveillance,Under Surveillance
+2017,31,Puducherry,Karikal,Dengue,32,,,,Under Control,"Cases reported from Village Nedukalampet, PHC Neravy,"
+2017,31,Telangana,Ranjana Sirchilla,Dengue,135,,,,Under Control,"Cases reported from Village Anathapally, PHC Chandurthi."
+2017,31,West Bengal,Burdwan,Acute Diarrhoeal Disease,154,,,,Under Control,"Cases reported from Village Palashpuli, GP Purbasthali, and"
+2017,31,West Bengal,Birbhum,Dengue,340,,,,Under Surveillance,Under Surveillance
+2017,31,West Bengal,Purulia,Acute Diarrhoeal Disease,115,,,,Under Surveillance,Under Surveillance
+2017,52,Assam,Nagaon,Measles,22,,,2017-12-26,Under surveillance,"Cases reported from Village Pub-Padumoni, SC Longjap, PHC Kathiatoli. District RRT investigated the outbreak. House to house survey done. 05 serum samples, 01urine and 01 throat swab samples collected sent to GMCH Virology Dept. Guwahati; result awaited. All cases treated symptomatically. Health education given."
+2017,52,Assam,Udalguri,Acute Diarrhoeal Disease,28,,,2017-12-30,Under control,"Cases reported from Village All Rabha Sahitya Sabha, CHC Tangla, PHC Udalguri. District RRT investigated the outbreak. House to house survey done. Health camp organized and all cases treated symptomatically. Health education given."
+2017,52,Bihar,Muzaffarpur,Chickenpox,14,,,2017-12-28,Under control,"Cases reported from Village Bangla, HSC Panapur, PHC/Block Minapur. District RRT investigated the outbreak. House to house survey done. lab samples not collected. All cases treated symptomatically. Health education given."
+2017,52,Gujarat,Surat,Cholera,65,,,2017-12-27,Under surveillance,"Cases reported from Village Tatithaiya, SC Bagumara, PHC Gangadhara, Block Palsan. District RRT investigated the outbreak. House to house survey done. Pipeline leakages were observed in the community. Cases consumed contaminated water (mixed with sewage) and presented symptoms of diarrhea. 01 stool samples collected sent to New Civil Hospital Surat; found positive for cholera by hanging drop method. All cases treated symptomatically. Pipeline leakages were repaired and alternate drinking water supplied. Health education given."
+2017,52,Andhra Pradesh,Visakhapatnam,Anthrax,07,,,,Under surveillance,Under surveillance
+2017,52,Assam,Dilbrugarh,Acute Diarrhoeal Disease,30,,,,Under surveillance,"Cases reported from Village Chakia Chapori, PHC/Block Lahoal. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,52,Bihar,Buxar,Measles,23,,,,Under surveillance,Under surveillance
+2017,52,Bihar,Saran,Measles,20,,,,Under surveillance,Under surveillance
+2017,52,Haryana,Nuh,Measles,22,,,,Under control,"Cases reported from Village Bichor, SC Bichor, PHC Singar."
+2017,52,Maharashtra,Sangli,Chikungunya,13,,,,Under control,"Cases reported from Village/SC Shetfale, PHC Kargani, Block"
+2017,52,Maharashtra,Thane,Japanese Encephalitis,07,,,,Under surveillance,Under surveillance
+2017,52,Maharashtra,Washim,Measles,06,,,,Under control,"Cases reported from Village Waghibk, PHC Shirpur, Taluk"
+2017,52,Odisha,Jajpur,Chickenpox,27,,,,,"Cases of fever with rash reported from Village Asanabahali,"
+2017,52,Telangana,Mahaboobnagar,Chikungunya,39,,,,Under control,"Cases reported from Village Hemajiipur SC Pedda Revally,"
+2016,5,Bihar,Saharsa,Food Poisoning,63,,,2017-02-01,Under Control,"Cases reported from Village- Ward No. 7,"
+2016,5,Gujarat,Anand,Acute Diarrhoeal Disease,69,,,2017-01-31,Under Control,"Cases reported from Village/SC/PHC Karamsad,"
+2016,5,Gujarat,Mahesana,Measles,17,,,2017-02-03,Under Surveillance,Under Surveillance
+2016,5,Gujarat,Porbandar,Chikungunya,44,,,2017-02-03,Under Control,"Cases reported from Village Vadala, PHC"
+2016,5,Gujarat,Surat,Measles,20,,,2017-01-31,,"Cases reported from Village-Tarsadi-Labour camp, SC Pathron, PHC Karcheiya. District RRT investigated the outbreak. House to house survey"
+2016,5,Jharkhand,West Singhbhum,Chickenpox,12,,,2017-02-03,Under Surveillance,Under Surveillance
+2016,5,Karnataka,Bidar,Food Poisoning,16,,,2017-02-02,Under Control,"Cases reported from Village Hallikhed B,"
+2016,5,Karnataka,Chamarajanagar,Chikungunya,46,,,2017-02-03,Under Control,Cases reported from Village Irasavadi &
+2016,5,Karnataka,Chitradurga,Chickenpox,15,,,2017-02-01,Under Control,Cases reported from Village Vasavi
+2016,5,Karnataka,Davangere,Measles,08,,,2017-01-31,Under Control,"Cases reported from Village Adavimallapura,"
+2016,5,Karnataka,Davangere,Mumps,13,,,2017-02-02,Under Control,Cases reported from Village-
+2016,5,Karnataka,Tumkur,Chickenpox,30,,,2017-02-02,Under Surveillance,Under Surveillance
+2016,5,Karnataka,Tumkur,Chikungunya,25,,,2017-02-02,Under Surveillance,Under Surveillance
+2016,5,Kerala,Idukki,Food Poisoning,72,,,2017-01-02,,"Cases reported from Village/HSC Pullikanam,"
+2016,5,Kerala,Thiruvananthapu ram,Jaundice,11,,,2017-02-08,Under Control,"Cases reported from Village Parassala, HSC"
+2016,5,Kerala,Thrissur,Food Poisoning,111,,,2017-01-30,Under control,"Cases reported from Village/PHC Meloor, HSC"
+2016,5,Kerala,Wayanad,Acute Diarrhoeal Disease,11,,,2017-02-05,Under Control,"Cases reported from Village/HSC Thelembatta,"
+2016,5,Madhya Pradesh,Badwani,Chickenpox,103,,,2017-01-30,Under Control,"Cases reported from Village Kalibedi,SC/PHC"
+2016,5,Odisha,Keonjhar,Measles,20,,,2017-02-04,Under Control,"Cases reported from Village Amuni, SC"
+2016,5,Odisha,Koraput,Acute Diarrhoeal Disease,21,,,2017-02-04,Under Control,Cases reported from Adivasi Sahi Village/GP
+2016,5,Tamil Nadu,Thanjavur,Food Poisoning,128,,,2017-02-02,Under Control,"Cases reported from Village Cholan Maligai,"
+2016,5,Tamil Nadu,Tiruvallur,Chickenpox,16,,,2017-02-02,Under Control,Cases reported from 2 villages under Block
+2016,5,Uttar Pradesh,Bara- Banki,Food Poisoning,26,,,2017-02-04,Under Control,"Cases reported from Village Barabanki, Block"
+2016,5,Gujarat,Kutch,Crimean-Congo Hemorrhagic Fever,01,,,,Under Control,"Casereported from Village Beraja, PHC Nani Tumbadi, Taluka"
+2016,5,Jammu & Kashmir,Ganderbal,Chickenpox,07,,,,Under Control,Cases reported from Village Darul Alum Faizul Quran
+2016,5,Kerala,Idukki,Food Poisoning,21,,,,Under Control,"Cases reported from Village Municipality Thodupuzha, PHC"
+2016,5,Madhya Pradesh,Shajapur,Measles,08,,,,Under Control,"Cases reported from Village Nandni, SC/PHC/CHC Kalapipal."
+2016,5,West Bengal,Paschim Medinipur,Food Poisoning,314,,,,Under Control,"Cases reported from Ghoshdiha High School, SC Chhatapass,"
+2016,5,West Bengal,Dumka,Rubella,00,,,,"Cases reported from Village Murguni, HSC Manikdih, CHC","Cases reported from Village Murguni, HSC Manikdih, CHC"
+2016,3,Andhra Pradesh,Ananthapur,Chickenpox,21,,,2017-01-22,Under Surveillance,Under Surveillance
+2016,3,Andhra Pradesh,Chittoor,Food Poisoning,45,,,2017-01-22,Under Control,"Cases reported from Narayana Hostel, Narayana"
+2016,3,Assam,Kamrup,Food Poisoning,34,,,2017-01-17,Under Control,"Cases reported from Village Mukumndpur,"
+2016,3,Bihar,Saharsa,Measles,12,,,2017-07-21,Under Surveillance,Under Surveillance
+2016,3,Chandigarh,Chandigarh,Acute Diarrhoeal Disease,246,,,2017-01-25,Under Surveillance,Under Surveillance
+2016,3,Gujarat,Junagadh,Measles,33,,,2017-01-20,Under Control,"Cases reported from Village/SC Makhiyala,"
+2016,3,Gujarat,Kheda,Measles,09,,,2017-01-18,Under Control,Cases reported from SC/UHC/Block Kapadwanj.
+2016,3,Jammu & Kashmir,Kulgam,Food Poisoning,06,,,2017-01-17,Under Control,"Cases reported from Village Wattoo, PHC"
+2016,3,Jharkhand,Dumka,Measles,13,,,2017-01-18,Under Control,"Cases reported from Village Murguni, HSC"
+2016,3,Karnataka,Bagalkot,Food Poisoning,11,,,2017-01-19,Under Control,"Cases reported from Kasturbai Hostel,"
+2016,3,Karnataka,Tumkur,Chickenpox,12,,,2017-01-16,Under Surveillance,Under Surveillance
+2016,3,Karnataka,Tumkur,Measles,06,,,2017-01-18,Under Surveillance,Under Surveillance
+2016,3,Karnataka,Tumkur,Chickenpox,68,,,2017-01-19,Under Surveillance,Under Surveillance
+2016,3,Kerala,Kozhikode,Food Poisoning,33,,,2017-01-16,Under Control,Cases reported from Village/PHC
+2016,3,Maharashtra,Sindhudurg,Malaria,01,,,2017-01-21,Under Surveillance,Under Surveillance
+2016,3,Maharashtra,Yavatmal,Food Poisoning,250,,,2017-01-18,Under Control,"Cases reported from Village Sukangaon, PHC"
+2016,3,Odisha,Jajpur,Measles,11,,,2017-01-19,Under Control,"Cases reported from CHC Jajpur, Ward No.-6,"
+2016,3,Punjab,SAS Nagar,Cholera,103,,,2017-01-20,Under Surveillance,Under Surveillance
+2016,3,Tamil Nadu,Tiruvannamalai,Enteric Fever/Rickettsial Scrub Typhus/Dengue,33,,,2017-01-23,Under Control,Cases reported from Village/HSC
+2016,3,Tripura,Sepahijala,Acute Diarrhoeal Disease,19,,,2017-01-21,Under Control,Cases reported from Village Ward No. 2 of
+2016,3,Uttarakhand,Udhamsingh Nagar,Measles,21,,,2017-01-19,Under Control,Cases reported from Village Sardasagar &
+2016,3,Bihar,Madhubani,Chickenpox,18,,,,,"Cases reported from Village/HSC Sohans, PHC Bisfi. District"
+2016,3,Bihar,Nawada,Measles,06,,,,Under Control,"Cases reported from Village Barki Marhar, SC/PHC/Block"
+2016,3,Karnataka,Mandya,Dengue,65,,,,Under Control,"Cases reported from Village Mogarahalli Manti, PHC/CHC"
+2016,3,Karnataka,Tumkur,Chickenpox,35,,,,Under Surveillance,Under Surveillance
+2016,3,Karnataka,Tumkur,Fever,23,,,,Under Surveillance,Under Surveillance
+2016,3,Maharashtra,Ahmednagar,Measles,05,,,,Under Control,Cases reported from Shirdi Block Rahata. . District RRT
+2016,3,Odisha,Koraput,Acute Diarrhoeal Disease,15,,,,Under Control,"Cases reported from Village Patruguda, SC/GP Dasmantpur,"
+2016,3,Odisha,Muzaffarpur,Viral Hepatitis-E,01,,,,Under Control,"Cases of Jaundice were reported from Village Jhingha, SC"
+2016,3,Odisha,Jhajjar,Viral Hepatitis,00,,,,,"34 Cases were reported from Village Ashok Nagar, Chikara colony, Durga Colony in week 2nd. Cases have increased to 83. Out of 17 water samples tested, 13 were found non potable."
+2016,3,Odisha,Chickaballapura,Food Poisoning,00,,,,,"Cases were reported from Govt. High School, Chintamani Town, PHC/CHC UHC Chintamani, Taluk Chintamani. 01 Water sample tested at PHI Bangalore; found non potable."
+2017,22,Andhra Pradesh,Kurnool,Acute Diarrhoeal Disease,43,,,,Under Surveillance,"Cases reported from Village Nella Palli Peta, PHC Jupadubunglow. District RRT investigated the outbreak. House to house survey done. Out of 04 Water Samples tested at Kurnool Regional Lab 2 found non potable. All cases treated symptomatically. Health education given."
+2017,22,Arunachal Pradesh,Dibang Valley,Acute Diarrhoeal Disease,28,,,,Under Surveillance,"Cases reported from Village Sirang. Akoka & Poblung, CHC Dambuk. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,22,Assam,Darrang,Food Poisoning,10,,,,Under Control,"Cases reported from Village/SC 1 No Chengapara, PHC Patharighat. District RRT investigated the outbreak. House to house survey done. All cases had consumed food containing flattened rice, curd and jaggery. at a social function. 01 Water Sample tested and found potable. All cases treated symptomatically. Health education given."
+2017,22,Chhattisgarh,Kondagaon,Acute Diarrhoeal Disease,17,,,,Under Control,"Cases reported from Village Dhodajhar, PHC Honhed, SC/Block Keshkal. District RRT investigated the outbreak. House to house survey done. 1 Water Sample tested at PHE Department, Kondagaon, found non potable. All cases treated symptomatically. Health education given. Deceased was 35 year old male."
+2017,22,Gujarat,Bharuch,Crimean-Congo Hemorrhagic Fever,01,,,,Under Surveillance,"Casereported from Village Patel Khadki, PHC Matar, District RRT investigated the case. House to house survey done.01 Serum Samples tested at NIV Pune found positive for CCHF. Deceased was 28 year old female."
+2017,22,Assam,Dibrugarh,Japanese Encephalitis,18,,,,Under Surveillance,Under Surveillance
+2017,22,Assam,Kokrajhar,Measles,13,,,,Under Control,"Cases reported from Village Singimari, Part-II, PHC Dotma,"
+2017,22,Assam,Sibsagar,Japanese Encephalitis,24,,,,Under Surveillance,Under Surveillance
+2017,22,Bihar,Nawada,Chickenpox,21,,,,,"Cases reported from Village Rampur, Block/PHC Meskaur,"
+2017,22,Chhattisgarh,Kawardha,Chickenpox,13,,,,Under Control,"Cases reported from Village Mohanpur, Block Sahaspur"
+2017,22,Gujarat,GirSomnath,Dengue,12,,,,Under Control,"Cases reported from Village/PHC Tad, District RRT"
+2017,22,Jharkhand,Dumka,Measles,20,,,,Under Surveillance,Under Surveillance
+2017,22,Karnataka,Tumkur,Chickenpox,10,,,,Under Surveillance,Under Surveillance
+2017,22,Kerala,Thrissur,Dengue,11,,,,Under Surveillance,Under Surveillance
+2017,22,Maharashtra,Bhandara,Japanese Encephalitis,03,,,,Under Control,"Cases reported from Village Narvha, Block Bhandara, SC"
+2017,22,Maharashtra,Latur,Food Poisoning,35,,,,,"Cases reported from Village Ganesh Nagar, PHC Janwal."
+2017,22,Odisha,Koraput,Anthrax,18,,,,Under Control,"Cases reported from 2 Villages Gayaljadiand Ganjiaguda,"
+2017,22,Tamil Nadu,Nagerkoil,Dengue,18,,,,Under Control,"Cases reported from Village/HSC Manakudy, PHC"
+2017,22,Uttar Pradesh,Aligarh,Measles,27,,,,Under Surveillance,Under Surveillance
+2017,22,Uttar Pradesh,Ambedkar Nagar,Measles,10,,,,Under Surveillance,Under Surveillance
+2017,22,Uttar Pradesh,Malappuram,Dengue,00,,,,,"46 Cases were reported from Village/Block/PHC Vengara, SC"
+2017,22,Uttar Pradesh,Malappuram,Dengue,00,,,,,"29 cases were reported from Village/PHC Kalikavu, SC"
+2016,6,Andhra Pradesh,Srikakulam,Food Poisoning,25,,,,Under Control,"Cases reported from Village Modugulavalasa,"
+2016,6,Arunachal Pradesh,West Siang,Measles,19,,,,Under Control,"Cases reported from Village Tato Circle, PHC"
+2016,6,Himachal Pradesh,Mandi,Acute Diarrhoeal Disease,81,,,,Under Control,"Cases reported from Villages Sainj, Taroun,"
+2016,6,Jammu & Kashmir,Kupwara,Acute Diarrhoeal Disease,17,,,,Under Control,"Cases reported from Village Farkin, Kralpora,"
+2016,6,Jharkhand,Godda,Chickenpox,35,,,,Under Control,"Cases reported from Village Sadarprakhand,"
+2016,6,Jharkhand,Godda,Measles,22,,,,Under Surveillance,Under Surveillance
+2016,6,Karnataka,Bangalore Rural,Chickenpox,15,,,,Under Control,"Cases reported from Village Kodihalli,"
+2016,6,Karnataka,Chitradurga,Dengue,31,,,,Under Control,"Cases reported from Village Megalahatti,"
+2016,6,Karnataka,Davangere,Chickenpox,14,,,,Under Control,Cases reported from Village Perl Primary
+2016,6,Karnataka,Kolar,Dengue,48,,,,Under Control,"Cases reported from Village Abbani,"
+2016,6,Maharashtra,Nagpur,Chickenpox,13,,,,Under Control,"Cases reported from Village/SC Kargaon,"
+2016,6,Maharashtra,Yavatmal,Measles & Rubella,19,,,,Under Control,Cases reported from Village Hatani
+2016,6,Odisha,Balasore,Chickenpox,30,,,,Under Control,"Cases reported from Village Mahadevsarei,"
+2016,6,Odisha,Koraput,Acute Diarrhoeal Disease,01,,,,Under Control,"Cases reported from Village Jamur,"
+2016,6,Rajasthan,Baran,Viral Hepatitis-E,26,,,,Under Surveillance,Under Surveillance
+2016,6,Tamil Nadu,Salem,Chickenpox,06,,,,Under Control,"Cases reported from Village/HSC A. Thaliyur,"
+2016,6,Tamil Nadu,Villupuram- Kallakurichi,Acute Diarrhoeal Disease,16,,,,Under Control,"Cases reported from Village Alangiri, HSC"
+2016,6,Tamil Nadu,Tiruppur,Fever,46,,,,Under Control,Cases reported from Sainik School Campus
+2016,6,Tamil Nadu,Namakkal,Enteric Fever,12,,,,Under Control,"Cases reported from Village Moolakurichi, HSC Periyakombai, PHC Mullukkurichi, Block Namagiripet. District RRT investigated the outbreak. House to house survey done. Majority of cases were more than 14 years of age group. Out of 10 serum samples tested at DPHL Namakkal, 01 sample found positive for typhoid by Widal. All these samples tested negative for IgM HAV,HEV, Leptospirosis, and NS1 Dengue by Elisa All cases treated symptomatically. Health education given."
+2016,6,Telangana,Karimnagar,Food Poisoning,28,,,,Under Control,"Cases reported from a Govt. Primary School,"
+2016,6,Tripura,Unakoti,Food Poisoning,28,,,,Under Control,Cases reported from Village Ramkrishna
+2016,6,Tripura,North Tripura,Acute Diarrhoeal Disease,23,,,,Under Control,Cases reported from Village West Kangrai
+2016,6,Uttar Pradesh,Baharaich,Measles,24,,,,Under Control,Cases reported from Village Tepra Pradhan
+2016,6,West Bengal,Cooch Behar,Food Poisoning,49,,,,Under Control,Cases reported from Village Dighalhati
+2016,6,Assam,Dima Hasao,Measles,12,,,,Under Control,"Cases reported from Village Amlangbra, SC FW Thanalambra,"
+2016,6,Gujarat,Vadodara,Viral Hepatitis-E,44,,,,Under surveillance,Under surveillance
+2016,6,Jammu & Kashmir,Bandipora,Viral Hepatitis-A,12,,,,Under Control,"Cases reported from Village Iqbal Mohalla, Block Ward-5."
+2016,6,Karnataka,Vijayapur,Food Poisoning,28,,,,Under Control,Cases reported from Village Kolhar Village in Kittur Rani
+2016,6,Madhya Pradesh,Bhopal,Chickenpox,52,,2017-12-25,,Under Control,"Cases reported from Village Pipaliya Kadim, .SC"
+2016,6,Maharashtra,Sindhudurg,Kyasanur Forest Disease,20,,,,Under Surveillance,Under Surveillance
+2016,6,Maharashtra,Wardha,Rubella,12,,,,Investigatio n closed,Investigatio n closed
+2016,6,Rajasthan,Alwar,Measles,25,,,,Under Surveillance,Under Surveillance
+2016,6,Tamil Nadu,Thiruvallur,Fever,33,,,,Under Surveillance,"Cases reported from Village Irular Colony, SC New Gummidipoondi, PHC Kavaraipet, Block Gummidipoondi. District RRT investigated the outbreak. House to house survey done. 05 Throat samples collected and sent to KIPM, Guindy, Result awaited. All cases treated symptomatically. Health education given. Details of deceased are awaited."
+2016,6,Tamil Nadu,Meerut,,14,,,,,"Cases reported from Village Ajrada, Block/CHC Kharkhoda."
+2016,6,Uttar Pradesh,Mirzapur,Food Poisoning,215,,,,Under Surveillance,Under Surveillance
+2017,32,Assam,Nagaon,Rickettsial Scrub Typhus,06,,,,Under Surveillance,"Cases reported from Village/SC/Block (Barapujia, Buragohaithan, Dhing, Dagaon, Kathiatoli). District RRT investigated the outbreak. House to house survey done. Out of 70 serum samples tested at DPHL, IDSP Nagaon; 6 found positive for Scrub Typhus by IgM ELISA test. All cases treated symptomatically. Health education given."
+2017,32,Bihar,Saharsa,Acute Diarrhoeal Disease,16,,,,Under Surveillance,"Cases reported from ward No 5, Village Dhabouli East PHC/Block Pattarghat. District RRT investigated the outbreak. House to house survey done. All cases had consumed fish. All cases treated symptomatically. Health education given."
+2017,32,Chhattisgarh,Balodabazar,Acute Diarrhoeal Disease,28,,,,Under Control,"Cases reported from Village Guma, PHC Datan P, Block Pallari. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,32,Jammu & Kashmir,Badgam,Viral Hepatitis-A,08,,,,Under Control,"Cases reported from Village Watterhad, PHC Kachwari, Block Khanshab Budgam. District RRT investigated the outbreak. House to house survey done. Out of 08 blood samples tested,03 found positive for HAV and 02 water samples tested non potable at Public health lab, Srinagar. All cases treated symptomatically. Chlorination done. Health education given."
+2017,32,Jammu & Kashmir,Baramulla,Acute Diarrhoeal Disease,13,,,,Under Surveillance,"Cases reported from Village Challa Nowshera, SC Nowshera, Block Boniyar. District RRT investigated the outbreak. House to house survey done. 02 water samples tested potable and normal flora isolated from 02 rectal swab samples. All cases treated symptomatically. Health education given."
+2017,32,Assam,Darrang,Food Poisoning,49,,,,Under Control,"Cases reported from Village/PHC Byaspara, Block Sipajhar."
+2017,32,Bihar,Vaishali,Acute Diarrhoeal Disease,32,,,,Under Control,"Cases reported from Village Birpur, SC/PHC/Block Raghopur. District RRT investigated the outbreak. House to house survey done. All cases treated symptomatically. Health education given."
+2017,32,Chhattisgarh,Bemetara,Acute Diarrhoeal Disease,59,,,,Under Control,"Cases reported from Village Tarpongi, PHC Nandghat, CHC"
+2017,32,Chhattisgarh,Raigarh,Acute Diarrhoeal Disease,53,,,,Under Control,"Cases reported from Village Kotmara, SHC Kotmara,"
+2017,32,Chhattisgarh,Raigarh,Acute Diarrhoeal Disease,22,,,,,"Cases reported from Village Chhotemudpar, SHC Gidha, CHC"
+2017,32,Chhattisgarh,Raigarh,Acute Diarrhoeal Disease,25,,,,Under Control,"Cases reported from Village Mudiadih, SHC Hardi, CHC"
+2017,32,Chhattisgarh,Surajpur,Malaria,1422,,,,Under Surveillance,Under Surveillance
+2017,32,Jharkhand,Dhanbad,Acute Diarrhoeal Disease,91,,,,Under Control,
+2017,32,Jharkhand,Gumla,Anthrax,09,,,,Under control,"Cases reported from Village Sikohi, SC Basdih, PHC Raidih,"
+2017,32,Maharashtra,Kolhapur,Malaria,32,,,,Under Surveillance,"Cases reported from 3 Villages/SC of PHC Vadange, Block"
+2017,32,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,27,,,,Under Surveillance,Under Surveillance
+2017,32,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,15,,,,Under Surveillance,Under Surveillance
+2017,32,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,22,,,,Under Surveillance,Under Surveillance
+2017,32,Uttar Pradesh,Chandauli,Acute Diarrhoeal Disease,12,,,,Under Surveillance,Under Surveillance
+2017,32,West Bengal,North 24 Parganas,Dengue,387,,,,Under Surveillance,Under Surveillance
+2017,32,West Bengal,North 24 Parganas,Acute Diarrhoeal Disease,18,,,,Under Surveillance,Under Surveillance
+2017,32,West Bengal,Arunachal Pradesh,Measles,00,,,,"Cases reported from Village Anjaw.All 5 blood samples tested at GMCH, Assam, found positive for Measles IgM Elisa.","Cases reported from Village Anjaw.All 5 blood samples tested at GMCH, Assam, found positive for Measles IgM Elisa."
